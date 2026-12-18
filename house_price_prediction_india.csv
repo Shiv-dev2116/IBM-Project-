@@ -1,0 +1,2001 @@
+Property_ID,City,Locality_Type,Distance_to_Metro_km,Distance_to_City_Center_km,Property_Type,BHK,Bathrooms,Super_Area_SqFt,Carpet_Area_SqFt,Floor_Number,Total_Floors,Age_of_Property,Furnishing_Status,Parking,Lift_Available,Gated_Community,Price_INR_Lakhs
+PROP-00001,Hyderabad,Premium,15.5,15.0,Apartment,3,3,1418,1065.0,2,2,1,Unfurnished,2,0,0,84.74
+PROP-00002,Delhi,Premium,15.7,6.8,Independent House,4,5,3021,2125.7,1,4,4,Unfurnished,2,0,1,286.62
+PROP-00003,Chennai,Mid-Range,14.5,25.0,Apartment,1,1,557,464.4,2,12,2,Unfurnished,0,1,0,39.19
+PROP-00004,Pune,Premium,14.8,27.8,Apartment,2,1,1811,1505.4,1,12,13,Semi-Furnished,1,1,0,105.45
+PROP-00005,Ahmedabad,Affordable,15.9,12.7,Builder Floor,5,4,2893,2116.9,5,8,11,Semi-Furnished,0,1,1,77.45
+PROP-00006,Jaipur,Premium,2.2,14.0,Apartment,5,5,3357,2652.5,1,12,30,Semi-Furnished,1,1,1,141.3
+PROP-00007,Hyderabad,Premium,5.4,29.5,Apartment,1,2,1217,907.2,4,12,32,Unfurnished,1,0,1,58.36
+PROP-00008,Hyderabad,Premium,17.6,5.1,Villa,5,5,2435,1723.4,3,10,5,Furnished,0,0,1,201.59
+PROP-00009,Ahmedabad,Mid-Range,9.9,24.4,Apartment,2,3,1028,819.2,2,4,34,Semi-Furnished,2,1,0,48.3
+PROP-00010,Delhi,Mid-Range,3.3,17.5,Apartment,1,1,803,655.9,5,7,21,Furnished,2,0,1,42.98
+PROP-00011,Delhi,Affordable,9.2,26.5,Apartment,2,2,1527,1251.3,1,13,11,Semi-Furnished,1,1,1,63.74
+PROP-00012,Jaipur,Mid-Range,11.7,9.5,Apartment,5,4,3150,2226.6,5,6,14,Unfurnished,2,0,1,109.44
+PROP-00013,Pune,Mid-Range,14.9,9.6,Independent House,4,4,2553,1971.6,4,11,15,Semi-Furnished,0,0,1,126.51
+PROP-00014,Chennai,Mid-Range,14.7,10.4,Apartment,4,3,1942,1328.9,4,13,6,Furnished,1,0,1,93.95
+PROP-00015,Delhi,Mid-Range,1.1,1.5,Apartment,2,3,1312,913.5,5,9,31,Unfurnished,0,0,0,74.36
+PROP-00016,Mumbai,Affordable,8.3,5.9,Apartment,2,1,882,612.6,3,9,0,Semi-Furnished,0,1,0,59.78
+PROP-00017,Bengaluru,Affordable,0.6,29.8,Builder Floor,3,4,1276,880.8,2,4,2,Semi-Furnished,0,0,1,62.75
+PROP-00018,Ahmedabad,Affordable,16.0,8.2,Apartment,1,1,915,677.2,1,8,9,Unfurnished,1,0,0,13.28
+PROP-00019,Chennai,Mid-Range,3.3,1.6,Independent House,2,2,1020,759.3,5,5,5,Semi-Furnished,1,1,1,43.21
+PROP-00020,Pune,Mid-Range,11.3,9.1,Apartment,4,3,2547,2051.9,3,3,2,Unfurnished,2,1,0,117.5
+PROP-00021,Hyderabad,Mid-Range,10.4,12.8,Builder Floor,1,1,854,631.4,5,9,13,Unfurnished,1,0,1,25.12
+PROP-00022,Delhi,Affordable,11.3,16.9,Apartment,1,2,594,418.9,2,5,13,Furnished,2,0,0,35.06
+PROP-00023,Jaipur,Premium,10.2,3.0,Apartment,3,2,2104,1789.3,5,6,4,Semi-Furnished,1,1,1,92.82
+PROP-00024,Chennai,Mid-Range,12.9,23.9,Apartment,2,2,1324,1109.0,5,7,29,Semi-Furnished,0,1,1,46.95
+PROP-00025,Hyderabad,Affordable,11.3,24.9,Apartment,3,4,1837,1290.2,2,8,31,Semi-Furnished,0,0,0,56.04
+PROP-00026,Ahmedabad,Affordable,1.8,7.2,Independent House,1,1,876,652.9,3,11,25,Furnished,0,1,0,27.65
+PROP-00027,Bengaluru,Mid-Range,6.7,24.2,Villa,3,2,1090,774.2,4,8,18,Semi-Furnished,1,1,1,82.13
+PROP-00028,Ahmedabad,Mid-Range,9.9,11.5,Villa,2,2,1795,1530.5,2,13,34,Semi-Furnished,1,1,1,68.28
+PROP-00029,Ahmedabad,Affordable,6.0,13.3,Apartment,4,4,2555,1901.1,1,8,12,Unfurnished,2,1,1,74.02
+PROP-00030,Pune,Affordable,13.7,28.2,Independent House,3,2,1714,1195.8,2,15,15,Semi-Furnished,0,1,0,76.04
+PROP-00031,Hyderabad,Affordable,5.9,26.9,Apartment,3,2,2102,1704.4,3,15,0,Semi-Furnished,0,1,0,73.54
+PROP-00032,Jaipur,Affordable,15.0,11.9,Builder Floor,3,3,2042,1650.2,1,7,25,Semi-Furnished,2,1,0,62.72
+PROP-00033,Mumbai,Affordable,2.8,15.2,Independent House,1,1,1270,918.7,2,12,3,Semi-Furnished,0,1,1,87.76
+PROP-00034,Delhi,Premium,13.9,9.3,Villa,3,2,1303,961.4,5,8,23,Unfurnished,1,0,0,122.66
+PROP-00035,Bengaluru,Mid-Range,3.5,15.9,Independent House,2,2,1748,1319.2,1,14,28,Furnished,0,1,0,102.27
+PROP-00036,Ahmedabad,Mid-Range,9.6,20.8,Villa,2,2,547,398.3,1,12,7,Furnished,1,1,1,33.95
+PROP-00037,Ahmedabad,Mid-Range,5.9,3.7,Villa,4,3,2541,1860.0,3,6,22,Semi-Furnished,2,0,1,112.39
+PROP-00038,Bengaluru,Mid-Range,11.5,27.7,Apartment,4,4,2324,1915.6,1,6,10,Semi-Furnished,0,1,0,128.08
+PROP-00039,Mumbai,Affordable,4.0,21.8,Villa,2,3,1384,1128.4,1,14,14,Semi-Furnished,1,1,0,116.9
+PROP-00040,Pune,Affordable,14.4,3.8,Apartment,2,2,1590,1279.4,1,9,19,Semi-Furnished,1,1,0,64.92
+PROP-00041,Delhi,Affordable,10.4,26.2,Apartment,2,2,1452,1166.9,1,11,8,Semi-Furnished,2,1,1,84.2
+PROP-00042,Chennai,Mid-Range,17.2,22.6,Independent House,4,5,2437,1886.1,5,11,28,Semi-Furnished,2,0,0,93.84
+PROP-00043,Pune,Mid-Range,12.9,10.1,Apartment,4,4,2767,2056.3,1,4,14,Unfurnished,0,0,1,109.2
+PROP-00044,Mumbai,Mid-Range,11.0,16.1,Villa,1,1,781,632.4,3,5,16,Unfurnished,1,0,1,69.72
+PROP-00045,Chennai,Mid-Range,15.0,25.9,Apartment,3,3,1711,1199.3,4,14,29,Semi-Furnished,2,1,0,73.82
+PROP-00046,Hyderabad,Premium,4.1,29.1,Apartment,1,1,492,347.1,4,5,8,Semi-Furnished,0,0,0,26.37
+PROP-00047,Delhi,Affordable,11.5,9.2,Independent House,4,4,1829,1285.3,4,14,16,Unfurnished,2,0,1,96.02
+PROP-00048,Mumbai,Mid-Range,7.1,19.9,Apartment,2,1,1207,980.0,2,6,35,Unfurnished,0,1,1,86.73
+PROP-00049,Pune,Mid-Range,13.4,25.9,Villa,3,2,1474,1159.3,5,13,14,Semi-Furnished,1,1,1,90.52
+PROP-00050,Ahmedabad,Mid-Range,0.6,29.7,Villa,3,3,1842,1401.8,1,10,4,Semi-Furnished,2,0,0,97.27
+PROP-00051,Ahmedabad,Mid-Range,7.8,3.1,Independent House,2,3,1437,1100.3,1,3,10,Semi-Furnished,1,1,1,60.25
+PROP-00052,Ahmedabad,Mid-Range,11.8,15.6,Apartment,2,3,1652,1369.4,5,5,34,Semi-Furnished,2,0,0,49.17
+PROP-00053,Hyderabad,Affordable,8.4,26.3,Independent House,4,5,2783,1953.4,1,15,27,Furnished,1,1,0,114.65
+PROP-00054,Pune,Mid-Range,4.4,1.1,Apartment,5,4,2922,2188.5,1,4,29,Unfurnished,0,1,1,122.02
+PROP-00055,Pune,Premium,8.5,13.7,Apartment,2,2,467,381.5,1,5,9,Furnished,2,0,1,35.05
+PROP-00056,Hyderabad,Mid-Range,15.3,17.9,Apartment,3,3,1602,1279.1,1,4,30,Unfurnished,1,0,1,55.03
+PROP-00057,Delhi,Premium,3.9,16.3,Apartment,6,6,3033,2300.0,1,10,14,Semi-Furnished,0,0,0,254.04
+PROP-00058,Bengaluru,Mid-Range,6.7,22.3,Apartment,4,4,2068,1489.7,3,13,28,Unfurnished,0,1,1,111.1
+PROP-00059,Ahmedabad,Mid-Range,17.8,2.9,Apartment,3,3,1076,915.0,4,15,31,Unfurnished,1,0,0,26.12
+PROP-00060,Ahmedabad,Mid-Range,16.4,23.8,Apartment,3,2,2260,1702.7,1,14,7,Unfurnished,1,0,0,79.49
+PROP-00061,Pune,Mid-Range,0.8,9.2,Villa,3,4,892,747.5,5,14,33,Unfurnished,2,0,0,46.32
+PROP-00062,Bengaluru,Premium,9.6,24.9,Apartment,1,2,516,423.1,1,14,22,Furnished,0,1,1,41.28
+PROP-00063,Bengaluru,Affordable,1.4,13.2,Apartment,3,2,2379,1986.6,4,9,26,Semi-Furnished,1,0,0,96.24
+PROP-00064,Hyderabad,Mid-Range,16.6,2.2,Apartment,2,2,2021,1380.4,5,13,27,Furnished,2,0,1,86.1
+PROP-00065,Pune,Mid-Range,8.1,29.0,Apartment,6,6,2758,2112.4,3,10,6,Semi-Furnished,2,0,1,141.22
+PROP-00066,Bengaluru,Premium,7.6,23.6,Villa,3,4,1502,1091.5,3,3,26,Semi-Furnished,2,1,1,143.08
+PROP-00067,Bengaluru,Mid-Range,5.1,11.1,Builder Floor,4,5,3056,2228.8,1,2,7,Unfurnished,0,0,1,156.65
+PROP-00068,Mumbai,Premium,10.3,8.8,Villa,4,4,1735,1264.1,2,3,9,Semi-Furnished,0,1,0,249.1
+PROP-00069,Ahmedabad,Premium,2.8,18.1,Villa,5,6,2701,2026.0,5,6,4,Semi-Furnished,1,0,0,182.21
+PROP-00070,Delhi,Affordable,14.4,29.6,Apartment,3,4,755,569.2,2,8,6,Furnished,1,0,0,45.89
+PROP-00071,Ahmedabad,Premium,8.9,9.4,Builder Floor,1,2,746,592.4,1,10,35,Furnished,0,1,1,30.17
+PROP-00072,Delhi,Premium,10.3,28.5,Apartment,4,3,2838,2083.3,4,9,11,Unfurnished,0,0,0,211.23
+PROP-00073,Chennai,Affordable,15.2,10.6,Apartment,4,5,2994,2182.9,4,7,13,Semi-Furnished,0,1,0,94.05
+PROP-00074,Mumbai,Mid-Range,3.5,21.4,Apartment,4,4,3325,2476.8,1,12,17,Semi-Furnished,1,1,1,262.4
+PROP-00075,Ahmedabad,Affordable,3.3,12.1,Apartment,3,2,1440,1157.1,1,14,25,Semi-Furnished,2,1,0,38.54
+PROP-00076,Mumbai,Mid-Range,7.7,3.5,Independent House,1,2,517,351.6,1,5,20,Unfurnished,0,1,1,25.17
+PROP-00077,Mumbai,Affordable,14.2,28.1,Apartment,6,6,3439,2800.9,1,5,19,Semi-Furnished,0,1,0,191.6
+PROP-00078,Pune,Mid-Range,1.2,5.8,Apartment,5,5,2284,1692.5,4,15,30,Semi-Furnished,0,0,0,99.35
+PROP-00079,Bengaluru,Mid-Range,14.4,28.4,Apartment,2,2,1203,942.8,1,15,17,Unfurnished,2,0,0,56.57
+PROP-00080,Hyderabad,Mid-Range,9.1,4.0,Builder Floor,4,4,2780,2271.5,4,6,27,Semi-Furnished,2,1,0,120.87
+PROP-00081,Pune,Affordable,10.2,8.7,Independent House,5,4,3207,2475.6,1,9,32,Unfurnished,1,0,0,89.05
+PROP-00082,Delhi,Mid-Range,10.2,27.7,Builder Floor,3,4,1318,1049.8,5,10,24,Furnished,0,0,0,89.41
+PROP-00083,Hyderabad,Mid-Range,1.2,20.1,Independent House,4,3,2798,2366.0,4,10,1,Unfurnished,0,0,0,141.3
+PROP-00084,Ahmedabad,Mid-Range,4.6,6.5,Builder Floor,4,4,2852,1954.7,2,14,9,Unfurnished,2,0,0,95.79
+PROP-00085,Ahmedabad,Affordable,13.6,18.2,Apartment,4,3,1980,1471.0,3,3,22,Unfurnished,1,1,0,51.91
+PROP-00086,Ahmedabad,Affordable,7.5,6.2,Apartment,4,5,2379,2014.6,1,9,17,Furnished,0,0,1,81.79
+PROP-00087,Hyderabad,Mid-Range,10.2,26.4,Apartment,1,2,1272,1056.7,1,5,10,Semi-Furnished,2,0,1,60.57
+PROP-00088,Bengaluru,Premium,17.0,2.4,Apartment,4,4,3284,2597.7,3,12,12,Unfurnished,1,0,0,232.08
+PROP-00089,Ahmedabad,Affordable,1.0,16.4,Independent House,6,6,3449,2487.7,1,10,2,Unfurnished,1,1,1,111.39
+PROP-00090,Bengaluru,Mid-Range,8.2,2.8,Apartment,6,6,3443,2546.1,4,12,8,Semi-Furnished,1,0,0,221.04
+PROP-00091,Ahmedabad,Affordable,6.6,21.2,Apartment,4,5,2698,2251.3,2,14,28,Semi-Furnished,0,1,0,81.27
+PROP-00092,Pune,Mid-Range,2.1,28.1,Villa,1,2,579,466.5,1,13,0,Unfurnished,2,0,0,36.88
+PROP-00093,Delhi,Affordable,17.1,25.1,Apartment,2,1,1568,1146.9,3,13,30,Furnished,2,0,0,70.67
+PROP-00094,Delhi,Mid-Range,17.3,11.8,Apartment,3,3,1807,1271.8,3,13,12,Unfurnished,0,0,0,104.17
+PROP-00095,Mumbai,Mid-Range,5.7,7.9,Apartment,4,5,3378,2771.8,4,10,29,Semi-Furnished,2,0,1,253.97
+PROP-00096,Pune,Affordable,17.1,4.5,Villa,3,2,2118,1659.9,1,7,9,Unfurnished,0,0,1,72.73
+PROP-00097,Delhi,Affordable,0.8,26.3,Apartment,3,4,2085,1779.4,3,6,29,Semi-Furnished,1,0,0,90.24
+PROP-00098,Ahmedabad,Mid-Range,17.7,3.4,Apartment,1,1,897,675.6,5,7,20,Semi-Furnished,2,1,0,27.53
+PROP-00099,Ahmedabad,Mid-Range,15.1,19.2,Apartment,5,6,2871,2132.7,2,10,30,Semi-Furnished,0,0,1,94.6
+PROP-00100,Jaipur,Premium,4.0,11.7,Independent House,1,1,1476,1080.9,5,13,2,Semi-Furnished,2,1,1,90.35
+PROP-00101,Chennai,Mid-Range,10.9,29.9,Apartment,1,2,730,559.7,4,7,28,Furnished,0,1,0,15.37
+PROP-00102,Pune,Premium,14.4,15.8,Apartment,6,6,3463,2556.0,3,10,9,Furnished,2,0,1,245.79
+PROP-00103,Mumbai,Mid-Range,5.9,16.9,Builder Floor,2,1,1029,713.3,5,7,12,Semi-Furnished,1,1,0,71.41
+PROP-00104,Jaipur,Affordable,6.5,27.6,Independent House,1,1,499,367.4,5,10,1,Semi-Furnished,0,0,1,17.86
+PROP-00105,Hyderabad,Affordable,11.4,29.1,Apartment,1,2,687,494.2,2,13,34,Furnished,2,0,1,31.16
+PROP-00106,Pune,Mid-Range,2.8,17.9,Apartment,2,1,1830,1513.0,5,7,23,Unfurnished,0,1,0,84.6
+PROP-00107,Delhi,Affordable,2.3,24.1,Apartment,1,2,763,551.2,1,7,35,Unfurnished,2,1,1,31.7
+PROP-00108,Mumbai,Premium,4.6,19.4,Independent House,6,5,3020,2303.0,1,4,20,Unfurnished,2,1,1,366.09
+PROP-00109,Ahmedabad,Mid-Range,13.4,13.4,Apartment,3,3,2013,1612.6,1,8,5,Furnished,0,0,1,86.35
+PROP-00110,Chennai,Mid-Range,6.7,2.7,Builder Floor,2,2,1438,1016.5,2,8,12,Unfurnished,1,1,1,63.76
+PROP-00111,Delhi,Mid-Range,9.2,21.8,Independent House,1,2,459,356.0,5,5,15,Unfurnished,1,0,1,31.49
+PROP-00112,Ahmedabad,Mid-Range,3.7,21.3,Villa,3,4,1913,1592.6,4,15,5,Semi-Furnished,1,0,0,87.09
+PROP-00113,Mumbai,Mid-Range,3.7,4.4,Apartment,1,1,911,715.3,4,14,33,Unfurnished,1,0,1,51.34
+PROP-00114,Bengaluru,Affordable,11.8,7.7,Independent House,6,5,3434,2633.3,1,6,34,Unfurnished,0,0,1,134.06
+PROP-00115,Ahmedabad,Affordable,2.1,22.2,Independent House,2,2,1338,1111.9,3,15,20,Semi-Furnished,1,0,1,46.26
+PROP-00116,Chennai,Affordable,12.1,5.3,Independent House,4,4,1898,1614.3,2,5,21,Unfurnished,0,0,0,66.95
+PROP-00117,Hyderabad,Affordable,7.3,21.0,Apartment,2,3,506,418.9,3,7,25,Furnished,2,0,1,21.22
+PROP-00118,Pune,Mid-Range,12.1,21.8,Independent House,2,3,849,639.7,2,3,24,Unfurnished,2,1,0,48.31
+PROP-00119,Delhi,Affordable,7.0,11.2,Independent House,1,1,1083,855.7,2,10,2,Furnished,0,1,1,64.93
+PROP-00120,Pune,Affordable,15.3,8.5,Builder Floor,1,2,607,470.3,5,8,19,Semi-Furnished,2,0,0,15.34
+PROP-00121,Bengaluru,Premium,1.2,11.8,Villa,4,3,2665,1957.7,3,5,27,Unfurnished,2,0,0,232.06
+PROP-00122,Pune,Premium,16.1,11.4,Apartment,5,4,3334,2528.4,3,6,29,Unfurnished,0,0,1,184.83
+PROP-00123,Ahmedabad,Mid-Range,5.0,18.6,Apartment,5,4,3456,2866.0,1,15,21,Semi-Furnished,2,0,0,114.14
+PROP-00124,Delhi,Mid-Range,1.0,22.6,Independent House,2,3,1260,924.9,4,11,32,Semi-Furnished,2,0,0,81.63
+PROP-00125,Ahmedabad,Mid-Range,10.2,26.0,Builder Floor,4,3,2856,2399.4,3,4,21,Unfurnished,0,0,0,82.96
+PROP-00126,Bengaluru,Affordable,4.2,1.9,Villa,3,3,1987,1705.8,2,3,13,Furnished,1,1,0,116.69
+PROP-00127,Mumbai,Mid-Range,8.4,22.1,Apartment,1,2,589,433.0,4,4,15,Semi-Furnished,2,1,0,44.78
+PROP-00128,Ahmedabad,Affordable,14.5,10.1,Apartment,2,3,726,509.7,1,5,24,Furnished,1,0,0,13.25
+PROP-00129,Ahmedabad,Mid-Range,14.3,25.3,Villa,3,4,2121,1807.7,3,12,31,Unfurnished,0,0,1,78.22
+PROP-00130,Bengaluru,Premium,10.9,3.2,Independent House,4,3,1742,1238.2,5,5,8,Unfurnished,1,1,0,144.88
+PROP-00131,Ahmedabad,Mid-Range,17.6,17.0,Apartment,1,1,475,389.0,3,5,10,Semi-Furnished,1,1,0,26.92
+PROP-00132,Jaipur,Premium,8.5,16.9,Apartment,5,5,3287,2258.3,1,2,23,Unfurnished,2,0,0,137.94
+PROP-00133,Bengaluru,Mid-Range,0.9,10.5,Builder Floor,4,5,2678,1934.6,2,11,27,Unfurnished,1,1,1,131.33
+PROP-00134,Delhi,Mid-Range,14.8,29.1,Apartment,3,3,1982,1440.6,1,13,14,Unfurnished,1,0,1,120.35
+PROP-00135,Bengaluru,Mid-Range,4.1,4.1,Apartment,6,6,3461,2538.7,3,9,23,Unfurnished,2,1,0,180.98
+PROP-00136,Ahmedabad,Mid-Range,3.3,5.0,Apartment,6,5,3412,2884.8,2,14,0,Semi-Furnished,1,0,0,133.84
+PROP-00137,Jaipur,Mid-Range,1.4,19.7,Apartment,5,4,3421,2434.2,1,11,10,Unfurnished,2,0,0,98.94
+PROP-00138,Bengaluru,Affordable,6.0,15.9,Apartment,3,3,1239,881.2,4,12,34,Furnished,2,1,1,71.26
+PROP-00139,Hyderabad,Mid-Range,6.0,8.7,Villa,5,4,3137,2523.7,1,6,20,Unfurnished,2,0,0,174.21
+PROP-00140,Ahmedabad,Affordable,5.6,9.8,Villa,2,2,1989,1693.5,2,14,31,Semi-Furnished,0,0,1,48.2
+PROP-00141,Bengaluru,Mid-Range,10.8,5.6,Villa,5,6,2665,1998.9,5,10,7,Semi-Furnished,2,1,1,204.26
+PROP-00142,Bengaluru,Affordable,13.6,26.2,Villa,6,6,3072,2516.5,1,3,10,Semi-Furnished,2,0,1,178.9
+PROP-00143,Jaipur,Mid-Range,16.9,17.5,Apartment,1,1,948,649.9,2,3,35,Furnished,0,0,1,23.16
+PROP-00144,Bengaluru,Affordable,1.9,8.1,Apartment,3,2,1817,1505.1,2,14,35,Furnished,1,1,1,82.06
+PROP-00145,Bengaluru,Affordable,2.9,12.4,Apartment,1,1,843,683.0,3,5,31,Unfurnished,1,0,0,30.75
+PROP-00146,Mumbai,Mid-Range,10.7,27.3,Apartment,1,1,1302,1095.5,2,8,11,Semi-Furnished,1,0,0,95.69
+PROP-00147,Mumbai,Affordable,1.9,26.7,Independent House,3,2,1711,1359.8,5,12,28,Furnished,2,1,0,109.84
+PROP-00148,Bengaluru,Premium,6.8,3.0,Apartment,4,3,3060,2599.3,1,12,16,Unfurnished,2,0,1,240.79
+PROP-00149,Delhi,Mid-Range,11.3,20.0,Villa,4,5,3081,2311.3,5,5,30,Semi-Furnished,0,1,0,189.54
+PROP-00150,Ahmedabad,Mid-Range,14.1,5.4,Apartment,3,4,1639,1330.6,3,10,30,Unfurnished,1,0,0,51.04
+PROP-00151,Chennai,Affordable,4.1,7.1,Apartment,2,2,1454,1178.6,1,14,15,Semi-Furnished,2,1,1,40.07
+PROP-00152,Chennai,Premium,12.1,26.1,Apartment,3,4,2069,1507.0,1,6,10,Semi-Furnished,1,1,0,119.6
+PROP-00153,Ahmedabad,Mid-Range,11.7,27.0,Apartment,5,4,3232,2733.3,1,9,35,Semi-Furnished,2,1,0,99.54
+PROP-00154,Bengaluru,Mid-Range,15.5,3.4,Villa,4,3,3429,2812.6,2,5,16,Furnished,1,0,0,246.14
+PROP-00155,Ahmedabad,Affordable,5.8,26.3,Independent House,1,2,1141,953.8,2,12,15,Semi-Furnished,2,1,1,37.24
+PROP-00156,Pune,Mid-Range,13.6,22.1,Apartment,2,1,1018,758.7,4,4,23,Furnished,2,1,1,51.03
+PROP-00157,Mumbai,Premium,13.6,23.5,Villa,5,5,2606,2166.7,2,9,33,Semi-Furnished,0,1,1,301.53
+PROP-00158,Pune,Mid-Range,4.5,24.0,Independent House,3,2,1369,1008.5,4,7,4,Semi-Furnished,2,1,1,64.48
+PROP-00159,Hyderabad,Affordable,11.3,15.7,Apartment,1,1,1059,904.0,2,10,35,Semi-Furnished,0,0,0,13.46
+PROP-00160,Hyderabad,Affordable,12.2,28.5,Apartment,1,1,544,372.3,2,8,15,Semi-Furnished,2,1,0,17.32
+PROP-00161,Ahmedabad,Affordable,5.1,6.8,Apartment,2,2,1680,1329.6,2,15,0,Furnished,2,1,1,63.08
+PROP-00162,Chennai,Mid-Range,8.2,15.6,Apartment,4,5,1645,1151.8,2,15,11,Unfurnished,0,0,1,71.83
+PROP-00163,Mumbai,Premium,8.0,10.2,Independent House,3,4,2167,1753.9,5,5,16,Furnished,0,1,0,265.54
+PROP-00164,Ahmedabad,Premium,14.0,24.9,Apartment,3,3,1060,790.2,2,2,24,Semi-Furnished,1,1,0,52.26
+PROP-00165,Bengaluru,Mid-Range,0.2,3.4,Apartment,4,4,2629,2199.7,2,8,20,Semi-Furnished,0,0,0,140.21
+PROP-00166,Delhi,Affordable,9.1,13.6,Independent House,5,4,2524,2112.8,5,10,4,Semi-Furnished,1,1,0,155.04
+PROP-00167,Chennai,Premium,3.5,23.4,Apartment,3,2,1860,1388.0,4,12,17,Semi-Furnished,0,0,1,112.74
+PROP-00168,Hyderabad,Affordable,11.7,10.1,Villa,1,1,1003,828.3,1,9,8,Semi-Furnished,0,1,0,37.27
+PROP-00169,Mumbai,Affordable,12.3,8.0,Apartment,3,4,1996,1602.0,5,10,9,Semi-Furnished,1,1,1,129.98
+PROP-00170,Jaipur,Mid-Range,9.1,8.6,Apartment,4,3,2508,1898.0,1,2,25,Unfurnished,2,0,1,81.45
+PROP-00171,Mumbai,Affordable,9.8,21.7,Apartment,3,3,1587,1177.2,1,12,28,Semi-Furnished,0,1,1,93.03
+PROP-00172,Bengaluru,Premium,5.8,9.3,Apartment,2,3,1253,899.5,3,6,5,Semi-Furnished,0,1,0,118.38
+PROP-00173,Mumbai,Premium,5.8,12.7,Apartment,3,4,1995,1379.3,4,7,21,Semi-Furnished,0,0,1,207.07
+PROP-00174,Jaipur,Mid-Range,13.5,16.8,Independent House,3,3,1533,1185.2,1,7,15,Semi-Furnished,0,1,0,66.07
+PROP-00175,Ahmedabad,Mid-Range,2.5,28.3,Villa,3,2,1671,1298.7,4,4,12,Unfurnished,0,1,1,63.04
+PROP-00176,Ahmedabad,Mid-Range,13.9,24.0,Independent House,1,1,1514,1150.5,1,8,25,Semi-Furnished,0,1,0,44.34
+PROP-00177,Delhi,Affordable,11.9,6.4,Apartment,2,2,1375,1170.3,4,7,8,Semi-Furnished,1,0,1,53.78
+PROP-00178,Jaipur,Mid-Range,15.9,26.6,Builder Floor,4,3,2636,1799.0,1,5,27,Semi-Furnished,0,0,1,75.1
+PROP-00179,Chennai,Mid-Range,4.8,25.5,Apartment,4,5,1854,1544.5,3,5,14,Semi-Furnished,2,0,0,90.53
+PROP-00180,Hyderabad,Premium,9.2,22.6,Independent House,4,5,1873,1543.6,4,4,3,Semi-Furnished,1,1,1,124.4
+PROP-00181,Chennai,Affordable,0.9,16.0,Independent House,4,3,2442,1994.1,2,14,28,Semi-Furnished,2,1,1,94.77
+PROP-00182,Chennai,Affordable,16.4,3.0,Villa,3,2,1552,1202.0,4,6,30,Unfurnished,1,1,0,61.81
+PROP-00183,Bengaluru,Mid-Range,12.2,21.6,Apartment,2,1,758,541.4,4,14,20,Unfurnished,1,0,1,44.78
+PROP-00184,Mumbai,Mid-Range,11.3,16.0,Independent House,4,5,3051,2548.6,4,13,26,Semi-Furnished,1,1,1,234.85
+PROP-00185,Hyderabad,Mid-Range,13.2,10.0,Independent House,1,1,619,503.9,2,8,5,Unfurnished,2,0,0,36.66
+PROP-00186,Pune,Premium,5.3,1.3,Apartment,3,4,2195,1821.6,4,13,12,Unfurnished,0,1,1,142.56
+PROP-00187,Delhi,Affordable,10.9,7.7,Independent House,1,2,1261,911.0,4,4,12,Unfurnished,2,1,1,72.79
+PROP-00188,Ahmedabad,Mid-Range,14.5,18.6,Apartment,2,2,1102,859.3,2,4,27,Unfurnished,0,1,0,34.19
+PROP-00189,Hyderabad,Affordable,1.8,4.3,Apartment,1,1,578,436.3,4,14,12,Furnished,0,1,1,26.94
+PROP-00190,Mumbai,Affordable,17.3,20.0,Villa,5,6,3196,2541.3,5,11,26,Unfurnished,2,0,0,212.71
+PROP-00191,Jaipur,Mid-Range,16.1,24.8,Independent House,3,4,1759,1434.4,5,11,11,Unfurnished,2,0,1,63.86
+PROP-00192,Mumbai,Mid-Range,17.3,10.2,Apartment,2,1,1495,1063.3,4,14,21,Furnished,0,0,1,112.72
+PROP-00193,Ahmedabad,Mid-Range,14.6,3.4,Apartment,5,4,2711,1928.4,4,4,7,Furnished,1,1,0,123.06
+PROP-00194,Chennai,Mid-Range,5.4,5.1,Apartment,1,1,568,390.7,5,5,20,Unfurnished,1,0,0,21.94
+PROP-00195,Ahmedabad,Mid-Range,10.6,11.4,Apartment,4,3,2172,1538.4,2,15,2,Furnished,0,0,0,79.29
+PROP-00196,Ahmedabad,Premium,2.3,24.6,Apartment,3,2,1959,1416.8,4,4,26,Unfurnished,1,1,0,92.81
+PROP-00197,Bengaluru,Affordable,13.6,19.4,Apartment,4,5,2138,1481.7,1,8,1,Semi-Furnished,2,1,0,119.47
+PROP-00198,Chennai,Affordable,2.9,26.2,Independent House,2,2,828,616.1,2,2,35,Unfurnished,1,0,1,39.88
+PROP-00199,Ahmedabad,Mid-Range,15.6,29.8,Apartment,5,5,3356,2689.9,5,6,30,Semi-Furnished,1,1,1,116.14
+PROP-00200,Mumbai,Mid-Range,4.5,6.9,Apartment,2,1,1177,968.4,2,4,20,Unfurnished,2,1,1,70.81
+PROP-00201,Hyderabad,Premium,3.1,21.1,Apartment,3,2,2519,1869.7,5,5,32,Semi-Furnished,0,1,1,131.59
+PROP-00202,Jaipur,Affordable,1.5,14.5,Apartment,4,3,2729,1896.9,3,13,29,Unfurnished,1,1,1,63.6
+PROP-00203,Bengaluru,Mid-Range,12.9,15.3,Apartment,2,2,1499,1224.2,2,5,5,Semi-Furnished,0,1,0,84.16
+PROP-00204,Ahmedabad,Premium,3.5,10.4,Apartment,2,1,848,636.4,1,13,26,Semi-Furnished,2,1,1,58.87
+PROP-00205,Ahmedabad,Mid-Range,3.7,10.9,Apartment,3,3,1355,982.7,3,14,13,Unfurnished,0,1,1,43.97
+PROP-00206,Mumbai,Mid-Range,3.2,20.6,Apartment,5,4,2911,2226.1,3,9,30,Furnished,2,1,0,243.38
+PROP-00207,Ahmedabad,Premium,5.6,19.0,Villa,6,6,3215,2747.5,3,9,31,Semi-Furnished,1,1,0,181.99
+PROP-00208,Pune,Affordable,17.0,10.2,Independent House,5,5,3308,2471.3,1,6,34,Unfurnished,0,1,1,107.19
+PROP-00209,Ahmedabad,Mid-Range,8.9,4.4,Apartment,4,3,1140,972.1,2,11,16,Unfurnished,2,1,0,55.28
+PROP-00210,Bengaluru,Premium,4.8,17.8,Apartment,3,3,2300,1668.8,1,13,6,Unfurnished,0,0,0,177.88
+PROP-00211,Pune,Affordable,3.2,22.4,Apartment,2,1,910,636.1,2,14,4,Unfurnished,0,0,0,39.09
+PROP-00212,Bengaluru,Mid-Range,0.5,17.2,Apartment,4,3,2617,1853.6,5,5,5,Semi-Furnished,1,0,1,154.08
+PROP-00213,Ahmedabad,Mid-Range,6.7,1.1,Villa,3,4,1718,1407.5,1,11,35,Semi-Furnished,2,0,0,77.03
+PROP-00214,Hyderabad,Premium,2.2,9.2,Villa,5,6,2627,2040.6,4,4,21,Semi-Furnished,1,1,0,194.44
+PROP-00215,Pune,Premium,0.7,23.6,Apartment,4,4,2540,1993.3,1,8,12,Semi-Furnished,1,0,0,160.01
+PROP-00216,Hyderabad,Premium,2.0,22.5,Apartment,6,6,3479,2971.7,3,3,16,Semi-Furnished,1,1,0,216.71
+PROP-00217,Ahmedabad,Affordable,5.9,1.3,Apartment,3,3,1940,1495.5,5,9,6,Unfurnished,0,1,0,51.68
+PROP-00218,Ahmedabad,Mid-Range,13.6,14.6,Apartment,2,1,1492,1046.0,2,13,20,Semi-Furnished,0,0,0,56.13
+PROP-00219,Jaipur,Premium,1.4,13.7,Builder Floor,3,4,2057,1664.8,1,13,15,Furnished,0,1,0,93.7
+PROP-00220,Delhi,Mid-Range,12.3,19.9,Apartment,2,2,946,678.7,3,12,28,Unfurnished,0,0,1,48.84
+PROP-00221,Mumbai,Mid-Range,11.2,4.6,Apartment,1,1,790,619.9,2,10,0,Semi-Furnished,2,1,0,60.43
+PROP-00222,Bengaluru,Affordable,15.9,19.0,Apartment,3,3,2033,1695.1,5,10,33,Furnished,1,1,1,95.29
+PROP-00223,Pune,Premium,3.5,28.5,Apartment,4,3,2968,2273.1,5,5,2,Semi-Furnished,1,1,0,197.27
+PROP-00224,Jaipur,Affordable,14.3,11.8,Apartment,5,6,2076,1529.1,4,12,15,Furnished,2,0,1,79.51
+PROP-00225,Mumbai,Affordable,15.6,10.8,Apartment,4,4,2835,2221.5,4,11,12,Unfurnished,2,0,0,170.84
+PROP-00226,Jaipur,Premium,17.6,1.8,Apartment,1,1,992,697.2,4,4,25,Semi-Furnished,2,1,0,38.77
+PROP-00227,Ahmedabad,Premium,14.6,2.7,Apartment,2,1,1821,1339.1,4,10,23,Unfurnished,1,0,0,77.86
+PROP-00228,Bengaluru,Premium,2.4,28.0,Villa,4,5,2320,1788.1,3,7,7,Unfurnished,2,0,0,223.44
+PROP-00229,Pune,Mid-Range,17.1,29.3,Apartment,3,2,1510,1095.9,5,9,17,Furnished,2,0,1,78.56
+PROP-00230,Ahmedabad,Affordable,14.7,1.2,Apartment,1,1,493,338.7,2,13,19,Unfurnished,0,1,1,13.17
+PROP-00231,Ahmedabad,Mid-Range,4.0,27.1,Independent House,2,3,674,529.3,1,6,16,Furnished,0,1,0,29.47
+PROP-00232,Delhi,Affordable,3.1,6.0,Apartment,5,4,3280,2467.3,4,14,0,Semi-Furnished,1,1,0,180.41
+PROP-00233,Jaipur,Premium,16.9,17.3,Builder Floor,4,4,2296,1722.7,4,7,6,Furnished,2,0,1,104.66
+PROP-00234,Bengaluru,Mid-Range,3.0,20.7,Builder Floor,1,2,1257,1080.3,5,9,18,Furnished,2,1,1,73.25
+PROP-00235,Jaipur,Mid-Range,14.0,11.4,Apartment,1,2,1239,867.5,2,2,9,Semi-Furnished,2,0,1,47.49
+PROP-00236,Hyderabad,Affordable,7.4,16.3,Apartment,1,1,570,403.4,3,3,19,Furnished,2,1,1,24.13
+PROP-00237,Bengaluru,Mid-Range,13.1,19.2,Independent House,4,5,3332,2791.3,3,5,5,Semi-Furnished,0,1,0,212.13
+PROP-00238,Hyderabad,Premium,1.8,6.6,Apartment,2,3,780,548.7,2,15,26,Semi-Furnished,1,0,1,48.45
+PROP-00239,Ahmedabad,Mid-Range,13.1,29.8,Apartment,5,6,2767,2338.6,4,5,6,Semi-Furnished,0,1,0,99.94
+PROP-00240,Ahmedabad,Affordable,9.3,6.9,Villa,3,2,1182,946.7,3,7,23,Unfurnished,1,0,0,32.57
+PROP-00241,Chennai,Affordable,16.2,1.3,Apartment,2,3,1473,1141.7,4,13,30,Unfurnished,0,1,1,41.42
+PROP-00242,Hyderabad,Mid-Range,3.6,28.4,Independent House,3,2,1285,938.2,3,6,12,Unfurnished,0,1,1,78.63
+PROP-00243,Mumbai,Affordable,2.1,13.4,Independent House,3,4,2965,2208.1,2,13,5,Semi-Furnished,2,0,1,224.16
+PROP-00244,Bengaluru,Premium,3.7,12.6,Independent House,1,1,550,455.8,5,5,0,Unfurnished,2,0,1,48.92
+PROP-00245,Pune,Mid-Range,1.6,9.0,Independent House,2,1,1524,1052.1,3,3,12,Semi-Furnished,2,0,1,75.52
+PROP-00246,Chennai,Affordable,17.6,1.7,Villa,2,1,1302,1065.5,4,4,4,Semi-Furnished,1,1,1,45.18
+PROP-00247,Pune,Mid-Range,2.4,8.7,Apartment,2,2,1282,1062.8,3,3,31,Semi-Furnished,0,1,1,49.54
+PROP-00248,Delhi,Mid-Range,3.8,12.4,Builder Floor,1,1,1038,837.7,2,10,35,Furnished,1,0,1,63.19
+PROP-00249,Delhi,Affordable,14.6,16.1,Builder Floor,4,3,3233,2230.2,5,5,35,Furnished,2,1,0,135.62
+PROP-00250,Delhi,Mid-Range,4.6,14.3,Independent House,2,2,1605,1306.0,2,10,33,Furnished,1,1,0,96.52
+PROP-00251,Pune,Affordable,4.2,26.5,Independent House,3,4,1725,1397.5,5,10,21,Semi-Furnished,0,0,0,60.82
+PROP-00252,Chennai,Mid-Range,12.2,27.4,Villa,3,3,1625,1108.8,3,5,11,Unfurnished,1,0,1,86.96
+PROP-00253,Delhi,Premium,7.3,10.2,Apartment,4,4,3440,2891.7,1,2,16,Furnished,2,1,0,326.03
+PROP-00254,Mumbai,Premium,15.1,28.8,Independent House,2,2,1484,1044.4,1,4,9,Unfurnished,0,1,0,153.91
+PROP-00255,Mumbai,Affordable,11.6,26.1,Apartment,2,2,1492,1272.6,5,5,30,Unfurnished,2,1,1,76.62
+PROP-00256,Hyderabad,Mid-Range,5.3,27.9,Apartment,2,2,1450,1004.5,3,9,15,Unfurnished,2,1,1,80.52
+PROP-00257,Hyderabad,Affordable,10.8,21.5,Apartment,1,1,1447,1046.0,2,15,13,Semi-Furnished,2,0,1,58.56
+PROP-00258,Ahmedabad,Mid-Range,15.6,6.7,Villa,1,1,723,581.5,5,8,24,Semi-Furnished,1,0,1,41.94
+PROP-00259,Ahmedabad,Affordable,6.7,6.7,Villa,3,2,2293,1615.9,4,10,13,Unfurnished,0,0,1,62.52
+PROP-00260,Bengaluru,Mid-Range,13.3,27.4,Apartment,1,2,526,375.2,4,6,12,Semi-Furnished,0,0,1,29.02
+PROP-00261,Ahmedabad,Affordable,7.6,15.7,Apartment,1,1,1139,776.8,4,4,8,Unfurnished,1,0,0,25.16
+PROP-00262,Chennai,Premium,9.9,26.8,Apartment,2,1,1066,883.5,1,5,2,Unfurnished,1,1,0,67.26
+PROP-00263,Mumbai,Premium,13.3,21.9,Apartment,3,2,1339,919.6,1,8,1,Unfurnished,0,0,0,146.32
+PROP-00264,Ahmedabad,Affordable,1.3,7.2,Apartment,3,4,2758,2189.5,4,14,14,Unfurnished,2,1,1,85.9
+PROP-00265,Jaipur,Mid-Range,8.3,12.2,Villa,3,2,2279,1788.6,1,5,35,Semi-Furnished,2,0,1,76.34
+PROP-00266,Ahmedabad,Affordable,1.9,29.1,Apartment,6,5,3472,2680.5,4,15,9,Unfurnished,1,1,0,97.88
+PROP-00267,Mumbai,Mid-Range,13.1,1.6,Apartment,2,3,1521,1137.0,1,10,23,Unfurnished,2,1,1,116.49
+PROP-00268,Ahmedabad,Affordable,11.0,21.7,Apartment,5,5,3282,2408.7,2,6,11,Unfurnished,1,1,0,99.3
+PROP-00269,Ahmedabad,Affordable,6.0,29.4,Apartment,2,2,587,500.3,4,10,10,Semi-Furnished,1,1,1,23.51
+PROP-00270,Ahmedabad,Mid-Range,1.6,4.0,Independent House,3,4,1988,1632.9,4,11,5,Furnished,1,1,1,100.44
+PROP-00271,Ahmedabad,Mid-Range,16.7,8.9,Apartment,5,4,2887,2442.7,4,11,20,Semi-Furnished,1,1,0,102.71
+PROP-00272,Ahmedabad,Mid-Range,5.8,16.9,Apartment,3,3,2072,1682.7,4,14,23,Semi-Furnished,2,1,0,76.82
+PROP-00273,Ahmedabad,Mid-Range,5.1,25.5,Villa,5,6,3297,2733.9,1,11,12,Furnished,0,0,0,157.67
+PROP-00274,Bengaluru,Affordable,2.0,15.7,Apartment,3,3,1409,1202.7,5,5,18,Unfurnished,2,1,0,70.2
+PROP-00275,Pune,Affordable,10.5,2.7,Independent House,1,1,551,419.7,2,7,17,Unfurnished,2,1,1,23.71
+PROP-00276,Delhi,Mid-Range,4.9,4.7,Builder Floor,5,6,2811,2370.4,1,14,9,Semi-Furnished,2,1,1,190.56
+PROP-00277,Mumbai,Mid-Range,15.2,11.9,Villa,1,2,657,451.9,5,5,24,Unfurnished,0,1,1,54.47
+PROP-00278,Bengaluru,Affordable,12.4,10.4,Builder Floor,4,3,2783,1946.5,1,8,19,Semi-Furnished,0,0,1,105.96
+PROP-00279,Chennai,Mid-Range,0.3,7.4,Apartment,4,3,2687,2064.3,3,9,2,Semi-Furnished,1,0,0,118.11
+PROP-00280,Chennai,Mid-Range,10.3,25.4,Apartment,5,6,3025,2304.2,3,9,17,Unfurnished,2,1,1,132.19
+PROP-00281,Ahmedabad,Mid-Range,4.3,1.8,Apartment,2,1,1911,1450.2,4,14,14,Semi-Furnished,2,1,0,65.14
+PROP-00282,Ahmedabad,Premium,0.5,25.1,Apartment,6,6,3182,2471.4,1,9,28,Semi-Furnished,2,1,1,170.95
+PROP-00283,Mumbai,Mid-Range,11.2,27.7,Apartment,2,1,968,752.0,1,2,11,Unfurnished,0,0,0,65.52
+PROP-00284,Mumbai,Mid-Range,3.8,19.3,Apartment,2,3,1775,1485.1,3,5,34,Furnished,1,0,1,136.14
+PROP-00285,Bengaluru,Mid-Range,16.2,19.1,Apartment,2,3,821,609.4,3,10,22,Semi-Furnished,2,1,1,54.26
+PROP-00286,Delhi,Affordable,10.4,5.3,Apartment,6,6,2789,2055.3,4,12,4,Unfurnished,1,0,0,149.41
+PROP-00287,Ahmedabad,Affordable,3.9,17.5,Villa,5,4,2629,2119.9,4,11,14,Unfurnished,2,1,0,92.56
+PROP-00288,Delhi,Affordable,17.6,11.9,Apartment,5,5,2910,2318.5,1,12,31,Unfurnished,0,1,0,121.12
+PROP-00289,Bengaluru,Premium,9.9,7.6,Apartment,4,5,2782,2307.3,5,5,9,Unfurnished,1,0,0,217.7
+PROP-00290,Ahmedabad,Affordable,3.1,17.9,Apartment,1,2,1391,1023.3,3,3,25,Unfurnished,1,1,1,23.76
+PROP-00291,Chennai,Mid-Range,9.4,1.0,Villa,1,1,657,447.5,5,15,28,Unfurnished,2,1,1,46.02
+PROP-00292,Ahmedabad,Mid-Range,17.3,9.0,Apartment,5,5,3285,2792.0,5,9,24,Furnished,0,0,1,136.05
+PROP-00293,Jaipur,Mid-Range,7.8,20.0,Independent House,3,4,1953,1343.6,1,12,3,Furnished,0,1,0,88.79
+PROP-00294,Ahmedabad,Premium,7.8,14.2,Apartment,1,1,737,591.4,3,15,13,Semi-Furnished,0,1,0,42.89
+PROP-00295,Chennai,Mid-Range,8.4,5.2,Apartment,5,6,3278,2418.9,3,4,12,Semi-Furnished,0,0,0,143.69
+PROP-00296,Chennai,Affordable,5.2,1.0,Builder Floor,6,5,3483,2634.0,3,14,12,Semi-Furnished,2,1,0,123.49
+PROP-00297,Jaipur,Mid-Range,3.1,8.8,Apartment,2,3,1809,1503.0,2,7,31,Semi-Furnished,2,1,0,56.47
+PROP-00298,Hyderabad,Mid-Range,10.5,16.9,Apartment,4,3,2799,2114.7,3,10,0,Furnished,0,0,1,145.4
+PROP-00299,Hyderabad,Affordable,16.1,16.5,Apartment,2,1,560,395.4,3,7,19,Semi-Furnished,2,0,0,14.39
+PROP-00300,Pune,Mid-Range,13.3,4.8,Apartment,1,1,734,598.8,1,4,35,Semi-Furnished,1,1,1,22.19
+PROP-00301,Hyderabad,Mid-Range,1.9,18.8,Apartment,3,3,1293,883.9,2,14,31,Furnished,2,1,1,60.46
+PROP-00302,Ahmedabad,Affordable,7.3,30.0,Apartment,3,2,2452,1788.6,1,6,21,Semi-Furnished,0,0,1,69.79
+PROP-00303,Bengaluru,Premium,0.3,18.0,Apartment,2,2,857,665.8,5,5,35,Unfurnished,2,0,1,55.47
+PROP-00304,Bengaluru,Mid-Range,5.7,16.3,Builder Floor,2,1,554,420.4,4,4,14,Unfurnished,1,1,1,30.67
+PROP-00305,Chennai,Mid-Range,12.1,19.1,Apartment,4,5,2490,1971.2,2,15,22,Semi-Furnished,2,0,0,101.93
+PROP-00306,Bengaluru,Affordable,5.4,26.5,Apartment,5,4,2799,2095.5,2,13,19,Unfurnished,1,0,1,110.19
+PROP-00307,Delhi,Affordable,15.2,28.4,Independent House,3,3,2705,2029.6,1,11,1,Unfurnished,2,0,0,120.29
+PROP-00308,Pune,Mid-Range,8.7,2.2,Apartment,5,6,2888,2145.1,2,12,1,Unfurnished,1,1,1,140.13
+PROP-00309,Mumbai,Mid-Range,12.1,6.9,Independent House,4,3,2899,2434.3,5,11,32,Unfurnished,2,1,1,220.31
+PROP-00310,Ahmedabad,Mid-Range,15.9,4.4,Apartment,4,3,2287,1562.3,1,14,6,Furnished,1,0,0,96.27
+PROP-00311,Bengaluru,Mid-Range,12.4,23.4,Villa,3,4,2034,1727.1,1,3,12,Semi-Furnished,0,1,1,143.19
+PROP-00312,Delhi,Affordable,16.2,2.3,Builder Floor,5,4,3064,2281.1,5,5,22,Unfurnished,2,1,1,142.55
+PROP-00313,Mumbai,Mid-Range,14.6,27.2,Apartment,3,4,1511,1126.7,3,11,20,Semi-Furnished,2,1,1,111.97
+PROP-00314,Delhi,Premium,10.3,1.6,Independent House,1,1,748,606.4,1,15,18,Unfurnished,1,1,1,62.83
+PROP-00315,Delhi,Mid-Range,5.5,18.5,Villa,3,4,2744,2057.7,3,10,35,Semi-Furnished,0,0,0,172.25
+PROP-00316,Mumbai,Mid-Range,5.5,9.0,Independent House,3,2,1291,1021.2,4,15,28,Semi-Furnished,2,0,1,108.11
+PROP-00317,Delhi,Premium,15.8,14.6,Apartment,5,4,3436,2895.4,2,7,33,Unfurnished,2,0,1,257.74
+PROP-00318,Pune,Affordable,1.2,13.8,Apartment,3,4,1713,1425.8,2,11,23,Semi-Furnished,2,1,0,70.39
+PROP-00319,Mumbai,Mid-Range,17.0,22.7,Apartment,5,6,3048,2355.4,4,9,35,Unfurnished,2,0,1,204.1
+PROP-00320,Jaipur,Premium,6.0,15.4,Builder Floor,1,2,579,468.4,3,14,21,Semi-Furnished,1,0,1,23.26
+PROP-00321,Chennai,Mid-Range,13.4,13.2,Apartment,4,3,2461,1847.3,5,11,19,Furnished,0,1,0,113.33
+PROP-00322,Bengaluru,Affordable,6.1,22.2,Apartment,3,3,1817,1489.4,2,8,29,Furnished,0,1,1,97.37
+PROP-00323,Mumbai,Premium,17.2,27.8,Independent House,3,3,1861,1322.5,2,5,31,Unfurnished,0,0,0,169.95
+PROP-00324,Bengaluru,Affordable,0.8,24.0,Apartment,1,1,1259,866.5,1,6,2,Semi-Furnished,0,1,0,60.32
+PROP-00325,Chennai,Affordable,6.5,22.4,Villa,6,5,3413,2653.0,4,4,32,Semi-Furnished,2,0,1,127.4
+PROP-00326,Pune,Affordable,15.6,15.1,Apartment,2,2,1648,1184.5,3,4,24,Furnished,2,1,1,69.86
+PROP-00327,Hyderabad,Mid-Range,5.1,27.1,Villa,4,4,3044,2469.2,2,9,32,Unfurnished,0,1,1,145.43
+PROP-00328,Bengaluru,Mid-Range,5.1,15.1,Apartment,3,2,1746,1219.1,4,4,25,Semi-Furnished,1,1,1,92.42
+PROP-00329,Pune,Mid-Range,16.2,28.0,Apartment,1,1,597,406.9,2,8,33,Unfurnished,0,1,0,26.76
+PROP-00330,Mumbai,Premium,15.0,24.3,Apartment,5,4,3133,2511.5,1,2,9,Unfurnished,1,1,1,329.12
+PROP-00331,Hyderabad,Mid-Range,2.1,5.4,Apartment,3,2,1014,780.9,3,4,6,Semi-Furnished,2,0,1,58.41
+PROP-00332,Ahmedabad,Mid-Range,10.5,2.4,Apartment,2,1,1274,1084.6,3,11,7,Semi-Furnished,2,0,1,57.18
+PROP-00333,Pune,Premium,4.2,22.5,Apartment,5,5,3077,2229.4,3,3,9,Unfurnished,2,1,1,213.34
+PROP-00334,Chennai,Premium,4.0,20.9,Independent House,3,2,3176,2230.1,3,6,7,Furnished,0,0,0,215.08
+PROP-00335,Ahmedabad,Affordable,11.2,18.5,Apartment,5,5,3247,2221.5,5,5,15,Semi-Furnished,2,1,1,108.04
+PROP-00336,Pune,Affordable,2.4,29.3,Apartment,2,2,1749,1329.2,2,2,7,Furnished,2,0,1,82.18
+PROP-00337,Ahmedabad,Mid-Range,8.6,16.8,Apartment,4,5,2759,1926.2,2,4,5,Semi-Furnished,1,1,1,106.18
+PROP-00338,Hyderabad,Premium,4.8,11.1,Apartment,3,2,1450,1188.4,3,3,18,Furnished,0,0,0,92.71
+PROP-00339,Ahmedabad,Mid-Range,15.4,17.4,Independent House,4,4,2708,1876.5,1,3,28,Semi-Furnished,0,0,0,79.37
+PROP-00340,Jaipur,Affordable,10.1,1.8,Apartment,3,2,1983,1677.1,1,11,4,Unfurnished,2,1,1,62.55
+PROP-00341,Ahmedabad,Mid-Range,4.0,17.8,Independent House,1,1,608,472.6,3,3,18,Unfurnished,0,0,1,32.89
+PROP-00342,Jaipur,Mid-Range,16.7,27.2,Villa,1,1,1724,1388.4,3,15,23,Furnished,0,0,1,59.01
+PROP-00343,Hyderabad,Mid-Range,14.8,1.1,Independent House,2,3,1877,1320.6,4,8,25,Unfurnished,1,0,1,81.94
+PROP-00344,Bengaluru,Premium,4.9,25.5,Independent House,3,3,1235,859.7,1,7,3,Semi-Furnished,0,1,1,118.16
+PROP-00345,Hyderabad,Mid-Range,17.3,24.3,Apartment,1,2,1592,1183.9,5,14,26,Semi-Furnished,2,0,0,56.12
+PROP-00346,Hyderabad,Mid-Range,5.0,4.1,Builder Floor,3,2,1983,1534.2,3,12,0,Unfurnished,2,0,1,93.22
+PROP-00347,Jaipur,Mid-Range,5.4,25.6,Independent House,1,1,601,470.9,1,7,8,Unfurnished,0,0,0,14.85
+PROP-00348,Mumbai,Mid-Range,7.1,23.1,Villa,3,2,913,675.0,2,15,11,Semi-Furnished,0,0,1,88.05
+PROP-00349,Bengaluru,Mid-Range,3.1,15.2,Apartment,5,5,2789,2033.4,2,9,30,Semi-Furnished,0,1,0,136.43
+PROP-00350,Ahmedabad,Mid-Range,12.4,8.1,Apartment,2,1,1523,1304.7,3,11,6,Semi-Furnished,2,1,0,62.68
+PROP-00351,Pune,Mid-Range,10.1,9.4,Villa,4,3,2306,1681.3,3,15,28,Unfurnished,1,1,0,116.99
+PROP-00352,Ahmedabad,Mid-Range,16.1,18.8,Apartment,3,2,2176,1533.7,3,12,35,Semi-Furnished,1,0,0,61.62
+PROP-00353,Bengaluru,Mid-Range,4.5,8.1,Villa,4,5,2131,1587.0,3,10,34,Unfurnished,0,1,1,130.64
+PROP-00354,Bengaluru,Affordable,3.2,10.4,Apartment,2,3,1711,1257.1,5,10,10,Semi-Furnished,0,1,0,76.14
+PROP-00355,Bengaluru,Mid-Range,6.6,28.0,Apartment,4,3,1924,1454.4,5,11,3,Unfurnished,1,0,1,120.59
+PROP-00356,Bengaluru,Mid-Range,2.8,22.2,Apartment,4,5,2963,2347.5,3,15,7,Unfurnished,0,1,1,162.19
+PROP-00357,Hyderabad,Affordable,17.0,22.3,Apartment,5,4,3394,2676.4,5,11,27,Furnished,1,1,1,122.45
+PROP-00358,Hyderabad,Mid-Range,13.0,28.7,Apartment,2,2,1233,993.4,5,6,7,Unfurnished,2,1,1,49.78
+PROP-00359,Bengaluru,Affordable,14.4,1.2,Independent House,4,3,2492,1764.8,5,5,23,Semi-Furnished,0,1,0,120.95
+PROP-00360,Bengaluru,Premium,13.5,8.1,Villa,5,5,3408,2345.6,2,12,13,Unfurnished,1,1,1,332.4
+PROP-00361,Jaipur,Premium,4.5,20.1,Builder Floor,1,2,473,389.0,3,8,27,Unfurnished,2,1,0,30.08
+PROP-00362,Ahmedabad,Mid-Range,2.7,13.7,Independent House,4,5,2844,2045.1,2,7,21,Unfurnished,2,1,0,122.72
+PROP-00363,Ahmedabad,Mid-Range,7.8,4.3,Independent House,3,3,1965,1447.9,1,15,21,Furnished,0,0,1,84.9
+PROP-00364,Ahmedabad,Mid-Range,15.0,23.7,Apartment,6,6,3402,2592.4,1,4,28,Semi-Furnished,0,0,1,122.88
+PROP-00365,Pune,Mid-Range,6.1,2.4,Independent House,3,4,2214,1791.0,4,4,34,Unfurnished,2,1,1,117.51
+PROP-00366,Delhi,Premium,0.4,16.8,Builder Floor,4,3,3007,2133.3,3,12,13,Semi-Furnished,2,1,0,252.77
+PROP-00367,Hyderabad,Affordable,11.9,17.3,Independent House,2,2,956,805.4,5,14,19,Semi-Furnished,0,1,0,32.31
+PROP-00368,Pune,Affordable,3.8,19.4,Apartment,2,1,883,651.5,4,13,22,Semi-Furnished,1,0,1,21.67
+PROP-00369,Mumbai,Mid-Range,9.9,10.2,Villa,6,6,3276,2807.1,1,14,29,Furnished,1,1,1,325.19
+PROP-00370,Chennai,Affordable,0.5,1.7,Apartment,4,4,2056,1503.7,5,14,17,Semi-Furnished,2,0,1,67.92
+PROP-00371,Hyderabad,Mid-Range,9.3,26.8,Apartment,4,4,2153,1745.3,3,11,13,Semi-Furnished,2,1,0,85.01
+PROP-00372,Mumbai,Mid-Range,7.2,27.9,Villa,4,4,968,723.9,3,14,30,Unfurnished,1,1,1,79.31
+PROP-00373,Delhi,Affordable,15.9,15.0,Independent House,2,1,1141,947.7,5,6,34,Furnished,2,1,1,46.62
+PROP-00374,Mumbai,Mid-Range,13.0,1.6,Apartment,5,4,2946,2248.5,4,12,20,Semi-Furnished,0,1,1,222.72
+PROP-00375,Ahmedabad,Mid-Range,0.8,17.8,Apartment,3,4,1375,1150.5,1,3,3,Unfurnished,0,1,1,48.38
+PROP-00376,Ahmedabad,Premium,14.3,10.2,Independent House,3,2,2232,1820.7,1,9,10,Furnished,2,1,0,124.55
+PROP-00377,Jaipur,Mid-Range,14.3,6.3,Apartment,2,1,1415,1111.5,3,6,16,Furnished,0,0,1,47.54
+PROP-00378,Delhi,Affordable,12.0,5.9,Apartment,2,1,1253,908.4,1,15,25,Semi-Furnished,2,1,0,58.97
+PROP-00379,Delhi,Mid-Range,16.7,6.2,Independent House,2,3,956,694.8,1,8,24,Unfurnished,0,1,1,45.65
+PROP-00380,Hyderabad,Mid-Range,14.5,10.6,Independent House,5,4,3286,2820.9,4,4,29,Semi-Furnished,1,1,1,143.06
+PROP-00381,Bengaluru,Mid-Range,4.1,9.1,Apartment,5,6,3318,2808.9,1,9,1,Furnished,0,0,0,210.9
+PROP-00382,Jaipur,Mid-Range,7.0,25.3,Apartment,2,2,801,564.6,1,3,16,Semi-Furnished,2,1,1,28.18
+PROP-00383,Hyderabad,Affordable,6.4,15.4,Apartment,3,4,1527,1094.4,3,3,25,Unfurnished,1,0,1,50.86
+PROP-00384,Bengaluru,Mid-Range,9.2,13.4,Apartment,3,3,2170,1517.3,1,8,35,Unfurnished,0,0,0,104.76
+PROP-00385,Delhi,Mid-Range,17.2,5.2,Independent House,2,1,1619,1159.6,2,10,5,Unfurnished,1,1,0,122.69
+PROP-00386,Jaipur,Affordable,11.2,26.4,Independent House,5,5,2649,1939.7,5,10,31,Unfurnished,0,0,0,65.91
+PROP-00387,Pune,Mid-Range,5.8,2.6,Apartment,2,2,1243,1032.7,4,4,0,Semi-Furnished,2,0,0,55.11
+PROP-00388,Jaipur,Premium,17.0,7.9,Apartment,1,1,629,438.5,5,11,7,Unfurnished,0,1,1,26.82
+PROP-00389,Ahmedabad,Mid-Range,12.7,19.0,Apartment,2,2,1477,1238.9,2,2,30,Semi-Furnished,1,1,1,50.85
+PROP-00390,Chennai,Affordable,4.9,21.4,Apartment,4,3,2274,1944.2,4,13,28,Furnished,1,1,0,78.18
+PROP-00391,Pune,Mid-Range,16.3,24.2,Apartment,2,3,1001,731.4,2,2,35,Semi-Furnished,0,0,1,46.48
+PROP-00392,Ahmedabad,Affordable,6.3,12.9,Apartment,5,6,2939,2239.9,2,2,21,Unfurnished,0,0,0,98.99
+PROP-00393,Bengaluru,Mid-Range,9.4,11.1,Independent House,1,1,487,377.6,1,9,22,Furnished,1,0,1,18.84
+PROP-00394,Pune,Mid-Range,8.7,9.4,Apartment,1,1,656,470.4,5,13,19,Unfurnished,1,0,0,23.8
+PROP-00395,Ahmedabad,Affordable,16.6,17.5,Villa,3,3,2002,1625.0,1,12,18,Furnished,0,0,1,84.11
+PROP-00396,Delhi,Affordable,4.9,11.1,Apartment,3,2,2012,1578.2,2,10,18,Unfurnished,0,0,1,86.41
+PROP-00397,Chennai,Premium,6.1,10.5,Independent House,2,2,1349,944.6,3,4,10,Semi-Furnished,2,0,0,100.0
+PROP-00398,Mumbai,Affordable,12.0,1.5,Builder Floor,2,1,1238,1041.5,3,15,30,Semi-Furnished,2,1,0,72.15
+PROP-00399,Delhi,Premium,16.0,28.5,Apartment,1,1,662,486.2,2,2,12,Semi-Furnished,1,1,0,64.85
+PROP-00400,Delhi,Mid-Range,2.2,2.8,Apartment,2,3,2472,1750.5,2,6,21,Semi-Furnished,2,0,0,164.04
+PROP-00401,Mumbai,Mid-Range,3.9,8.9,Independent House,2,2,1606,1375.9,2,12,24,Unfurnished,0,1,1,126.16
+PROP-00402,Chennai,Affordable,17.1,27.7,Apartment,1,2,812,567.2,5,10,19,Semi-Furnished,2,0,0,12.6
+PROP-00403,Hyderabad,Affordable,14.0,22.3,Apartment,2,2,1669,1152.9,3,13,22,Unfurnished,2,1,0,46.53
+PROP-00404,Ahmedabad,Affordable,6.4,17.8,Apartment,5,6,3308,2390.9,5,12,1,Semi-Furnished,0,0,0,120.19
+PROP-00405,Jaipur,Mid-Range,6.6,20.2,Independent House,2,3,1247,919.6,5,15,11,Semi-Furnished,1,1,1,39.06
+PROP-00406,Chennai,Premium,8.6,3.8,Apartment,4,4,3179,2410.0,4,9,16,Semi-Furnished,2,0,1,200.5
+PROP-00407,Mumbai,Premium,12.2,24.5,Apartment,1,1,1239,995.3,5,13,14,Unfurnished,1,0,0,96.41
+PROP-00408,Chennai,Affordable,10.2,8.3,Apartment,1,1,1017,758.5,1,4,32,Semi-Furnished,0,1,0,18.3
+PROP-00409,Ahmedabad,Affordable,14.0,28.7,Villa,2,3,1245,971.9,5,5,32,Semi-Furnished,1,1,0,47.56
+PROP-00410,Jaipur,Affordable,1.2,7.7,Apartment,3,3,1436,978.0,3,3,25,Unfurnished,2,1,0,41.31
+PROP-00411,Pune,Premium,14.8,19.1,Independent House,2,2,817,612.2,4,4,12,Semi-Furnished,0,1,0,55.89
+PROP-00412,Pune,Affordable,1.2,16.8,Independent House,2,1,2242,1905.9,2,3,1,Unfurnished,1,0,1,85.02
+PROP-00413,Ahmedabad,Affordable,15.9,5.1,Apartment,2,3,1467,1202.2,1,13,27,Unfurnished,1,1,0,23.13
+PROP-00414,Chennai,Mid-Range,1.0,11.5,Apartment,4,4,2640,2147.2,5,8,31,Semi-Furnished,1,1,1,114.66
+PROP-00415,Ahmedabad,Mid-Range,2.5,23.7,Independent House,3,2,1948,1431.4,3,8,17,Unfurnished,0,1,0,68.95
+PROP-00416,Mumbai,Affordable,3.4,7.2,Independent House,3,3,1800,1382.2,1,10,29,Unfurnished,0,1,0,93.7
+PROP-00417,Ahmedabad,Mid-Range,4.2,28.9,Apartment,2,2,1887,1570.0,4,7,33,Semi-Furnished,2,1,0,60.51
+PROP-00418,Hyderabad,Affordable,7.4,9.6,Apartment,1,1,926,776.4,1,9,19,Semi-Furnished,2,1,0,36.79
+PROP-00419,Ahmedabad,Affordable,11.9,19.2,Apartment,4,5,2624,2119.9,3,3,7,Unfurnished,1,1,0,76.02
+PROP-00420,Chennai,Affordable,16.1,18.9,Apartment,2,3,767,584.6,4,11,0,Unfurnished,2,0,1,32.57
+PROP-00421,Pune,Mid-Range,9.5,14.7,Apartment,4,5,2651,1837.6,4,14,27,Semi-Furnished,2,0,1,120.15
+PROP-00422,Ahmedabad,Premium,9.7,20.0,Apartment,5,5,3500,2455.2,3,3,20,Semi-Furnished,1,0,1,165.42
+PROP-00423,Ahmedabad,Mid-Range,5.9,22.6,Apartment,2,1,2780,1890.5,2,3,5,Semi-Furnished,1,1,0,98.41
+PROP-00424,Ahmedabad,Mid-Range,14.5,19.0,Independent House,2,1,1839,1369.4,5,5,1,Semi-Furnished,2,1,1,84.6
+PROP-00425,Pune,Affordable,2.2,17.2,Independent House,2,3,1409,964.1,1,10,34,Semi-Furnished,1,0,1,62.34
+PROP-00426,Hyderabad,Mid-Range,5.6,18.6,Independent House,4,3,3112,2359.8,1,12,11,Furnished,2,1,0,174.44
+PROP-00427,Mumbai,Premium,1.9,12.7,Villa,2,3,1234,971.8,1,13,11,Unfurnished,2,1,0,165.21
+PROP-00428,Chennai,Mid-Range,4.0,3.1,Villa,3,4,1921,1512.3,5,12,22,Unfurnished,0,0,1,99.08
+PROP-00429,Ahmedabad,Premium,10.6,5.6,Apartment,3,2,2801,2184.6,3,10,13,Unfurnished,1,0,0,132.43
+PROP-00430,Hyderabad,Mid-Range,2.4,18.6,Villa,5,6,3264,2352.4,1,11,32,Unfurnished,2,1,0,151.99
+PROP-00431,Jaipur,Mid-Range,2.0,27.9,Apartment,4,3,3259,2520.7,1,5,24,Semi-Furnished,2,1,1,102.3
+PROP-00432,Hyderabad,Affordable,14.9,1.7,Apartment,1,1,717,614.0,1,12,12,Furnished,1,0,0,32.32
+PROP-00433,Pune,Mid-Range,2.3,16.8,Builder Floor,4,4,3190,2424.5,5,5,9,Unfurnished,2,0,0,150.33
+PROP-00434,Chennai,Mid-Range,11.0,8.3,Independent House,1,2,797,667.4,3,15,30,Unfurnished,1,0,1,18.92
+PROP-00435,Ahmedabad,Premium,6.5,17.3,Apartment,3,3,2233,1671.7,1,2,21,Semi-Furnished,1,1,1,125.03
+PROP-00436,Ahmedabad,Premium,16.2,22.7,Independent House,5,6,3286,2603.0,2,15,33,Furnished,0,0,1,176.81
+PROP-00437,Ahmedabad,Mid-Range,12.8,22.3,Apartment,4,4,2447,1876.2,4,8,12,Unfurnished,0,0,0,83.03
+PROP-00438,Bengaluru,Premium,1.3,22.0,Apartment,5,6,3340,2685.2,3,11,0,Semi-Furnished,2,1,0,298.99
+PROP-00439,Hyderabad,Premium,16.1,23.6,Apartment,1,2,1500,1262.3,5,5,32,Furnished,2,1,0,87.02
+PROP-00440,Pune,Mid-Range,7.6,3.1,Apartment,1,2,1410,1070.7,1,6,8,Semi-Furnished,2,0,0,62.19
+PROP-00441,Chennai,Affordable,5.5,15.8,Villa,2,2,1445,1179.6,1,14,30,Semi-Furnished,2,1,0,55.1
+PROP-00442,Ahmedabad,Affordable,12.2,8.6,Apartment,2,2,1533,1286.0,1,2,25,Semi-Furnished,0,0,1,29.63
+PROP-00443,Hyderabad,Affordable,13.0,27.7,Apartment,3,4,2533,2082.4,2,4,8,Unfurnished,1,1,0,69.93
+PROP-00444,Ahmedabad,Affordable,5.6,23.7,Builder Floor,3,4,1830,1252.5,4,10,27,Semi-Furnished,1,0,0,68.68
+PROP-00445,Mumbai,Premium,6.5,4.1,Apartment,4,5,2699,1835.4,4,13,2,Unfurnished,2,1,0,316.0
+PROP-00446,Pune,Affordable,3.0,8.1,Apartment,2,2,1719,1442.1,2,8,14,Semi-Furnished,1,0,0,64.75
+PROP-00447,Jaipur,Mid-Range,10.8,14.2,Apartment,2,3,1388,1126.1,4,4,12,Furnished,2,1,0,52.48
+PROP-00448,Pune,Mid-Range,17.2,28.9,Apartment,2,3,1029,877.2,4,4,23,Unfurnished,2,0,0,37.28
+PROP-00449,Ahmedabad,Mid-Range,7.6,4.2,Apartment,4,5,2131,1561.3,1,14,19,Semi-Furnished,2,0,1,82.94
+PROP-00450,Pune,Affordable,17.9,17.5,Villa,6,5,3190,2621.7,4,5,22,Unfurnished,2,1,0,134.01
+PROP-00451,Ahmedabad,Mid-Range,3.3,10.9,Independent House,4,4,3070,2530.5,3,10,17,Unfurnished,2,0,0,116.47
+PROP-00452,Chennai,Mid-Range,14.4,19.7,Apartment,2,3,1222,1019.5,1,15,26,Semi-Furnished,0,1,1,43.35
+PROP-00453,Pune,Mid-Range,16.7,19.8,Apartment,3,4,1907,1534.3,2,7,5,Unfurnished,1,1,0,90.64
+PROP-00454,Ahmedabad,Affordable,12.4,8.0,Apartment,4,5,2601,1833.4,4,4,25,Semi-Furnished,1,0,0,74.99
+PROP-00455,Ahmedabad,Mid-Range,2.1,23.8,Independent House,3,2,2318,1860.4,4,13,1,Unfurnished,0,0,0,91.94
+PROP-00456,Ahmedabad,Affordable,6.0,3.6,Apartment,1,1,654,515.9,2,13,3,Furnished,1,0,1,28.75
+PROP-00457,Jaipur,Mid-Range,1.7,24.7,Apartment,3,4,2253,1667.4,4,11,26,Semi-Furnished,1,1,1,72.47
+PROP-00458,Delhi,Mid-Range,10.9,7.1,Builder Floor,1,2,568,407.6,2,14,5,Semi-Furnished,1,1,1,36.93
+PROP-00459,Hyderabad,Affordable,18.0,18.1,Villa,1,1,805,675.7,3,12,27,Semi-Furnished,0,0,1,41.65
+PROP-00460,Pune,Premium,6.9,11.1,Apartment,3,3,2444,1724.4,1,11,4,Semi-Furnished,1,0,0,157.06
+PROP-00461,Bengaluru,Affordable,3.1,18.7,Apartment,1,2,762,576.1,5,6,5,Unfurnished,1,0,0,19.64
+PROP-00462,Ahmedabad,Premium,5.0,8.8,Apartment,3,2,1484,1175.5,5,5,33,Furnished,0,0,1,78.61
+PROP-00463,Jaipur,Premium,10.4,17.5,Builder Floor,4,5,2245,1919.3,1,12,6,Unfurnished,1,1,1,99.8
+PROP-00464,Mumbai,Mid-Range,10.3,1.2,Apartment,3,2,2449,1961.1,3,13,32,Unfurnished,0,1,0,143.34
+PROP-00465,Bengaluru,Affordable,4.3,11.9,Apartment,3,2,1809,1329.4,4,11,12,Semi-Furnished,0,0,1,89.83
+PROP-00466,Pune,Affordable,13.6,25.0,Villa,1,2,736,508.5,3,11,28,Semi-Furnished,1,1,1,30.35
+PROP-00467,Pune,Premium,1.8,14.4,Apartment,4,4,2888,2129.0,2,12,33,Semi-Furnished,1,0,1,161.69
+PROP-00468,Jaipur,Mid-Range,11.3,15.5,Apartment,5,5,3347,2452.4,5,5,4,Furnished,2,0,1,146.88
+PROP-00469,Ahmedabad,Affordable,7.8,19.0,Independent House,5,6,3161,2615.5,2,3,11,Semi-Furnished,0,1,1,94.98
+PROP-00470,Bengaluru,Mid-Range,2.5,13.6,Apartment,4,3,2733,2043.7,2,10,20,Unfurnished,1,0,1,143.42
+PROP-00471,Delhi,Affordable,11.5,26.1,Independent House,3,3,1677,1170.1,2,15,31,Unfurnished,2,0,1,65.18
+PROP-00472,Bengaluru,Mid-Range,12.2,12.7,Independent House,4,4,3123,2612.7,5,5,6,Unfurnished,0,0,0,180.8
+PROP-00473,Ahmedabad,Mid-Range,8.0,28.3,Apartment,2,3,1939,1324.8,3,3,6,Semi-Furnished,2,0,0,66.37
+PROP-00474,Ahmedabad,Affordable,14.4,26.4,Independent House,2,1,866,589.3,4,11,13,Unfurnished,2,0,1,35.13
+PROP-00475,Mumbai,Premium,9.3,13.2,Independent House,6,6,3045,2330.8,5,7,7,Semi-Furnished,2,1,0,400.86
+PROP-00476,Mumbai,Affordable,5.3,11.6,Villa,3,3,1426,987.4,5,14,9,Semi-Furnished,2,1,1,133.09
+PROP-00477,Delhi,Mid-Range,17.2,20.6,Villa,5,5,3313,2358.5,5,8,4,Semi-Furnished,0,0,1,245.88
+PROP-00478,Pune,Mid-Range,17.0,22.9,Apartment,1,2,1573,1348.6,5,9,29,Unfurnished,1,1,0,43.99
+PROP-00479,Pune,Premium,1.9,6.4,Apartment,3,3,3102,2580.8,5,5,28,Unfurnished,2,0,0,179.31
+PROP-00480,Delhi,Mid-Range,17.0,8.0,Independent House,3,4,2088,1707.0,5,15,5,Furnished,0,0,0,148.45
+PROP-00481,Delhi,Premium,14.0,5.2,Apartment,3,4,1876,1502.2,4,6,19,Semi-Furnished,1,1,1,150.06
+PROP-00482,Ahmedabad,Mid-Range,2.1,23.1,Apartment,1,2,1355,933.1,1,8,23,Semi-Furnished,2,0,0,37.17
+PROP-00483,Bengaluru,Premium,9.4,21.7,Apartment,5,6,2999,2490.6,1,10,22,Semi-Furnished,2,1,0,225.97
+PROP-00484,Mumbai,Affordable,0.8,6.5,Apartment,1,1,634,484.9,4,14,35,Furnished,1,0,0,49.61
+PROP-00485,Ahmedabad,Mid-Range,10.7,16.6,Independent House,4,3,1880,1311.7,2,13,23,Unfurnished,2,1,1,80.98
+PROP-00486,Delhi,Affordable,16.8,23.2,Independent House,3,4,1575,1156.3,5,12,24,Furnished,2,0,0,83.97
+PROP-00487,Bengaluru,Premium,6.8,28.5,Independent House,4,4,2107,1623.1,5,5,1,Unfurnished,0,0,1,188.65
+PROP-00488,Mumbai,Premium,9.3,6.2,Apartment,2,1,1226,836.7,4,4,2,Furnished,0,1,1,139.52
+PROP-00489,Bengaluru,Mid-Range,4.3,9.8,Apartment,4,3,2477,1796.9,4,13,22,Unfurnished,2,0,0,125.27
+PROP-00490,Bengaluru,Mid-Range,9.8,11.1,Independent House,3,2,1627,1204.7,2,14,32,Unfurnished,0,0,1,88.51
+PROP-00491,Pune,Mid-Range,14.5,19.1,Apartment,1,2,1023,781.0,3,10,14,Unfurnished,0,0,0,42.22
+PROP-00492,Pune,Affordable,4.0,5.0,Villa,4,3,1050,714.4,5,14,23,Furnished,1,1,0,53.67
+PROP-00493,Pune,Mid-Range,10.1,6.6,Villa,4,5,2575,2013.1,5,6,7,Furnished,2,1,0,171.43
+PROP-00494,Mumbai,Mid-Range,6.5,23.6,Apartment,2,2,1249,893.8,2,6,16,Unfurnished,2,1,1,97.19
+PROP-00495,Hyderabad,Mid-Range,13.5,16.7,Apartment,3,2,1387,1092.3,5,5,27,Unfurnished,0,1,1,55.19
+PROP-00496,Bengaluru,Affordable,12.7,5.7,Villa,5,5,2362,1707.8,3,13,23,Unfurnished,1,1,1,132.79
+PROP-00497,Delhi,Premium,12.6,12.3,Apartment,3,4,1456,1095.6,5,11,4,Unfurnished,2,0,1,137.32
+PROP-00498,Pune,Affordable,6.9,4.9,Independent House,1,2,1634,1294.5,3,5,31,Semi-Furnished,0,1,0,60.71
+PROP-00499,Delhi,Mid-Range,10.9,11.5,Villa,3,3,1195,953.8,4,15,33,Unfurnished,1,1,1,95.99
+PROP-00500,Bengaluru,Affordable,11.8,12.6,Apartment,2,2,1503,1030.3,1,2,17,Furnished,1,1,1,78.79
+PROP-00501,Hyderabad,Affordable,12.3,4.3,Independent House,4,3,2563,1989.7,2,12,12,Furnished,2,1,0,126.29
+PROP-00502,Chennai,Affordable,10.4,2.7,Apartment,2,1,2078,1718.5,4,4,19,Unfurnished,2,1,1,60.7
+PROP-00503,Jaipur,Mid-Range,15.6,26.6,Apartment,6,6,3493,2505.0,5,12,28,Semi-Furnished,2,1,1,100.7
+PROP-00504,Bengaluru,Mid-Range,4.6,26.7,Builder Floor,4,4,2804,2175.2,1,8,16,Furnished,0,0,1,153.81
+PROP-00505,Bengaluru,Mid-Range,1.2,1.1,Independent House,1,1,501,381.0,1,5,1,Furnished,1,0,0,36.42
+PROP-00506,Hyderabad,Mid-Range,17.3,19.6,Villa,2,3,1605,1336.9,4,4,2,Semi-Furnished,2,0,0,101.15
+PROP-00507,Mumbai,Mid-Range,1.3,3.7,Independent House,3,3,1334,1012.5,3,10,29,Unfurnished,1,1,1,100.22
+PROP-00508,Chennai,Affordable,16.3,24.5,Apartment,5,4,2242,1905.5,5,5,28,Unfurnished,2,0,0,70.01
+PROP-00509,Bengaluru,Affordable,11.1,26.5,Apartment,2,3,1260,1004.8,1,8,27,Semi-Furnished,1,0,1,56.52
+PROP-00510,Ahmedabad,Mid-Range,16.6,18.9,Apartment,5,4,3397,2653.2,2,15,4,Semi-Furnished,1,1,1,130.93
+PROP-00511,Ahmedabad,Mid-Range,10.3,18.8,Apartment,2,3,1363,998.5,1,14,6,Semi-Furnished,0,0,1,50.65
+PROP-00512,Chennai,Mid-Range,14.8,11.8,Apartment,4,3,2042,1607.8,4,8,14,Semi-Furnished,2,1,0,93.61
+PROP-00513,Ahmedabad,Affordable,13.0,8.2,Apartment,1,1,825,580.5,5,12,8,Semi-Furnished,2,1,1,34.66
+PROP-00514,Mumbai,Premium,9.5,15.5,Independent House,5,5,3225,2434.6,1,13,13,Unfurnished,2,0,0,383.48
+PROP-00515,Mumbai,Affordable,6.7,4.9,Apartment,6,6,3232,2363.2,2,10,20,Semi-Furnished,0,1,1,199.82
+PROP-00516,Ahmedabad,Mid-Range,0.3,20.5,Villa,4,3,2871,2298.7,5,5,10,Furnished,0,1,0,130.26
+PROP-00517,Mumbai,Affordable,4.7,14.6,Independent House,2,3,1522,1244.3,1,13,4,Unfurnished,0,0,1,115.01
+PROP-00518,Hyderabad,Mid-Range,17.1,6.2,Builder Floor,1,1,629,532.9,5,5,14,Unfurnished,0,1,0,15.77
+PROP-00519,Ahmedabad,Mid-Range,5.1,18.1,Apartment,5,4,2619,1885.6,5,9,26,Furnished,0,1,1,114.3
+PROP-00520,Chennai,Mid-Range,13.6,24.1,Builder Floor,4,4,1759,1476.2,1,12,22,Semi-Furnished,0,1,0,80.41
+PROP-00521,Chennai,Affordable,9.3,18.1,Independent House,6,6,3471,2888.8,1,9,11,Semi-Furnished,2,0,1,153.72
+PROP-00522,Delhi,Mid-Range,5.7,16.4,Apartment,5,5,2580,2154.9,4,6,11,Furnished,0,0,1,181.31
+PROP-00523,Ahmedabad,Affordable,17.8,25.6,Apartment,3,2,2093,1702.2,1,7,21,Semi-Furnished,1,0,1,39.55
+PROP-00524,Pune,Mid-Range,1.0,1.3,Apartment,5,5,3460,2519.5,3,8,6,Furnished,1,0,0,177.23
+PROP-00525,Ahmedabad,Affordable,10.6,18.9,Villa,4,4,2892,2423.5,1,12,30,Furnished,1,1,1,104.42
+PROP-00526,Delhi,Affordable,8.4,12.9,Villa,3,2,1848,1456.1,3,15,31,Unfurnished,2,1,1,95.1
+PROP-00527,Jaipur,Mid-Range,1.6,6.6,Apartment,1,1,507,412.3,2,12,0,Semi-Furnished,0,1,1,17.67
+PROP-00528,Jaipur,Affordable,4.0,29.4,Independent House,1,2,733,525.5,4,6,34,Unfurnished,2,0,1,25.15
+PROP-00529,Hyderabad,Affordable,12.6,12.7,Apartment,2,1,1803,1277.1,5,5,0,Semi-Furnished,2,1,0,65.61
+PROP-00530,Mumbai,Premium,2.1,10.7,Apartment,2,2,2164,1579.4,3,8,16,Semi-Furnished,0,1,1,226.01
+PROP-00531,Pune,Premium,14.5,5.9,Independent House,1,2,541,417.7,4,14,24,Semi-Furnished,2,1,0,46.56
+PROP-00532,Pune,Premium,11.3,29.9,Builder Floor,2,1,836,631.2,4,10,11,Furnished,1,0,0,59.0
+PROP-00533,Delhi,Affordable,2.0,25.8,Independent House,5,5,2598,2181.7,5,6,7,Semi-Furnished,2,1,1,159.3
+PROP-00534,Pune,Mid-Range,5.3,3.0,Apartment,5,4,2742,1871.0,2,3,1,Semi-Furnished,0,0,0,142.58
+PROP-00535,Ahmedabad,Mid-Range,2.6,17.4,Apartment,1,2,540,375.0,2,5,26,Semi-Furnished,0,1,1,21.63
+PROP-00536,Ahmedabad,Affordable,14.4,5.3,Apartment,4,4,1998,1475.7,2,12,1,Semi-Furnished,1,0,1,78.93
+PROP-00537,Bengaluru,Mid-Range,9.7,21.8,Apartment,2,3,697,495.0,4,11,17,Unfurnished,2,0,1,43.29
+PROP-00538,Ahmedabad,Affordable,0.3,15.0,Apartment,3,4,2657,2001.3,5,8,14,Semi-Furnished,0,1,1,90.35
+PROP-00539,Ahmedabad,Premium,9.9,4.2,Builder Floor,4,4,2994,2422.6,2,6,34,Semi-Furnished,2,0,1,119.33
+PROP-00540,Chennai,Mid-Range,8.8,17.2,Villa,6,5,3102,2664.0,1,4,33,Unfurnished,2,0,0,144.14
+PROP-00541,Jaipur,Mid-Range,11.6,27.4,Apartment,4,4,2275,1629.7,4,15,29,Semi-Furnished,1,0,1,68.35
+PROP-00542,Bengaluru,Mid-Range,0.8,10.9,Apartment,3,2,2368,1723.6,3,8,26,Semi-Furnished,2,1,1,126.36
+PROP-00543,Chennai,Affordable,0.8,2.5,Apartment,5,5,3277,2681.8,2,12,19,Unfurnished,2,0,0,120.39
+PROP-00544,Jaipur,Affordable,6.4,28.4,Apartment,2,1,2318,1689.8,1,8,12,Furnished,0,0,1,67.28
+PROP-00545,Ahmedabad,Mid-Range,12.5,5.1,Independent House,3,4,1811,1460.9,5,9,5,Unfurnished,2,0,0,60.33
+PROP-00546,Delhi,Mid-Range,12.1,14.8,Apartment,5,5,2752,2160.4,5,10,34,Semi-Furnished,2,1,0,160.45
+PROP-00547,Delhi,Mid-Range,5.2,16.8,Independent House,3,2,2252,1877.9,4,6,13,Semi-Furnished,0,0,1,155.41
+PROP-00548,Ahmedabad,Affordable,4.0,7.9,Apartment,4,5,3020,2071.7,3,15,15,Unfurnished,1,0,1,82.46
+PROP-00549,Hyderabad,Mid-Range,12.4,6.1,Apartment,4,5,2050,1755.5,2,8,5,Semi-Furnished,1,0,1,94.89
+PROP-00550,Delhi,Mid-Range,0.7,4.3,Builder Floor,5,5,3101,2646.9,3,12,9,Unfurnished,2,0,1,182.57
+PROP-00551,Bengaluru,Affordable,10.1,3.0,Apartment,2,1,586,400.8,1,14,22,Unfurnished,2,0,0,24.72
+PROP-00552,Ahmedabad,Premium,7.7,15.7,Apartment,1,1,561,431.9,2,7,15,Semi-Furnished,1,1,1,28.61
+PROP-00553,Ahmedabad,Mid-Range,4.5,25.4,Villa,2,2,752,565.7,3,5,21,Unfurnished,0,0,1,39.56
+PROP-00554,Chennai,Mid-Range,9.5,4.7,Apartment,4,5,2146,1557.5,3,15,7,Furnished,0,1,0,107.08
+PROP-00555,Ahmedabad,Premium,4.1,21.3,Apartment,4,3,2613,2236.8,1,13,2,Semi-Furnished,0,1,0,129.56
+PROP-00556,Mumbai,Mid-Range,10.2,13.0,Apartment,2,3,1109,789.0,5,13,31,Unfurnished,1,1,0,75.97
+PROP-00557,Mumbai,Premium,2.9,2.0,Apartment,1,1,925,672.9,2,15,15,Furnished,2,0,1,113.88
+PROP-00558,Bengaluru,Mid-Range,7.4,16.5,Apartment,4,3,3074,2094.9,3,3,13,Semi-Furnished,0,1,0,158.13
+PROP-00559,Bengaluru,Mid-Range,9.3,8.3,Apartment,4,4,2739,2148.6,3,15,10,Semi-Furnished,2,0,0,147.53
+PROP-00560,Bengaluru,Affordable,0.8,18.6,Independent House,4,3,2428,2027.2,3,3,23,Semi-Furnished,1,0,0,119.87
+PROP-00561,Ahmedabad,Affordable,11.1,11.1,Independent House,3,3,1940,1536.4,5,5,20,Furnished,0,0,0,66.5
+PROP-00562,Mumbai,Mid-Range,13.6,20.3,Apartment,4,4,1732,1380.9,4,5,14,Unfurnished,0,1,0,127.28
+PROP-00563,Chennai,Affordable,17.2,27.6,Apartment,1,1,512,354.3,5,5,33,Unfurnished,0,1,0,12.0
+PROP-00564,Pune,Affordable,3.8,8.1,Apartment,2,3,1023,827.3,2,3,32,Furnished,2,0,1,43.74
+PROP-00565,Pune,Mid-Range,3.9,28.3,Apartment,6,5,3186,2401.0,2,3,7,Unfurnished,0,0,1,134.97
+PROP-00566,Pune,Mid-Range,5.6,6.9,Apartment,2,3,1484,1135.7,3,8,23,Semi-Furnished,2,1,1,63.84
+PROP-00567,Hyderabad,Affordable,16.1,3.1,Independent House,4,5,2599,2041.0,3,7,34,Semi-Furnished,1,1,1,95.09
+PROP-00568,Ahmedabad,Mid-Range,7.4,6.6,Apartment,4,4,2597,2221.9,2,6,17,Semi-Furnished,0,1,0,95.73
+PROP-00569,Delhi,Premium,5.6,24.6,Apartment,3,2,1394,1135.7,3,4,1,Semi-Furnished,0,0,1,116.32
+PROP-00570,Bengaluru,Mid-Range,13.4,20.6,Villa,2,3,1073,861.7,1,15,4,Furnished,1,1,1,78.83
+PROP-00571,Mumbai,Mid-Range,0.9,29.2,Independent House,3,2,2560,1939.8,3,6,24,Unfurnished,1,1,1,192.45
+PROP-00572,Chennai,Mid-Range,10.0,21.6,Apartment,1,1,735,504.4,4,8,32,Semi-Furnished,2,1,0,35.86
+PROP-00573,Bengaluru,Affordable,8.2,13.0,Apartment,4,5,1959,1522.1,3,3,4,Semi-Furnished,1,0,1,93.71
+PROP-00574,Hyderabad,Mid-Range,11.3,26.9,Builder Floor,5,5,3159,2523.9,5,5,19,Unfurnished,0,1,0,118.31
+PROP-00575,Chennai,Premium,13.2,28.8,Apartment,4,5,2620,2113.7,5,5,17,Furnished,0,0,1,158.2
+PROP-00576,Bengaluru,Mid-Range,6.0,24.0,Villa,5,4,2781,2195.4,5,15,10,Semi-Furnished,1,1,1,201.53
+PROP-00577,Chennai,Mid-Range,11.5,17.1,Villa,1,1,704,516.8,1,4,22,Unfurnished,1,0,1,35.0
+PROP-00578,Bengaluru,Premium,9.5,24.9,Apartment,2,3,1059,762.3,5,9,31,Furnished,2,0,1,74.22
+PROP-00579,Chennai,Affordable,2.6,6.2,Apartment,1,2,1289,897.4,2,9,8,Furnished,2,0,1,45.63
+PROP-00580,Delhi,Affordable,15.9,27.1,Apartment,2,2,1341,1081.5,3,3,1,Unfurnished,1,1,0,75.3
+PROP-00581,Bengaluru,Mid-Range,13.6,30.0,Apartment,2,3,1042,890.6,3,6,12,Semi-Furnished,1,1,0,71.44
+PROP-00582,Bengaluru,Affordable,16.6,20.3,Apartment,6,5,3415,2644.9,2,3,11,Unfurnished,2,1,1,160.31
+PROP-00583,Ahmedabad,Mid-Range,13.0,6.7,Independent House,1,1,953,763.5,5,5,26,Unfurnished,0,0,1,40.87
+PROP-00584,Delhi,Premium,4.6,5.2,Independent House,4,3,2610,2100.2,4,11,19,Unfurnished,1,0,1,225.7
+PROP-00585,Chennai,Mid-Range,7.9,28.8,Builder Floor,3,4,2240,1588.3,5,9,0,Furnished,0,0,1,94.14
+PROP-00586,Pune,Affordable,7.1,26.3,Builder Floor,4,5,2312,1652.0,5,8,12,Unfurnished,1,1,1,81.76
+PROP-00587,Ahmedabad,Mid-Range,0.8,22.7,Independent House,2,3,1104,792.1,3,4,26,Unfurnished,2,0,0,62.32
+PROP-00588,Mumbai,Affordable,7.5,28.5,Apartment,2,3,1388,1176.9,4,10,17,Semi-Furnished,0,0,1,78.14
+PROP-00589,Ahmedabad,Premium,6.4,15.6,Apartment,4,3,2300,1570.5,3,14,20,Semi-Furnished,0,1,0,117.36
+PROP-00590,Ahmedabad,Affordable,0.3,26.7,Villa,2,2,1362,1058.8,3,13,9,Unfurnished,0,1,0,49.84
+PROP-00591,Jaipur,Premium,15.3,5.7,Villa,3,4,2567,1919.8,4,4,11,Unfurnished,0,1,0,136.23
+PROP-00592,Delhi,Mid-Range,2.8,6.3,Apartment,1,1,570,455.2,4,11,4,Semi-Furnished,0,1,0,37.75
+PROP-00593,Mumbai,Mid-Range,9.1,15.9,Villa,2,2,672,483.6,5,5,2,Semi-Furnished,2,0,0,62.34
+PROP-00594,Bengaluru,Mid-Range,14.2,10.6,Apartment,4,5,2672,2279.2,4,14,1,Semi-Furnished,2,0,1,146.15
+PROP-00595,Ahmedabad,Affordable,11.0,13.5,Apartment,3,3,2331,1724.1,4,8,22,Unfurnished,1,1,1,73.63
+PROP-00596,Mumbai,Mid-Range,3.2,24.1,Independent House,1,2,581,491.9,5,12,5,Semi-Furnished,2,0,0,49.4
+PROP-00597,Pune,Premium,11.2,2.5,Apartment,5,5,3192,2509.1,1,9,20,Semi-Furnished,2,1,0,194.73
+PROP-00598,Pune,Premium,13.7,21.9,Apartment,2,2,464,350.1,4,11,34,Unfurnished,2,1,0,33.37
+PROP-00599,Jaipur,Affordable,15.4,3.6,Villa,5,5,3365,2732.7,2,15,25,Unfurnished,2,1,1,108.22
+PROP-00600,Pune,Mid-Range,5.9,25.6,Villa,5,5,2675,2085.3,3,3,20,Semi-Furnished,0,0,0,147.58
+PROP-00601,Bengaluru,Premium,0.8,6.9,Apartment,6,6,3464,2441.9,4,14,4,Unfurnished,1,0,0,292.56
+PROP-00602,Hyderabad,Premium,11.0,22.3,Villa,5,6,3345,2698.8,2,8,17,Unfurnished,1,1,0,223.62
+PROP-00603,Chennai,Mid-Range,4.2,18.2,Apartment,1,1,1405,1102.0,5,5,32,Furnished,1,0,1,47.9
+PROP-00604,Hyderabad,Affordable,14.1,12.2,Villa,5,6,2758,2156.2,3,8,13,Semi-Furnished,2,0,0,121.28
+PROP-00605,Jaipur,Premium,12.3,8.8,Apartment,1,1,1093,888.5,2,2,29,Semi-Furnished,0,0,1,49.9
+PROP-00606,Hyderabad,Mid-Range,14.0,2.7,Builder Floor,4,4,1888,1505.9,2,9,25,Unfurnished,2,0,0,59.37
+PROP-00607,Chennai,Mid-Range,17.4,11.2,Independent House,1,1,1182,881.7,3,8,9,Semi-Furnished,2,1,1,57.73
+PROP-00608,Ahmedabad,Mid-Range,10.6,6.8,Apartment,3,3,1932,1424.5,5,7,5,Semi-Furnished,0,0,1,81.96
+PROP-00609,Hyderabad,Affordable,16.3,4.9,Apartment,5,5,3111,2255.9,1,8,0,Furnished,1,1,0,135.27
+PROP-00610,Delhi,Premium,11.6,22.4,Apartment,3,3,1780,1394.7,3,10,9,Semi-Furnished,2,1,0,166.54
+PROP-00611,Bengaluru,Affordable,3.4,7.2,Independent House,1,1,731,536.5,5,13,11,Semi-Furnished,0,0,1,45.83
+PROP-00612,Pune,Mid-Range,14.4,7.5,Villa,2,3,1440,1010.4,3,7,23,Unfurnished,0,1,1,51.65
+PROP-00613,Jaipur,Premium,12.5,10.9,Independent House,4,4,2849,2338.7,3,3,20,Semi-Furnished,2,1,1,161.52
+PROP-00614,Jaipur,Premium,17.6,14.4,Independent House,4,4,2041,1464.7,2,9,17,Furnished,0,1,0,110.14
+PROP-00615,Mumbai,Premium,4.5,15.9,Apartment,4,3,2159,1532.2,1,15,26,Semi-Furnished,2,1,1,246.39
+PROP-00616,Hyderabad,Premium,6.1,20.3,Villa,2,1,1765,1469.9,4,7,27,Semi-Furnished,2,1,0,113.96
+PROP-00617,Hyderabad,Affordable,14.8,18.1,Apartment,2,3,1343,1083.0,5,5,25,Furnished,1,0,1,34.54
+PROP-00618,Delhi,Premium,1.3,15.0,Villa,3,2,2275,1860.7,3,14,32,Furnished,1,1,1,259.08
+PROP-00619,Ahmedabad,Premium,11.5,12.4,Apartment,3,4,2381,1769.2,3,7,12,Unfurnished,1,1,1,111.03
+PROP-00620,Ahmedabad,Mid-Range,9.7,8.7,Independent House,6,6,3190,2523.7,1,7,29,Unfurnished,1,0,0,113.11
+PROP-00621,Hyderabad,Mid-Range,3.2,21.6,Apartment,2,2,2334,1978.8,5,6,15,Semi-Furnished,1,0,0,100.16
+PROP-00622,Bengaluru,Affordable,3.1,10.2,Apartment,6,6,3485,2547.1,5,12,6,Furnished,1,0,0,186.4
+PROP-00623,Jaipur,Mid-Range,14.6,25.6,Apartment,4,4,2971,2057.2,5,5,5,Semi-Furnished,2,1,1,114.48
+PROP-00624,Bengaluru,Mid-Range,0.5,18.0,Builder Floor,1,2,690,490.4,2,10,3,Unfurnished,2,1,1,43.53
+PROP-00625,Jaipur,Mid-Range,13.5,19.4,Apartment,3,2,1646,1385.2,4,6,34,Semi-Furnished,2,0,0,41.19
+PROP-00626,Delhi,Mid-Range,13.2,15.8,Apartment,3,3,1623,1185.9,3,7,6,Unfurnished,0,0,0,99.72
+PROP-00627,Hyderabad,Mid-Range,11.8,27.9,Apartment,1,1,459,352.7,2,5,30,Unfurnished,0,0,0,23.05
+PROP-00628,Ahmedabad,Affordable,7.5,13.2,Apartment,2,3,1001,777.0,2,13,28,Unfurnished,2,1,0,15.83
+PROP-00629,Bengaluru,Premium,0.7,13.4,Independent House,4,3,2775,2366.5,2,8,15,Unfurnished,1,1,0,246.07
+PROP-00630,Hyderabad,Affordable,14.5,26.9,Builder Floor,1,2,1524,1119.0,3,14,32,Semi-Furnished,1,1,1,23.15
+PROP-00631,Jaipur,Affordable,2.4,18.5,Independent House,1,1,901,697.2,1,13,32,Unfurnished,0,1,0,30.19
+PROP-00632,Chennai,Affordable,5.2,14.0,Independent House,3,2,1327,1131.2,4,12,33,Unfurnished,0,1,0,39.78
+PROP-00633,Ahmedabad,Premium,17.1,8.6,Apartment,3,3,1288,922.5,3,8,17,Semi-Furnished,0,0,1,71.74
+PROP-00634,Delhi,Premium,5.6,8.1,Apartment,2,1,982,773.4,5,15,10,Unfurnished,1,1,1,92.14
+PROP-00635,Ahmedabad,Affordable,4.7,24.2,Villa,1,1,758,524.1,2,10,1,Semi-Furnished,1,0,0,27.85
+PROP-00636,Ahmedabad,Affordable,17.5,9.1,Villa,5,6,2781,2022.7,1,8,30,Unfurnished,1,1,0,92.97
+PROP-00637,Pune,Mid-Range,1.7,1.2,Apartment,5,6,2965,2053.1,2,6,31,Unfurnished,0,0,0,120.39
+PROP-00638,Pune,Affordable,3.1,1.6,Independent House,4,3,1964,1452.2,5,14,19,Semi-Furnished,0,1,0,88.49
+PROP-00639,Hyderabad,Mid-Range,8.0,29.4,Apartment,4,4,2327,1668.8,2,5,2,Unfurnished,2,0,0,122.12
+PROP-00640,Chennai,Affordable,14.2,17.2,Apartment,5,5,3254,2680.4,4,14,29,Unfurnished,1,1,0,85.77
+PROP-00641,Hyderabad,Mid-Range,15.9,15.2,Apartment,5,4,3020,2305.5,5,5,10,Unfurnished,0,0,1,99.24
+PROP-00642,Hyderabad,Mid-Range,13.7,27.6,Independent House,1,1,549,413.3,2,12,19,Unfurnished,1,0,1,21.34
+PROP-00643,Ahmedabad,Mid-Range,17.6,11.2,Independent House,4,4,3357,2701.1,4,5,23,Unfurnished,1,1,1,115.81
+PROP-00644,Mumbai,Mid-Range,0.5,24.1,Apartment,1,2,654,556.2,2,13,5,Unfurnished,1,0,0,47.55
+PROP-00645,Pune,Affordable,11.2,21.9,Independent House,1,1,531,389.9,2,13,2,Unfurnished,0,0,1,14.74
+PROP-00646,Chennai,Affordable,2.3,14.8,Independent House,3,2,1680,1162.6,2,12,2,Unfurnished,2,0,1,76.52
+PROP-00647,Ahmedabad,Affordable,16.4,23.5,Apartment,3,4,2725,1906.8,4,15,34,Furnished,0,1,0,58.69
+PROP-00648,Bengaluru,Affordable,16.8,29.0,Independent House,2,3,694,579.0,5,9,34,Unfurnished,2,1,1,37.43
+PROP-00649,Pune,Premium,5.6,6.8,Apartment,4,3,1343,1117.7,2,13,15,Unfurnished,1,1,0,95.5
+PROP-00650,Ahmedabad,Affordable,14.9,1.5,Apartment,2,1,1251,957.7,2,9,15,Semi-Furnished,1,1,1,40.27
+PROP-00651,Delhi,Affordable,11.4,24.8,Apartment,3,3,1662,1174.3,5,5,14,Unfurnished,1,0,1,81.93
+PROP-00652,Chennai,Affordable,2.0,12.7,Apartment,6,6,3458,2679.1,3,7,12,Semi-Furnished,1,1,0,134.96
+PROP-00653,Pune,Mid-Range,10.9,16.8,Apartment,4,3,1461,1169.3,3,3,19,Unfurnished,1,1,1,69.82
+PROP-00654,Mumbai,Premium,17.6,7.5,Apartment,1,1,1087,804.2,4,11,12,Semi-Furnished,1,0,1,113.08
+PROP-00655,Chennai,Mid-Range,5.7,25.4,Apartment,1,2,823,571.9,1,4,22,Furnished,0,1,1,40.04
+PROP-00656,Delhi,Mid-Range,0.2,21.9,Villa,1,2,1054,777.8,5,6,13,Unfurnished,1,1,1,83.51
+PROP-00657,Chennai,Premium,17.6,28.6,Villa,1,2,856,688.5,2,14,22,Unfurnished,0,0,1,59.33
+PROP-00658,Mumbai,Mid-Range,7.6,14.8,Apartment,3,4,2200,1883.4,4,12,34,Semi-Furnished,0,0,0,126.96
+PROP-00659,Bengaluru,Premium,7.9,29.3,Apartment,4,5,1732,1237.0,3,6,7,Furnished,2,1,0,159.17
+PROP-00660,Delhi,Mid-Range,12.9,15.8,Apartment,4,3,1969,1663.1,4,9,2,Semi-Furnished,0,1,1,122.1
+PROP-00661,Mumbai,Affordable,11.0,19.0,Independent House,5,4,2988,2277.4,4,10,18,Semi-Furnished,1,0,0,194.44
+PROP-00662,Chennai,Mid-Range,5.6,20.5,Independent House,3,2,2220,1774.6,1,6,4,Unfurnished,0,0,0,103.4
+PROP-00663,Ahmedabad,Affordable,2.0,15.2,Apartment,3,2,923,771.1,1,12,8,Semi-Furnished,1,1,1,32.68
+PROP-00664,Ahmedabad,Affordable,14.9,17.3,Independent House,2,3,1599,1247.8,5,5,28,Unfurnished,1,1,1,40.34
+PROP-00665,Delhi,Premium,8.8,7.5,Villa,2,2,1403,969.6,3,7,15,Semi-Furnished,0,1,0,150.8
+PROP-00666,Pune,Affordable,12.2,11.5,Builder Floor,3,2,2972,2163.1,2,5,19,Unfurnished,2,1,1,96.08
+PROP-00667,Hyderabad,Mid-Range,15.5,21.4,Apartment,3,2,1386,1142.8,1,11,27,Semi-Furnished,0,1,1,68.67
+PROP-00668,Jaipur,Premium,0.5,2.1,Apartment,2,1,872,679.7,1,10,4,Unfurnished,1,0,0,57.56
+PROP-00669,Mumbai,Mid-Range,15.5,21.3,Villa,6,6,2695,1992.2,5,13,17,Semi-Furnished,1,1,1,263.0
+PROP-00670,Delhi,Mid-Range,13.6,9.8,Apartment,2,2,1757,1379.2,5,7,1,Semi-Furnished,1,0,0,112.32
+PROP-00671,Ahmedabad,Mid-Range,17.1,8.9,Apartment,2,1,742,540.4,2,5,17,Furnished,1,0,0,44.28
+PROP-00672,Bengaluru,Premium,4.4,21.1,Apartment,4,5,2554,1847.5,2,2,8,Furnished,1,0,1,232.68
+PROP-00673,Jaipur,Affordable,5.9,7.2,Apartment,2,1,1092,905.4,3,14,32,Semi-Furnished,0,0,1,23.83
+PROP-00674,Pune,Affordable,12.0,28.9,Villa,4,4,3098,2329.7,1,6,9,Semi-Furnished,2,0,1,137.71
+PROP-00675,Bengaluru,Mid-Range,16.7,29.7,Independent House,6,6,2989,2179.9,3,12,7,Unfurnished,0,0,0,164.12
+PROP-00676,Delhi,Premium,17.9,14.3,Apartment,3,3,1577,1188.5,4,7,0,Furnished,1,0,1,158.29
+PROP-00677,Chennai,Affordable,7.6,12.6,Independent House,3,4,2145,1814.1,5,6,4,Semi-Furnished,1,0,0,89.36
+PROP-00678,Bengaluru,Mid-Range,9.8,3.3,Apartment,4,5,2182,1554.8,2,5,7,Semi-Furnished,1,0,0,119.82
+PROP-00679,Ahmedabad,Premium,3.2,23.6,Builder Floor,3,2,2443,1742.7,1,12,8,Semi-Furnished,0,0,1,114.24
+PROP-00680,Delhi,Affordable,12.6,5.7,Apartment,1,1,660,490.8,1,6,26,Semi-Furnished,2,0,1,33.25
+PROP-00681,Ahmedabad,Affordable,15.1,28.1,Independent House,2,1,1441,995.6,2,6,31,Furnished,1,1,0,47.18
+PROP-00682,Ahmedabad,Mid-Range,14.4,29.7,Builder Floor,1,1,969,672.0,4,11,30,Furnished,0,0,1,29.38
+PROP-00683,Ahmedabad,Affordable,6.4,4.5,Independent House,5,5,2578,1758.1,1,9,34,Semi-Furnished,0,0,1,82.46
+PROP-00684,Delhi,Affordable,17.3,20.8,Independent House,2,2,660,466.2,4,12,32,Semi-Furnished,1,1,1,25.61
+PROP-00685,Pune,Mid-Range,2.3,14.5,Apartment,3,2,2027,1612.0,3,3,16,Furnished,1,1,1,97.06
+PROP-00686,Delhi,Mid-Range,9.0,16.7,Independent House,4,3,2670,1910.0,4,15,14,Semi-Furnished,1,0,0,175.58
+PROP-00687,Delhi,Mid-Range,10.1,6.2,Villa,5,4,3343,2500.6,3,5,23,Semi-Furnished,2,0,0,246.02
+PROP-00688,Jaipur,Mid-Range,9.7,22.0,Apartment,2,1,1328,1071.7,1,3,11,Semi-Furnished,2,0,1,47.47
+PROP-00689,Hyderabad,Mid-Range,13.7,5.8,Builder Floor,1,1,474,325.0,1,3,21,Semi-Furnished,2,0,1,14.31
+PROP-00690,Bengaluru,Mid-Range,11.1,26.7,Apartment,3,4,2658,1907.5,3,6,35,Semi-Furnished,2,1,0,126.38
+PROP-00691,Mumbai,Premium,1.6,14.2,Apartment,1,1,454,390.1,3,7,7,Semi-Furnished,2,0,0,66.54
+PROP-00692,Chennai,Mid-Range,3.4,19.4,Builder Floor,1,1,652,513.4,5,5,27,Furnished,2,0,1,32.24
+PROP-00693,Mumbai,Mid-Range,9.7,27.7,Apartment,6,6,3471,2772.6,5,10,33,Furnished,1,1,1,254.81
+PROP-00694,Mumbai,Premium,12.6,22.4,Apartment,5,6,3081,2381.3,1,10,19,Semi-Furnished,1,1,0,307.96
+PROP-00695,Chennai,Premium,9.4,16.7,Apartment,3,2,2608,2226.9,2,12,12,Unfurnished,1,0,0,134.41
+PROP-00696,Bengaluru,Affordable,6.5,12.7,Independent House,5,4,2999,2117.2,2,2,9,Semi-Furnished,0,1,1,157.07
+PROP-00697,Hyderabad,Premium,1.1,14.4,Independent House,1,1,679,470.0,1,3,6,Semi-Furnished,2,0,0,52.8
+PROP-00698,Bengaluru,Premium,14.2,10.9,Apartment,2,2,721,596.2,1,4,11,Semi-Furnished,1,1,0,65.17
+PROP-00699,Pune,Affordable,9.1,28.4,Villa,3,4,1367,930.6,1,8,26,Furnished,1,1,0,68.19
+PROP-00700,Mumbai,Affordable,9.8,8.3,Villa,1,1,522,407.7,3,10,18,Unfurnished,2,1,0,35.13
+PROP-00701,Mumbai,Mid-Range,8.5,12.9,Villa,5,4,3160,2149.6,1,4,7,Unfurnished,2,0,1,302.66
+PROP-00702,Mumbai,Mid-Range,4.9,23.6,Villa,1,1,621,461.2,1,7,19,Furnished,2,1,0,79.26
+PROP-00703,Ahmedabad,Mid-Range,5.1,11.6,Builder Floor,2,2,2109,1681.2,1,9,29,Furnished,2,0,0,65.97
+PROP-00704,Chennai,Mid-Range,1.3,26.7,Apartment,5,6,3054,2377.6,4,9,0,Semi-Furnished,2,1,1,143.2
+PROP-00705,Mumbai,Affordable,12.8,8.0,Apartment,5,5,2692,2101.8,4,9,0,Unfurnished,0,1,1,158.27
+PROP-00706,Bengaluru,Affordable,5.0,1.9,Villa,2,2,1166,825.9,5,10,34,Semi-Furnished,0,1,1,57.04
+PROP-00707,Hyderabad,Premium,5.5,19.2,Apartment,2,1,1884,1381.1,1,12,26,Semi-Furnished,0,1,0,108.49
+PROP-00708,Hyderabad,Affordable,17.9,15.7,Apartment,2,1,2122,1714.2,2,13,20,Semi-Furnished,2,0,1,63.59
+PROP-00709,Delhi,Mid-Range,7.1,28.1,Apartment,5,6,2792,1910.3,3,15,32,Unfurnished,2,0,1,164.27
+PROP-00710,Bengaluru,Affordable,9.3,13.3,Apartment,3,2,1750,1377.5,4,7,21,Unfurnished,2,1,1,76.36
+PROP-00711,Jaipur,Mid-Range,7.1,4.9,Builder Floor,2,2,1319,1019.7,1,6,18,Semi-Furnished,2,1,0,52.97
+PROP-00712,Pune,Mid-Range,5.4,10.6,Apartment,4,5,2877,2134.5,2,5,7,Semi-Furnished,2,1,0,140.29
+PROP-00713,Hyderabad,Affordable,0.3,12.4,Villa,4,5,3154,2334.8,3,6,29,Semi-Furnished,2,1,1,129.8
+PROP-00714,Chennai,Mid-Range,15.4,17.9,Independent House,4,3,1941,1599.0,1,9,27,Semi-Furnished,2,1,0,88.33
+PROP-00715,Hyderabad,Mid-Range,8.6,9.0,Apartment,1,1,535,400.6,2,10,10,Unfurnished,0,0,0,26.67
+PROP-00716,Ahmedabad,Affordable,13.0,17.0,Apartment,4,5,1977,1372.8,4,4,26,Semi-Furnished,1,0,0,57.05
+PROP-00717,Bengaluru,Mid-Range,17.3,27.3,Apartment,5,6,3163,2698.6,3,15,26,Furnished,1,0,1,174.12
+PROP-00718,Ahmedabad,Mid-Range,0.3,13.3,Apartment,6,5,3467,2438.9,3,3,3,Semi-Furnished,1,0,0,143.7
+PROP-00719,Pune,Mid-Range,12.2,19.9,Apartment,3,3,1673,1377.8,3,7,5,Semi-Furnished,1,0,0,68.92
+PROP-00720,Jaipur,Mid-Range,2.3,7.6,Villa,2,1,908,619.7,5,8,21,Semi-Furnished,0,1,1,35.59
+PROP-00721,Bengaluru,Mid-Range,8.4,24.2,Apartment,4,5,2195,1636.6,3,6,22,Furnished,0,0,1,121.59
+PROP-00722,Delhi,Affordable,15.3,8.8,Apartment,5,6,2984,2305.8,3,5,23,Semi-Furnished,0,0,0,129.74
+PROP-00723,Ahmedabad,Affordable,1.5,17.8,Apartment,5,4,3333,2284.3,5,9,13,Semi-Furnished,0,1,1,104.83
+PROP-00724,Jaipur,Mid-Range,17.8,9.7,Apartment,1,1,607,493.0,1,2,30,Furnished,2,1,1,16.98
+PROP-00725,Ahmedabad,Mid-Range,10.5,3.0,Apartment,3,3,1336,971.1,1,12,16,Unfurnished,1,0,0,33.59
+PROP-00726,Ahmedabad,Premium,7.2,10.3,Builder Floor,2,1,1907,1482.5,3,11,7,Semi-Furnished,2,0,1,95.82
+PROP-00727,Mumbai,Affordable,0.5,7.1,Apartment,1,1,749,616.1,2,12,4,Semi-Furnished,2,1,0,43.04
+PROP-00728,Ahmedabad,Mid-Range,10.6,26.9,Apartment,5,6,3154,2480.3,2,13,31,Furnished,2,0,1,119.71
+PROP-00729,Delhi,Mid-Range,9.0,8.7,Villa,2,2,792,603.5,1,14,25,Semi-Furnished,0,1,0,64.09
+PROP-00730,Bengaluru,Affordable,4.0,29.3,Villa,4,3,2479,1835.7,5,5,16,Unfurnished,1,0,0,106.0
+PROP-00731,Mumbai,Mid-Range,8.9,15.3,Villa,5,4,3252,2237.8,4,13,7,Furnished,0,0,0,317.41
+PROP-00732,Ahmedabad,Mid-Range,0.4,7.4,Apartment,4,4,2540,2144.6,4,9,3,Semi-Furnished,0,1,1,107.62
+PROP-00733,Ahmedabad,Affordable,18.0,12.3,Villa,3,4,2778,2185.0,1,3,5,Semi-Furnished,0,0,1,86.21
+PROP-00734,Delhi,Mid-Range,6.1,6.3,Apartment,2,2,1253,994.5,2,15,3,Unfurnished,0,1,1,86.64
+PROP-00735,Ahmedabad,Affordable,8.7,25.2,Independent House,4,5,2974,2258.1,4,13,19,Unfurnished,0,1,1,97.14
+PROP-00736,Pune,Premium,14.2,4.5,Apartment,1,1,1727,1290.2,3,5,7,Semi-Furnished,2,1,1,117.19
+PROP-00737,Ahmedabad,Affordable,12.9,26.3,Independent House,1,2,637,438.5,4,14,4,Semi-Furnished,1,1,0,16.52
+PROP-00738,Mumbai,Affordable,16.0,2.3,Villa,3,4,1568,1113.9,4,12,10,Furnished,1,1,1,117.73
+PROP-00739,Delhi,Affordable,17.0,9.7,Villa,3,2,1517,1147.8,3,8,25,Unfurnished,1,1,1,89.48
+PROP-00740,Delhi,Affordable,3.6,5.1,Apartment,4,3,2040,1476.0,4,4,17,Semi-Furnished,2,1,0,123.49
+PROP-00741,Ahmedabad,Affordable,7.1,20.9,Villa,1,2,1257,864.8,2,12,5,Unfurnished,0,0,1,56.53
+PROP-00742,Ahmedabad,Mid-Range,12.4,15.9,Independent House,2,3,1860,1447.6,1,15,26,Semi-Furnished,1,0,1,66.94
+PROP-00743,Chennai,Affordable,1.0,28.2,Apartment,4,3,1755,1340.0,5,5,17,Unfurnished,0,0,0,49.38
+PROP-00744,Ahmedabad,Affordable,13.0,11.6,Apartment,1,1,1447,1093.7,1,2,6,Semi-Furnished,1,0,1,47.7
+PROP-00745,Bengaluru,Affordable,0.3,2.2,Apartment,4,5,2574,2113.7,2,5,24,Unfurnished,1,1,1,113.52
+PROP-00746,Bengaluru,Mid-Range,16.5,23.1,Apartment,2,3,1382,1088.9,1,6,35,Semi-Furnished,2,1,1,73.98
+PROP-00747,Mumbai,Affordable,13.0,17.8,Independent House,4,3,2786,1895.2,2,7,19,Unfurnished,1,1,0,169.05
+PROP-00748,Delhi,Mid-Range,10.3,25.0,Apartment,1,2,1215,992.8,2,15,5,Semi-Furnished,0,1,1,75.96
+PROP-00749,Hyderabad,Mid-Range,7.8,13.4,Independent House,5,5,3088,2368.1,1,15,11,Unfurnished,1,1,0,156.13
+PROP-00750,Chennai,Mid-Range,17.8,22.4,Independent House,3,4,1563,1208.2,3,11,21,Semi-Furnished,2,0,1,82.6
+PROP-00751,Mumbai,Affordable,13.3,6.0,Villa,1,1,574,482.2,5,5,35,Semi-Furnished,1,1,1,34.96
+PROP-00752,Mumbai,Premium,14.6,30.0,Villa,1,1,907,634.6,1,4,33,Unfurnished,1,1,0,86.89
+PROP-00753,Mumbai,Mid-Range,14.9,6.0,Villa,5,4,2909,2292.0,5,5,33,Unfurnished,0,0,1,203.65
+PROP-00754,Bengaluru,Affordable,0.6,25.1,Apartment,4,4,3110,2272.8,3,13,29,Unfurnished,0,0,0,111.54
+PROP-00755,Pune,Mid-Range,1.2,7.2,Apartment,2,1,1096,752.5,3,5,20,Semi-Furnished,0,0,1,41.83
+PROP-00756,Mumbai,Mid-Range,3.7,23.7,Independent House,5,5,2287,1735.2,3,14,23,Furnished,0,1,1,207.52
+PROP-00757,Mumbai,Affordable,11.9,26.0,Builder Floor,4,5,2202,1609.8,2,10,26,Unfurnished,1,1,1,113.47
+PROP-00758,Jaipur,Mid-Range,11.3,26.4,Apartment,2,2,858,583.7,1,8,25,Semi-Furnished,2,1,1,28.91
+PROP-00759,Ahmedabad,Mid-Range,6.0,14.8,Builder Floor,3,2,1829,1406.0,3,15,22,Semi-Furnished,1,0,0,67.31
+PROP-00760,Bengaluru,Affordable,17.5,13.4,Builder Floor,3,3,2566,1888.6,5,5,4,Semi-Furnished,1,0,1,114.96
+PROP-00761,Pune,Premium,1.9,25.2,Apartment,4,4,3400,2577.7,3,8,31,Semi-Furnished,2,1,1,207.45
+PROP-00762,Ahmedabad,Affordable,14.0,17.8,Independent House,6,6,3036,2070.9,3,5,0,Furnished,2,1,0,134.03
+PROP-00763,Ahmedabad,Affordable,8.8,19.0,Villa,1,1,748,562.7,4,4,15,Semi-Furnished,1,0,0,31.56
+PROP-00764,Ahmedabad,Affordable,7.7,7.8,Apartment,1,1,1174,897.7,2,15,15,Furnished,2,1,1,33.94
+PROP-00765,Chennai,Mid-Range,0.7,13.9,Apartment,3,3,1782,1361.2,1,10,35,Unfurnished,0,1,1,64.15
+PROP-00766,Ahmedabad,Premium,13.2,11.7,Apartment,1,2,909,735.4,3,4,3,Furnished,1,1,1,60.19
+PROP-00767,Ahmedabad,Premium,13.9,20.3,Independent House,3,3,2191,1880.8,5,5,17,Furnished,1,0,0,124.17
+PROP-00768,Ahmedabad,Premium,5.9,6.7,Apartment,1,1,476,326.1,2,6,12,Furnished,2,1,1,20.78
+PROP-00769,Ahmedabad,Mid-Range,9.4,12.8,Independent House,1,1,796,598.0,5,13,3,Unfurnished,1,0,0,38.37
+PROP-00770,Pune,Mid-Range,11.0,25.6,Villa,1,2,594,495.5,5,5,8,Furnished,2,0,0,48.37
+PROP-00771,Mumbai,Mid-Range,6.7,16.8,Villa,2,3,1351,1070.8,2,12,15,Unfurnished,0,0,0,123.89
+PROP-00772,Bengaluru,Affordable,11.2,27.0,Apartment,5,4,2775,2378.3,3,3,32,Semi-Furnished,0,0,0,117.76
+PROP-00773,Bengaluru,Premium,7.9,7.7,Apartment,1,1,990,800.3,4,6,13,Unfurnished,2,1,0,92.68
+PROP-00774,Chennai,Mid-Range,15.8,13.8,Apartment,5,4,3461,2804.7,3,9,31,Semi-Furnished,2,0,1,147.93
+PROP-00775,Ahmedabad,Mid-Range,13.0,15.5,Apartment,2,2,1272,882.4,4,4,26,Semi-Furnished,2,1,1,48.67
+PROP-00776,Chennai,Mid-Range,2.2,12.6,Apartment,1,2,586,427.5,5,7,29,Unfurnished,0,0,1,21.98
+PROP-00777,Pune,Mid-Range,14.4,20.9,Apartment,2,1,1473,1156.4,4,5,30,Unfurnished,0,1,1,40.81
+PROP-00778,Ahmedabad,Affordable,6.2,5.3,Apartment,5,6,2732,2114.7,5,5,25,Unfurnished,0,0,0,76.37
+PROP-00779,Hyderabad,Mid-Range,16.9,16.1,Villa,2,1,775,633.4,5,5,26,Semi-Furnished,1,1,0,43.7
+PROP-00780,Chennai,Mid-Range,10.9,5.0,Apartment,1,2,669,574.6,5,5,5,Furnished,1,1,1,35.18
+PROP-00781,Mumbai,Premium,0.7,19.2,Apartment,5,4,3041,2181.1,5,12,25,Semi-Furnished,2,0,1,312.97
+PROP-00782,Chennai,Affordable,13.3,25.1,Independent House,3,4,2256,1708.0,2,2,1,Semi-Furnished,2,0,0,87.29
+PROP-00783,Delhi,Affordable,2.5,1.6,Apartment,2,2,1497,1251.5,1,9,26,Furnished,2,0,0,81.68
+PROP-00784,Pune,Mid-Range,15.8,14.3,Builder Floor,5,4,2756,2289.9,1,2,23,Semi-Furnished,0,1,0,104.03
+PROP-00785,Jaipur,Premium,17.1,15.3,Villa,5,4,3026,2502.8,2,5,27,Semi-Furnished,0,1,1,156.37
+PROP-00786,Delhi,Premium,12.6,21.9,Apartment,3,4,1545,1223.1,4,4,23,Semi-Furnished,1,0,0,127.36
+PROP-00787,Hyderabad,Mid-Range,9.7,3.2,Builder Floor,4,4,2162,1856.7,3,6,13,Unfurnished,1,0,0,98.77
+PROP-00788,Mumbai,Affordable,10.9,12.8,Independent House,1,1,483,359.6,3,12,13,Semi-Furnished,2,0,0,47.62
+PROP-00789,Hyderabad,Affordable,7.8,23.8,Villa,3,4,1384,970.1,1,7,21,Semi-Furnished,0,0,0,55.68
+PROP-00790,Pune,Mid-Range,1.7,16.4,Apartment,4,4,2265,1594.2,4,4,17,Semi-Furnished,0,1,1,110.12
+PROP-00791,Ahmedabad,Affordable,16.7,22.7,Apartment,2,2,1051,797.1,2,4,12,Semi-Furnished,0,0,0,32.46
+PROP-00792,Delhi,Mid-Range,6.1,11.6,Apartment,5,5,3474,2865.7,4,6,17,Unfurnished,2,1,0,211.89
+PROP-00793,Mumbai,Premium,5.8,27.7,Independent House,6,5,3412,2598.3,1,5,19,Semi-Furnished,2,0,0,402.87
+PROP-00794,Ahmedabad,Mid-Range,3.6,3.2,Apartment,2,1,1235,975.7,2,9,8,Unfurnished,2,1,1,59.91
+PROP-00795,Ahmedabad,Mid-Range,17.9,3.6,Apartment,3,2,1659,1235.0,1,6,22,Furnished,1,0,1,44.32
+PROP-00796,Delhi,Affordable,17.0,16.3,Apartment,2,2,1028,831.3,2,12,11,Unfurnished,0,0,0,49.78
+PROP-00797,Ahmedabad,Affordable,6.4,14.7,Apartment,3,3,1987,1405.9,5,5,9,Semi-Furnished,2,1,1,69.2
+PROP-00798,Ahmedabad,Mid-Range,4.8,19.5,Apartment,1,2,828,640.6,3,11,15,Semi-Furnished,0,1,0,28.09
+PROP-00799,Hyderabad,Mid-Range,14.5,7.6,Apartment,3,4,1642,1171.3,3,3,3,Unfurnished,0,1,1,58.04
+PROP-00800,Pune,Affordable,7.7,7.6,Independent House,5,4,2144,1638.8,2,15,21,Semi-Furnished,2,0,0,92.21
+PROP-00801,Hyderabad,Affordable,17.4,22.7,Apartment,3,4,2316,1754.3,2,15,26,Unfurnished,1,1,0,64.15
+PROP-00802,Mumbai,Affordable,16.2,9.5,Apartment,4,5,2269,1789.8,4,5,34,Semi-Furnished,0,1,0,132.62
+PROP-00803,Chennai,Mid-Range,13.7,22.1,Apartment,1,1,1125,868.2,5,5,10,Furnished,1,0,0,50.49
+PROP-00804,Bengaluru,Mid-Range,1.8,19.6,Apartment,4,4,2867,2453.1,4,4,19,Unfurnished,0,1,1,143.69
+PROP-00805,Ahmedabad,Mid-Range,12.7,3.4,Villa,5,4,2560,2155.7,4,15,18,Semi-Furnished,0,0,1,97.26
+PROP-00806,Ahmedabad,Mid-Range,17.8,21.6,Apartment,4,3,2747,2013.4,3,3,26,Furnished,2,0,1,103.39
+PROP-00807,Pune,Affordable,6.8,26.5,Builder Floor,3,2,1877,1317.3,1,2,22,Semi-Furnished,0,1,0,66.88
+PROP-00808,Ahmedabad,Mid-Range,15.9,24.7,Builder Floor,4,4,3173,2194.6,4,4,29,Furnished,2,1,1,106.64
+PROP-00809,Bengaluru,Affordable,7.5,1.3,Independent House,2,2,1639,1172.9,5,6,30,Semi-Furnished,1,1,0,79.37
+PROP-00810,Jaipur,Premium,17.5,16.7,Independent House,3,2,2908,2093.7,3,15,4,Semi-Furnished,1,1,1,149.13
+PROP-00811,Ahmedabad,Affordable,11.8,27.5,Apartment,2,1,1070,898.8,1,4,12,Unfurnished,2,0,1,39.8
+PROP-00812,Ahmedabad,Mid-Range,1.9,18.4,Villa,4,3,1204,1019.2,4,9,23,Unfurnished,1,0,1,64.7
+PROP-00813,Jaipur,Affordable,8.7,9.4,Apartment,3,3,2057,1484.1,5,11,19,Semi-Furnished,0,0,0,39.94
+PROP-00814,Bengaluru,Mid-Range,1.1,6.6,Independent House,2,3,2145,1751.5,2,13,17,Furnished,2,0,1,139.12
+PROP-00815,Ahmedabad,Affordable,7.2,20.9,Apartment,5,5,2726,2263.8,1,11,6,Unfurnished,1,1,0,100.21
+PROP-00816,Chennai,Premium,16.5,23.4,Apartment,2,1,1357,1015.0,4,15,20,Furnished,1,1,1,88.74
+PROP-00817,Chennai,Affordable,4.3,27.5,Apartment,6,5,3112,2604.4,2,11,26,Semi-Furnished,1,0,1,94.76
+PROP-00818,Bengaluru,Premium,17.1,27.3,Villa,2,1,1456,1249.2,4,13,1,Semi-Furnished,1,0,1,132.12
+PROP-00819,Pune,Mid-Range,2.0,10.8,Villa,3,4,2079,1775.9,4,6,21,Furnished,1,0,1,129.39
+PROP-00820,Mumbai,Affordable,12.0,18.5,Apartment,5,6,3293,2679.0,2,7,32,Furnished,2,0,0,181.84
+PROP-00821,Ahmedabad,Affordable,17.4,3.9,Apartment,4,3,2095,1564.8,1,12,20,Semi-Furnished,0,0,0,56.78
+PROP-00822,Bengaluru,Mid-Range,11.8,3.7,Apartment,4,3,2530,1823.8,3,14,34,Unfurnished,1,0,0,116.55
+PROP-00823,Mumbai,Premium,16.2,3.1,Independent House,5,4,3222,2766.8,3,3,12,Unfurnished,1,1,1,380.09
+PROP-00824,Pune,Premium,17.8,27.9,Apartment,5,6,3423,2497.8,5,8,0,Unfurnished,1,1,1,231.69
+PROP-00825,Chennai,Affordable,11.6,5.4,Apartment,2,1,1973,1497.3,2,13,24,Semi-Furnished,0,0,1,73.86
+PROP-00826,Ahmedabad,Mid-Range,14.1,15.0,Villa,3,4,1722,1252.8,2,3,7,Unfurnished,1,0,1,74.15
+PROP-00827,Bengaluru,Affordable,0.8,13.6,Villa,1,1,1050,807.8,5,6,0,Semi-Furnished,0,0,0,50.01
+PROP-00828,Mumbai,Affordable,7.8,10.4,Independent House,3,2,2089,1462.0,4,9,6,Unfurnished,1,1,0,142.55
+PROP-00829,Chennai,Mid-Range,5.3,16.6,Villa,6,6,3251,2684.1,4,4,33,Semi-Furnished,2,0,1,175.61
+PROP-00830,Mumbai,Affordable,14.9,1.1,Builder Floor,3,3,1936,1492.5,5,14,28,Semi-Furnished,1,1,1,103.84
+PROP-00831,Pune,Affordable,12.3,12.0,Apartment,3,4,1513,1143.1,4,7,9,Semi-Furnished,2,0,1,70.97
+PROP-00832,Bengaluru,Premium,11.1,14.9,Apartment,1,1,777,579.1,5,12,21,Semi-Furnished,1,0,0,49.69
+PROP-00833,Delhi,Mid-Range,16.8,24.3,Builder Floor,3,3,1639,1285.6,4,7,12,Furnished,0,0,1,99.85
+PROP-00834,Pune,Mid-Range,1.8,21.3,Apartment,2,2,1172,961.5,3,7,6,Furnished,1,0,1,54.33
+PROP-00835,Hyderabad,Affordable,17.2,25.6,Independent House,6,6,3429,2888.8,1,15,35,Semi-Furnished,0,0,0,111.44
+PROP-00836,Bengaluru,Premium,2.0,11.9,Apartment,4,3,2059,1712.0,4,13,29,Unfurnished,2,1,1,154.74
+PROP-00837,Hyderabad,Mid-Range,6.4,5.1,Apartment,2,2,867,659.1,4,9,13,Furnished,2,1,1,52.56
+PROP-00838,Jaipur,Mid-Range,11.4,12.6,Apartment,1,2,655,543.7,5,8,12,Furnished,1,0,0,38.82
+PROP-00839,Delhi,Affordable,6.3,28.9,Villa,4,5,3045,2360.3,4,12,29,Furnished,2,0,1,178.94
+PROP-00840,Bengaluru,Premium,12.3,7.2,Independent House,5,4,3291,2615.9,3,11,16,Semi-Furnished,0,0,1,263.86
+PROP-00841,Ahmedabad,Mid-Range,14.0,6.1,Apartment,5,6,2777,2225.5,3,15,13,Unfurnished,0,1,1,100.4
+PROP-00842,Hyderabad,Premium,14.9,28.4,Apartment,2,3,827,621.9,1,6,13,Semi-Furnished,0,0,1,54.48
+PROP-00843,Bengaluru,Mid-Range,3.4,28.5,Apartment,1,1,749,574.8,1,3,16,Semi-Furnished,1,0,1,43.07
+PROP-00844,Delhi,Mid-Range,3.4,5.3,Apartment,1,1,1054,848.1,1,4,18,Unfurnished,0,1,1,58.93
+PROP-00845,Ahmedabad,Mid-Range,1.1,23.3,Apartment,5,6,2741,2015.8,5,9,1,Semi-Furnished,1,1,1,129.58
+PROP-00846,Chennai,Premium,8.9,13.5,Builder Floor,4,3,2784,2267.4,4,6,17,Semi-Furnished,2,1,1,165.07
+PROP-00847,Delhi,Affordable,2.6,15.3,Apartment,3,2,3006,2235.7,2,13,15,Unfurnished,1,0,0,131.53
+PROP-00848,Pune,Affordable,5.9,15.5,Apartment,1,1,745,585.1,3,14,9,Semi-Furnished,1,1,1,23.28
+PROP-00849,Ahmedabad,Mid-Range,15.2,29.1,Apartment,1,1,917,761.8,3,4,12,Semi-Furnished,0,0,0,15.65
+PROP-00850,Jaipur,Mid-Range,17.1,6.4,Apartment,4,4,3196,2186.6,2,15,15,Semi-Furnished,0,0,0,100.78
+PROP-00851,Ahmedabad,Mid-Range,14.8,23.4,Apartment,6,6,3283,2374.5,3,10,13,Unfurnished,2,1,0,120.39
+PROP-00852,Ahmedabad,Mid-Range,0.2,1.2,Independent House,5,6,2664,2080.6,2,5,32,Furnished,2,0,1,110.44
+PROP-00853,Chennai,Mid-Range,10.3,19.2,Villa,1,2,773,540.4,4,4,19,Semi-Furnished,0,1,1,39.01
+PROP-00854,Chennai,Mid-Range,3.2,19.9,Independent House,1,1,659,472.5,4,4,18,Semi-Furnished,0,1,0,28.78
+PROP-00855,Ahmedabad,Affordable,6.9,22.9,Apartment,1,1,619,504.4,1,8,9,Semi-Furnished,2,1,1,15.27
+PROP-00856,Bengaluru,Premium,7.8,27.9,Villa,5,4,2560,1752.7,3,3,32,Semi-Furnished,0,0,0,202.18
+PROP-00857,Hyderabad,Affordable,17.0,22.9,Independent House,4,4,3031,2393.9,5,5,0,Semi-Furnished,1,1,1,128.49
+PROP-00858,Chennai,Mid-Range,11.5,22.2,Independent House,3,3,2377,1631.0,5,12,19,Unfurnished,2,1,0,100.04
+PROP-00859,Delhi,Premium,5.0,8.4,Builder Floor,3,4,1249,875.4,4,8,6,Furnished,2,0,1,125.39
+PROP-00860,Bengaluru,Affordable,11.6,29.8,Apartment,4,4,2760,2070.7,4,9,27,Unfurnished,1,1,0,97.79
+PROP-00861,Hyderabad,Affordable,17.1,14.6,Builder Floor,1,1,630,537.8,1,6,13,Furnished,1,1,1,22.38
+PROP-00862,Hyderabad,Affordable,1.3,13.1,Independent House,4,5,2976,2316.1,5,9,10,Semi-Furnished,2,0,1,135.45
+PROP-00863,Hyderabad,Mid-Range,14.7,15.6,Independent House,5,4,3171,2334.5,4,6,2,Unfurnished,2,1,0,159.38
+PROP-00864,Bengaluru,Mid-Range,4.1,12.4,Villa,3,4,2641,1991.4,5,5,28,Semi-Furnished,2,1,1,177.14
+PROP-00865,Ahmedabad,Affordable,2.9,18.2,Builder Floor,4,5,3132,2450.4,5,9,14,Unfurnished,1,0,1,88.93
+PROP-00866,Chennai,Premium,16.2,11.1,Apartment,4,5,2238,1771.4,2,3,9,Furnished,2,1,1,168.0
+PROP-00867,Chennai,Affordable,0.2,8.0,Independent House,3,4,1878,1367.6,1,11,30,Semi-Furnished,2,1,1,77.78
+PROP-00868,Hyderabad,Mid-Range,13.4,27.9,Villa,2,1,1433,1025.3,4,14,0,Semi-Furnished,0,1,0,78.24
+PROP-00869,Ahmedabad,Mid-Range,1.8,27.9,Independent House,4,4,3262,2509.0,3,11,16,Semi-Furnished,0,1,1,133.46
+PROP-00870,Ahmedabad,Affordable,11.2,15.4,Independent House,4,4,2577,2051.5,1,10,5,Furnished,2,0,1,97.0
+PROP-00871,Hyderabad,Affordable,11.3,28.9,Apartment,2,2,1031,852.6,2,15,4,Semi-Furnished,0,0,1,40.18
+PROP-00872,Ahmedabad,Premium,15.6,13.1,Apartment,6,6,3369,2650.4,5,5,0,Semi-Furnished,2,1,1,192.64
+PROP-00873,Jaipur,Mid-Range,14.8,12.2,Apartment,1,1,630,506.9,2,12,6,Semi-Furnished,1,1,0,12.0
+PROP-00874,Delhi,Affordable,12.4,27.6,Independent House,3,2,2242,1719.9,2,4,34,Unfurnished,0,0,0,93.57
+PROP-00875,Pune,Mid-Range,7.0,19.4,Independent House,2,3,1031,806.3,4,4,16,Semi-Furnished,1,0,0,56.9
+PROP-00876,Chennai,Mid-Range,3.2,23.1,Independent House,4,4,2476,1966.9,4,5,35,Semi-Furnished,2,1,1,108.49
+PROP-00877,Delhi,Affordable,11.5,13.0,Independent House,3,4,1709,1234.8,2,9,9,Furnished,2,1,0,116.03
+PROP-00878,Mumbai,Mid-Range,9.0,12.8,Villa,3,2,1783,1512.2,5,5,27,Semi-Furnished,1,0,0,145.58
+PROP-00879,Pune,Mid-Range,1.6,3.4,Apartment,4,5,2498,1853.9,3,5,3,Semi-Furnished,0,1,0,113.73
+PROP-00880,Bengaluru,Affordable,17.2,29.0,Villa,4,3,2756,2174.1,1,2,3,Semi-Furnished,2,0,1,151.29
+PROP-00881,Delhi,Premium,5.8,7.6,Independent House,2,2,1609,1256.6,2,5,0,Semi-Furnished,2,1,1,170.53
+PROP-00882,Pune,Affordable,0.2,15.3,Villa,6,6,3493,2911.8,5,12,32,Semi-Furnished,1,1,0,152.33
+PROP-00883,Jaipur,Affordable,16.3,4.3,Independent House,3,3,1970,1379.9,1,4,24,Furnished,1,1,0,53.79
+PROP-00884,Bengaluru,Affordable,10.5,19.8,Builder Floor,1,1,939,788.0,1,5,26,Unfurnished,1,0,1,42.02
+PROP-00885,Ahmedabad,Mid-Range,13.2,12.3,Apartment,1,2,469,330.5,4,4,33,Semi-Furnished,0,0,1,25.06
+PROP-00886,Delhi,Mid-Range,2.9,23.3,Independent House,3,4,1067,753.3,3,7,11,Furnished,0,0,1,77.56
+PROP-00887,Delhi,Premium,7.4,16.3,Apartment,4,3,2558,2136.5,2,12,26,Semi-Furnished,0,0,1,195.1
+PROP-00888,Ahmedabad,Affordable,11.7,4.8,Apartment,4,3,2095,1521.6,3,9,18,Unfurnished,2,1,1,68.44
+PROP-00889,Ahmedabad,Mid-Range,4.7,1.3,Apartment,3,2,1480,1169.4,1,4,19,Semi-Furnished,0,1,1,64.81
+PROP-00890,Pune,Mid-Range,12.7,7.2,Apartment,3,2,1918,1464.3,2,6,23,Unfurnished,1,0,0,61.67
+PROP-00891,Mumbai,Affordable,4.4,22.0,Apartment,4,4,3007,2550.4,2,11,16,Unfurnished,1,1,1,177.45
+PROP-00892,Jaipur,Affordable,3.9,25.0,Villa,3,2,2193,1800.0,3,8,0,Semi-Furnished,0,1,0,56.18
+PROP-00893,Mumbai,Premium,0.4,10.9,Apartment,1,2,627,464.2,4,8,2,Furnished,2,1,1,84.28
+PROP-00894,Ahmedabad,Affordable,5.2,16.5,Apartment,2,1,599,495.0,5,14,18,Unfurnished,0,1,1,28.56
+PROP-00895,Hyderabad,Mid-Range,4.6,8.0,Apartment,3,3,1920,1383.6,1,13,20,Furnished,2,0,0,115.59
+PROP-00896,Chennai,Mid-Range,13.8,26.5,Apartment,3,3,1683,1330.9,2,5,26,Semi-Furnished,2,0,0,64.94
+PROP-00897,Mumbai,Affordable,10.3,29.0,Independent House,4,4,3044,2481.7,2,11,20,Furnished,2,1,0,199.54
+PROP-00898,Ahmedabad,Premium,3.4,22.8,Apartment,3,2,2228,1797.0,3,13,6,Semi-Furnished,0,1,0,109.29
+PROP-00899,Ahmedabad,Premium,10.3,3.6,Apartment,6,6,2759,2202.2,3,14,13,Furnished,2,1,0,165.73
+PROP-00900,Bengaluru,Mid-Range,4.2,13.7,Builder Floor,3,3,2235,1853.7,5,5,15,Furnished,1,1,1,128.13
+PROP-00901,Bengaluru,Mid-Range,7.8,29.7,Independent House,2,2,1503,1172.5,5,12,35,Furnished,1,0,1,78.45
+PROP-00902,Mumbai,Mid-Range,16.0,7.7,Villa,5,6,2455,2079.6,4,4,19,Semi-Furnished,2,1,1,237.83
+PROP-00903,Ahmedabad,Mid-Range,13.0,20.4,Independent House,4,4,2345,1655.7,1,8,22,Unfurnished,1,0,1,90.11
+PROP-00904,Bengaluru,Affordable,11.8,28.2,Apartment,4,4,2647,1969.4,1,3,26,Semi-Furnished,0,1,1,106.48
+PROP-00905,Jaipur,Mid-Range,5.2,23.4,Independent House,1,1,1027,843.1,5,10,13,Semi-Furnished,0,1,1,29.5
+PROP-00906,Pune,Affordable,2.4,18.7,Apartment,3,2,2407,1770.2,5,11,34,Unfurnished,1,1,0,68.56
+PROP-00907,Bengaluru,Mid-Range,13.6,15.7,Apartment,2,2,1320,1002.8,2,8,24,Furnished,1,0,0,68.59
+PROP-00908,Ahmedabad,Mid-Range,10.3,27.9,Apartment,3,3,2861,2343.5,1,7,30,Unfurnished,0,1,0,73.58
+PROP-00909,Mumbai,Affordable,11.3,12.4,Independent House,4,5,2886,2242.3,4,5,26,Furnished,0,1,0,181.2
+PROP-00910,Mumbai,Premium,17.6,27.1,Apartment,4,5,2356,1681.6,3,12,22,Semi-Furnished,2,0,1,246.58
+PROP-00911,Hyderabad,Affordable,6.4,13.5,Apartment,6,5,3338,2374.9,5,14,1,Furnished,1,1,0,138.93
+PROP-00912,Chennai,Affordable,14.5,22.9,Apartment,3,3,2089,1533.8,3,3,21,Furnished,2,1,0,59.14
+PROP-00913,Chennai,Mid-Range,10.1,27.6,Independent House,1,1,526,386.4,4,5,4,Semi-Furnished,0,0,1,34.13
+PROP-00914,Jaipur,Mid-Range,4.4,17.0,Apartment,3,2,2299,1619.9,4,10,21,Semi-Furnished,0,0,0,72.65
+PROP-00915,Jaipur,Affordable,1.1,10.0,Apartment,6,6,2822,2342.9,1,7,25,Unfurnished,0,1,1,68.08
+PROP-00916,Jaipur,Mid-Range,11.2,2.5,Apartment,2,2,758,554.0,1,2,19,Furnished,1,0,0,26.71
+PROP-00917,Ahmedabad,Mid-Range,5.5,24.5,Independent House,1,1,769,634.0,4,4,11,Furnished,2,1,1,28.95
+PROP-00918,Ahmedabad,Affordable,12.6,19.0,Apartment,2,2,1283,1097.2,1,5,2,Unfurnished,1,0,1,44.25
+PROP-00919,Mumbai,Premium,12.7,8.6,Builder Floor,4,5,3025,2237.8,2,15,24,Unfurnished,0,0,1,266.43
+PROP-00920,Bengaluru,Affordable,8.3,26.4,Apartment,2,1,2059,1759.7,4,10,25,Semi-Furnished,2,1,0,81.95
+PROP-00921,Ahmedabad,Mid-Range,9.7,27.7,Apartment,5,5,3429,2449.7,2,5,17,Unfurnished,1,1,1,116.55
+PROP-00922,Chennai,Affordable,11.4,26.7,Apartment,5,4,3113,2479.6,1,2,25,Furnished,1,0,1,94.22
+PROP-00923,Pune,Mid-Range,8.5,18.4,Apartment,2,1,2142,1838.7,1,12,28,Unfurnished,0,1,0,89.5
+PROP-00924,Bengaluru,Premium,15.8,29.3,Apartment,3,4,2521,2081.1,3,7,18,Furnished,1,0,0,196.83
+PROP-00925,Ahmedabad,Affordable,1.6,26.4,Apartment,2,2,1459,1052.4,4,7,1,Furnished,1,1,0,43.4
+PROP-00926,Mumbai,Affordable,17.6,4.0,Independent House,1,1,725,526.6,4,9,31,Furnished,2,0,0,48.03
+PROP-00927,Ahmedabad,Affordable,0.8,29.5,Apartment,3,3,1666,1211.6,5,5,16,Semi-Furnished,0,1,1,59.31
+PROP-00928,Chennai,Affordable,3.9,16.9,Apartment,3,2,2257,1917.9,4,12,24,Unfurnished,0,0,1,67.8
+PROP-00929,Bengaluru,Premium,12.8,27.7,Apartment,2,2,1005,727.8,4,6,32,Furnished,2,1,1,91.98
+PROP-00930,Hyderabad,Mid-Range,1.7,23.0,Apartment,1,1,1126,869.0,2,11,13,Semi-Furnished,1,1,1,73.18
+PROP-00931,Mumbai,Mid-Range,4.9,19.8,Apartment,2,2,495,367.8,2,9,22,Furnished,0,1,1,42.64
+PROP-00932,Delhi,Premium,2.9,10.5,Apartment,3,3,2689,2003.4,2,4,0,Semi-Furnished,0,0,1,247.75
+PROP-00933,Delhi,Premium,13.1,1.8,Apartment,4,4,3194,2406.6,1,10,31,Unfurnished,1,1,1,233.24
+PROP-00934,Hyderabad,Premium,10.5,9.0,Apartment,5,5,2974,2207.0,5,5,2,Furnished,1,0,1,199.21
+PROP-00935,Hyderabad,Affordable,1.3,20.9,Builder Floor,4,3,1609,1267.9,2,12,19,Furnished,0,1,1,72.97
+PROP-00936,Ahmedabad,Affordable,8.4,26.0,Villa,4,3,2260,1709.9,3,7,12,Unfurnished,1,1,0,75.06
+PROP-00937,Jaipur,Affordable,3.9,1.1,Builder Floor,6,5,3381,2567.5,2,11,1,Semi-Furnished,2,0,1,112.61
+PROP-00938,Ahmedabad,Affordable,17.4,7.0,Apartment,3,3,2254,1738.0,1,5,16,Unfurnished,2,0,0,70.22
+PROP-00939,Chennai,Mid-Range,2.1,20.5,Independent House,1,1,1352,1006.0,5,7,33,Semi-Furnished,1,0,1,45.95
+PROP-00940,Ahmedabad,Affordable,10.8,9.2,Apartment,2,3,1483,1209.9,2,6,6,Semi-Furnished,1,0,0,38.48
+PROP-00941,Mumbai,Mid-Range,8.8,5.1,Apartment,3,2,2668,2056.0,1,5,10,Semi-Furnished,1,1,1,229.08
+PROP-00942,Chennai,Mid-Range,10.5,3.4,Independent House,2,1,1811,1397.5,2,6,6,Unfurnished,0,1,0,79.13
+PROP-00943,Ahmedabad,Affordable,17.2,19.5,Apartment,5,6,3004,2156.2,1,2,4,Unfurnished,0,0,1,83.32
+PROP-00944,Delhi,Affordable,6.3,18.3,Apartment,4,5,3086,2115.6,5,7,8,Semi-Furnished,2,1,1,157.86
+PROP-00945,Delhi,Mid-Range,13.5,25.9,Independent House,1,2,559,461.5,1,3,20,Unfurnished,0,0,0,32.34
+PROP-00946,Mumbai,Mid-Range,8.2,10.1,Villa,3,2,2656,2215.1,2,9,28,Semi-Furnished,2,0,1,248.31
+PROP-00947,Pune,Mid-Range,12.0,5.0,Apartment,3,2,1578,1141.6,2,3,24,Semi-Furnished,0,1,0,74.23
+PROP-00948,Chennai,Mid-Range,6.7,24.2,Apartment,3,2,2035,1515.7,1,2,27,Semi-Furnished,2,1,0,82.26
+PROP-00949,Chennai,Affordable,4.2,29.7,Apartment,3,2,1257,935.8,1,8,25,Semi-Furnished,2,1,1,58.47
+PROP-00950,Mumbai,Affordable,1.7,11.5,Builder Floor,3,4,1573,1263.4,3,6,13,Unfurnished,2,1,0,107.08
+PROP-00951,Bengaluru,Affordable,2.0,26.1,Apartment,3,4,1457,1039.9,2,14,32,Unfurnished,2,0,0,63.39
+PROP-00952,Mumbai,Affordable,17.3,23.1,Apartment,1,2,603,516.3,1,5,6,Furnished,0,1,1,63.18
+PROP-00953,Mumbai,Mid-Range,14.2,27.4,Apartment,4,5,2838,1961.4,2,7,25,Furnished,1,0,0,201.29
+PROP-00954,Ahmedabad,Premium,4.6,13.3,Builder Floor,1,1,886,757.8,2,5,3,Furnished,1,0,1,58.27
+PROP-00955,Jaipur,Affordable,9.6,3.9,Independent House,2,2,1596,1105.0,3,14,27,Furnished,1,0,0,43.08
+PROP-00956,Chennai,Affordable,12.9,4.4,Apartment,1,2,1038,765.2,5,13,3,Semi-Furnished,0,1,0,43.53
+PROP-00957,Hyderabad,Mid-Range,6.5,23.1,Builder Floor,1,2,940,681.6,2,4,7,Furnished,2,0,0,42.07
+PROP-00958,Bengaluru,Mid-Range,8.0,26.0,Apartment,2,2,1589,1154.8,4,5,14,Semi-Furnished,0,1,0,87.43
+PROP-00959,Bengaluru,Affordable,13.0,14.3,Independent House,4,5,3253,2794.5,4,4,25,Semi-Furnished,2,0,1,172.8
+PROP-00960,Bengaluru,Affordable,4.2,2.7,Apartment,3,3,3330,2539.1,1,4,1,Furnished,2,1,0,185.2
+PROP-00961,Bengaluru,Premium,9.6,2.9,Apartment,2,2,1614,1132.2,3,5,9,Semi-Furnished,0,0,1,133.95
+PROP-00962,Delhi,Affordable,3.9,18.4,Apartment,4,5,1991,1705.9,3,13,12,Semi-Furnished,2,1,0,101.82
+PROP-00963,Ahmedabad,Mid-Range,0.3,27.6,Builder Floor,4,4,3457,2501.8,3,8,26,Semi-Furnished,1,1,1,115.4
+PROP-00964,Ahmedabad,Mid-Range,12.5,12.6,Builder Floor,1,2,1166,808.1,1,7,34,Unfurnished,0,1,0,23.93
+PROP-00965,Jaipur,Affordable,12.8,19.9,Villa,6,6,3332,2280.3,3,4,22,Semi-Furnished,2,0,0,114.95
+PROP-00966,Bengaluru,Mid-Range,17.9,16.7,Apartment,1,1,772,589.3,1,4,18,Furnished,0,1,1,50.23
+PROP-00967,Jaipur,Affordable,3.4,26.8,Apartment,2,1,1139,962.8,5,9,12,Semi-Furnished,0,0,1,29.7
+PROP-00968,Ahmedabad,Affordable,13.4,25.1,Apartment,3,3,1482,1012.3,3,12,29,Unfurnished,2,0,0,54.14
+PROP-00969,Bengaluru,Affordable,17.1,6.8,Apartment,1,1,563,456.3,1,9,3,Semi-Furnished,2,0,1,40.41
+PROP-00970,Ahmedabad,Premium,11.7,20.6,Apartment,3,3,2938,2135.6,3,11,4,Semi-Furnished,0,0,1,148.4
+PROP-00971,Mumbai,Affordable,17.3,25.6,Villa,5,6,3059,2200.7,5,5,7,Semi-Furnished,0,0,0,220.79
+PROP-00972,Ahmedabad,Affordable,17.9,28.0,Villa,1,1,1619,1306.0,4,15,9,Semi-Furnished,0,1,0,45.19
+PROP-00973,Ahmedabad,Premium,14.5,18.1,Builder Floor,6,5,3001,2444.7,2,13,16,Semi-Furnished,0,1,0,138.59
+PROP-00974,Chennai,Affordable,18.0,6.1,Apartment,3,4,2806,2190.4,5,14,34,Semi-Furnished,0,0,0,69.15
+PROP-00975,Mumbai,Premium,11.3,17.2,Apartment,4,4,2895,2074.0,1,11,23,Semi-Furnished,1,0,0,279.95
+PROP-00976,Pune,Mid-Range,9.0,20.3,Apartment,4,4,2899,1974.6,2,11,13,Semi-Furnished,0,1,0,128.24
+PROP-00977,Bengaluru,Mid-Range,16.5,8.9,Apartment,2,1,2199,1787.1,1,2,7,Semi-Furnished,0,0,0,100.68
+PROP-00978,Delhi,Mid-Range,15.0,29.2,Villa,2,2,788,620.9,5,5,23,Semi-Furnished,0,1,1,61.24
+PROP-00979,Bengaluru,Mid-Range,2.2,7.7,Independent House,6,6,3267,2470.0,4,4,9,Unfurnished,2,1,1,231.34
+PROP-00980,Ahmedabad,Affordable,5.6,27.4,Apartment,3,3,2307,1657.5,3,8,35,Semi-Furnished,2,1,1,62.38
+PROP-00981,Jaipur,Premium,4.8,13.3,Apartment,4,3,3199,2614.1,4,10,17,Semi-Furnished,2,0,1,129.57
+PROP-00982,Hyderabad,Premium,15.4,1.0,Independent House,4,4,3376,2338.8,2,3,19,Semi-Furnished,1,0,0,213.55
+PROP-00983,Hyderabad,Premium,4.4,16.8,Apartment,1,1,1021,812.4,1,12,32,Furnished,1,1,1,50.08
+PROP-00984,Bengaluru,Mid-Range,5.6,19.2,Apartment,2,1,1676,1347.4,5,9,10,Unfurnished,1,1,0,83.61
+PROP-00985,Ahmedabad,Mid-Range,9.4,26.2,Independent House,1,1,1037,746.8,5,10,16,Furnished,2,0,0,53.42
+PROP-00986,Jaipur,Mid-Range,1.6,16.7,Villa,1,2,605,464.0,1,14,19,Unfurnished,2,1,1,12.0
+PROP-00987,Delhi,Affordable,17.3,3.7,Apartment,6,6,3398,2628.8,1,10,9,Semi-Furnished,2,1,0,171.67
+PROP-00988,Ahmedabad,Mid-Range,8.9,27.9,Independent House,5,5,3266,2568.5,3,3,1,Furnished,1,1,0,155.67
+PROP-00989,Delhi,Mid-Range,3.6,17.4,Builder Floor,5,6,3292,2772.6,1,12,10,Semi-Furnished,2,1,1,209.29
+PROP-00990,Hyderabad,Mid-Range,5.0,8.9,Apartment,4,5,3146,2448.7,4,14,4,Furnished,2,1,1,164.25
+PROP-00991,Pune,Affordable,14.4,27.1,Apartment,4,3,2429,1681.2,5,5,24,Furnished,2,0,1,108.01
+PROP-00992,Hyderabad,Mid-Range,11.5,4.5,Independent House,3,3,2043,1516.1,2,9,0,Unfurnished,1,0,1,107.34
+PROP-00993,Hyderabad,Mid-Range,8.5,3.8,Villa,6,6,3474,2755.2,2,8,11,Furnished,1,1,1,226.64
+PROP-00994,Ahmedabad,Mid-Range,6.1,16.5,Apartment,4,3,2134,1579.1,5,5,31,Furnished,1,1,0,82.17
+PROP-00995,Jaipur,Premium,16.2,19.1,Apartment,3,4,2410,1971.9,2,5,20,Semi-Furnished,1,0,0,102.8
+PROP-00996,Delhi,Mid-Range,14.0,15.8,Independent House,1,1,1096,782.7,2,13,24,Unfurnished,1,0,1,73.51
+PROP-00997,Pune,Affordable,13.0,27.9,Apartment,4,3,2728,1925.3,1,7,24,Unfurnished,0,0,1,100.73
+PROP-00998,Ahmedabad,Affordable,8.1,8.6,Apartment,4,4,2950,2128.7,5,9,10,Furnished,2,1,1,88.17
+PROP-00999,Jaipur,Mid-Range,17.7,29.7,Apartment,4,4,2520,2111.0,5,12,22,Furnished,1,1,0,82.71
+PROP-01000,Mumbai,Mid-Range,12.8,1.6,Apartment,3,2,1971,1581.9,1,8,7,Furnished,2,0,1,176.32
+PROP-01001,Ahmedabad,Premium,7.7,4.4,Builder Floor,2,1,1053,814.6,5,14,22,Semi-Furnished,0,0,1,46.09
+PROP-01002,Delhi,Affordable,17.3,6.4,Villa,1,1,553,405.9,1,8,24,Unfurnished,2,0,0,37.78
+PROP-01003,Ahmedabad,Affordable,16.1,3.3,Apartment,4,3,2363,1997.6,1,15,31,Semi-Furnished,2,0,0,67.04
+PROP-01004,Ahmedabad,Mid-Range,13.4,13.7,Builder Floor,5,6,2533,2127.7,2,4,33,Semi-Furnished,0,0,1,98.73
+PROP-01005,Pune,Mid-Range,13.9,26.1,Apartment,5,6,2807,2110.6,3,14,0,Unfurnished,1,0,0,138.75
+PROP-01006,Delhi,Premium,7.7,24.8,Apartment,5,4,3349,2731.1,5,5,10,Unfurnished,2,0,0,288.3
+PROP-01007,Jaipur,Premium,9.2,22.6,Apartment,4,4,1967,1661.0,4,13,19,Unfurnished,2,1,1,82.47
+PROP-01008,Mumbai,Mid-Range,3.6,1.2,Independent House,5,4,2979,2193.7,1,11,11,Unfurnished,2,1,1,265.51
+PROP-01009,Hyderabad,Premium,10.8,26.1,Independent House,4,4,2635,1947.7,3,9,22,Semi-Furnished,1,0,1,163.41
+PROP-01010,Bengaluru,Affordable,6.8,12.5,Independent House,1,2,1295,1007.8,5,14,30,Semi-Furnished,0,1,1,67.74
+PROP-01011,Pune,Mid-Range,6.4,22.2,Apartment,5,4,3028,2281.6,4,10,9,Semi-Furnished,2,1,1,146.09
+PROP-01012,Bengaluru,Premium,17.1,22.1,Apartment,2,1,612,500.0,2,11,32,Semi-Furnished,2,0,0,36.79
+PROP-01013,Bengaluru,Mid-Range,3.1,6.1,Apartment,3,2,2277,1768.4,1,12,31,Furnished,2,0,0,117.44
+PROP-01014,Jaipur,Premium,15.0,15.9,Builder Floor,6,6,3319,2383.5,3,13,32,Semi-Furnished,0,0,1,153.18
+PROP-01015,Delhi,Affordable,5.2,27.9,Apartment,2,1,2460,1830.6,3,5,2,Semi-Furnished,1,1,0,119.32
+PROP-01016,Ahmedabad,Affordable,0.7,8.6,Villa,5,5,3308,2649.1,2,13,10,Semi-Furnished,0,1,1,131.72
+PROP-01017,Pune,Mid-Range,0.9,21.7,Independent House,1,1,621,428.3,1,10,4,Semi-Furnished,2,1,1,27.7
+PROP-01018,Chennai,Premium,7.8,28.8,Apartment,3,2,2074,1538.1,1,2,4,Semi-Furnished,2,0,1,139.53
+PROP-01019,Ahmedabad,Affordable,8.3,11.5,Apartment,6,5,2831,1933.3,3,14,1,Semi-Furnished,0,0,0,78.21
+PROP-01020,Delhi,Premium,5.9,12.2,Apartment,4,3,2409,1994.1,5,12,15,Semi-Furnished,0,0,1,199.43
+PROP-01021,Chennai,Affordable,12.1,14.1,Villa,5,6,3136,2198.6,3,14,3,Semi-Furnished,1,0,1,136.23
+PROP-01022,Hyderabad,Mid-Range,8.8,24.5,Builder Floor,3,4,1861,1291.3,3,12,10,Semi-Furnished,1,0,1,83.95
+PROP-01023,Jaipur,Mid-Range,1.5,13.7,Apartment,2,3,2532,2080.3,5,6,35,Unfurnished,1,0,1,63.15
+PROP-01024,Bengaluru,Affordable,6.4,15.1,Builder Floor,2,1,1730,1204.3,4,6,31,Semi-Furnished,1,1,0,76.67
+PROP-01025,Pune,Mid-Range,2.0,7.4,Apartment,5,5,3110,2497.9,4,5,33,Semi-Furnished,2,0,1,144.56
+PROP-01026,Mumbai,Mid-Range,1.3,29.7,Apartment,1,1,814,609.2,3,7,1,Semi-Furnished,2,1,1,65.12
+PROP-01027,Jaipur,Mid-Range,3.9,26.9,Builder Floor,1,2,1225,1014.2,4,4,23,Semi-Furnished,2,0,0,44.03
+PROP-01028,Delhi,Affordable,12.7,18.4,Independent House,2,1,745,531.1,3,12,22,Unfurnished,1,0,1,35.15
+PROP-01029,Hyderabad,Affordable,12.6,28.9,Apartment,5,6,2592,1801.9,4,12,4,Unfurnished,2,0,1,93.52
+PROP-01030,Delhi,Premium,15.5,20.9,Villa,2,1,1160,836.5,4,15,32,Semi-Furnished,2,1,1,119.95
+PROP-01031,Bengaluru,Mid-Range,13.7,28.8,Independent House,2,2,1417,1201.3,4,9,14,Semi-Furnished,0,1,0,61.79
+PROP-01032,Pune,Premium,9.7,5.7,Independent House,4,5,3002,2489.4,5,15,35,Unfurnished,2,1,1,197.98
+PROP-01033,Bengaluru,Mid-Range,5.8,7.5,Villa,2,1,1548,1132.3,2,4,4,Unfurnished,1,1,0,101.45
+PROP-01034,Chennai,Premium,0.3,26.7,Apartment,1,1,894,641.1,4,8,23,Unfurnished,1,1,0,41.14
+PROP-01035,Delhi,Affordable,11.7,13.2,Apartment,1,2,513,363.3,1,12,4,Semi-Furnished,2,1,1,45.86
+PROP-01036,Pune,Mid-Range,5.4,11.8,Villa,1,1,1141,821.3,3,13,34,Unfurnished,2,1,0,49.8
+PROP-01037,Delhi,Mid-Range,4.7,22.9,Apartment,4,5,3240,2322.8,5,12,21,Semi-Furnished,2,1,0,202.19
+PROP-01038,Delhi,Affordable,17.6,19.3,Apartment,2,2,2123,1783.1,4,8,2,Semi-Furnished,2,1,0,108.1
+PROP-01039,Delhi,Affordable,3.3,11.0,Apartment,6,6,3485,2382.3,2,3,7,Furnished,1,0,1,204.71
+PROP-01040,Ahmedabad,Mid-Range,0.8,12.5,Apartment,2,3,1106,927.3,4,14,12,Semi-Furnished,1,1,1,44.39
+PROP-01041,Ahmedabad,Premium,17.1,12.8,Apartment,4,5,1522,1046.3,2,7,0,Unfurnished,1,1,1,84.92
+PROP-01042,Pune,Mid-Range,5.6,4.7,Apartment,1,1,947,784.9,3,11,0,Semi-Furnished,2,1,0,61.21
+PROP-01043,Pune,Affordable,7.2,7.7,Apartment,3,2,1665,1259.8,2,3,33,Semi-Furnished,0,0,0,62.26
+PROP-01044,Pune,Premium,1.6,16.6,Apartment,4,3,2168,1504.4,4,15,35,Unfurnished,1,0,0,114.28
+PROP-01045,Ahmedabad,Affordable,7.4,23.7,Independent House,4,3,2915,2401.4,1,5,19,Furnished,2,0,1,91.34
+PROP-01046,Mumbai,Affordable,17.5,13.2,Villa,3,4,1573,1142.2,3,15,32,Semi-Furnished,0,1,0,97.22
+PROP-01047,Ahmedabad,Premium,12.6,12.1,Apartment,5,5,2803,2349.0,5,12,23,Unfurnished,1,0,0,135.13
+PROP-01048,Hyderabad,Mid-Range,8.6,19.9,Apartment,4,5,2360,1924.4,4,6,1,Unfurnished,0,1,1,118.27
+PROP-01049,Chennai,Premium,5.7,5.6,Apartment,2,1,1340,1148.0,3,7,25,Furnished,0,0,1,84.13
+PROP-01050,Mumbai,Premium,6.7,12.0,Villa,5,6,3233,2682.5,5,15,0,Furnished,1,0,0,491.43
+PROP-01051,Pune,Mid-Range,11.1,7.0,Villa,2,3,1774,1283.3,1,10,29,Furnished,0,1,1,104.16
+PROP-01052,Ahmedabad,Affordable,4.7,19.9,Villa,1,2,910,685.8,5,11,13,Unfurnished,0,0,0,40.28
+PROP-01053,Mumbai,Affordable,2.9,4.3,Villa,5,5,3387,2727.9,2,10,5,Semi-Furnished,1,0,0,272.96
+PROP-01054,Ahmedabad,Premium,12.6,14.0,Apartment,4,5,3236,2384.6,5,5,9,Unfurnished,1,0,0,169.12
+PROP-01055,Mumbai,Premium,15.7,18.3,Apartment,1,1,601,467.8,5,5,24,Semi-Furnished,0,0,1,47.7
+PROP-01056,Pune,Mid-Range,16.2,25.2,Apartment,6,6,3203,2315.1,4,4,30,Semi-Furnished,1,0,0,136.55
+PROP-01057,Chennai,Mid-Range,15.2,22.0,Apartment,5,5,3340,2669.8,4,7,20,Furnished,0,1,0,130.12
+PROP-01058,Ahmedabad,Affordable,9.6,28.3,Apartment,5,4,2979,2209.2,4,11,5,Semi-Furnished,1,0,0,98.65
+PROP-01059,Bengaluru,Affordable,14.2,20.7,Independent House,1,2,1227,846.5,2,6,32,Semi-Furnished,0,1,1,56.31
+PROP-01060,Pune,Premium,16.7,11.1,Apartment,3,4,2376,2029.6,1,5,28,Unfurnished,0,0,0,137.59
+PROP-01061,Jaipur,Affordable,0.6,7.7,Villa,3,4,2092,1740.3,2,7,14,Semi-Furnished,1,0,1,77.77
+PROP-01062,Pune,Mid-Range,7.5,2.6,Apartment,4,5,2342,1720.6,3,5,19,Unfurnished,2,0,1,106.99
+PROP-01063,Mumbai,Premium,3.8,9.1,Apartment,3,3,2330,1638.8,4,8,34,Furnished,1,0,1,242.34
+PROP-01064,Pune,Mid-Range,17.9,5.0,Independent House,4,5,2400,1949.6,2,9,13,Unfurnished,1,1,0,116.36
+PROP-01065,Mumbai,Mid-Range,16.7,11.7,Apartment,3,2,2018,1452.4,3,5,0,Semi-Furnished,1,1,0,157.68
+PROP-01066,Jaipur,Affordable,14.5,21.4,Apartment,3,3,2556,2016.6,1,2,5,Unfurnished,0,0,0,72.95
+PROP-01067,Delhi,Affordable,5.5,21.1,Apartment,2,1,2056,1686.4,1,3,21,Semi-Furnished,0,0,1,100.38
+PROP-01068,Pune,Affordable,17.1,10.2,Independent House,1,1,500,364.5,5,7,35,Unfurnished,1,0,1,12.0
+PROP-01069,Ahmedabad,Affordable,0.7,15.7,Apartment,1,1,557,407.3,5,5,26,Semi-Furnished,1,1,1,17.42
+PROP-01070,Delhi,Affordable,3.5,7.3,Builder Floor,5,5,3373,2331.0,5,13,22,Semi-Furnished,1,0,0,153.17
+PROP-01071,Chennai,Affordable,11.2,15.6,Builder Floor,6,6,3224,2377.9,2,4,11,Semi-Furnished,2,1,1,112.04
+PROP-01072,Pune,Affordable,14.3,15.8,Independent House,4,4,2236,1760.9,3,3,15,Furnished,1,0,0,100.12
+PROP-01073,Delhi,Affordable,15.9,9.7,Apartment,1,1,982,695.3,4,10,1,Unfurnished,0,0,0,55.8
+PROP-01074,Jaipur,Premium,5.5,8.5,Villa,4,4,2834,2413.3,2,10,13,Semi-Furnished,1,0,0,168.77
+PROP-01075,Chennai,Affordable,7.2,29.4,Apartment,2,2,887,718.5,4,11,22,Furnished,1,0,0,43.33
+PROP-01076,Mumbai,Mid-Range,8.3,16.6,Independent House,2,3,1601,1147.4,4,4,32,Unfurnished,0,1,0,104.5
+PROP-01077,Bengaluru,Premium,0.7,17.3,Apartment,3,2,1456,1129.1,3,11,33,Furnished,1,1,0,114.24
+PROP-01078,Bengaluru,Affordable,15.6,1.2,Apartment,1,1,487,365.5,3,14,29,Furnished,2,0,1,17.19
+PROP-01079,Pune,Mid-Range,6.2,6.3,Apartment,5,5,2912,2180.6,2,10,0,Furnished,1,1,0,165.19
+PROP-01080,Mumbai,Premium,3.7,11.3,Independent House,4,3,2005,1565.5,5,7,29,Semi-Furnished,1,0,1,233.12
+PROP-01081,Mumbai,Mid-Range,7.5,29.0,Independent House,3,4,1414,989.0,5,8,7,Semi-Furnished,0,1,1,134.99
+PROP-01082,Chennai,Affordable,12.8,6.1,Apartment,3,3,1997,1435.4,5,13,22,Semi-Furnished,0,1,0,74.86
+PROP-01083,Jaipur,Mid-Range,15.7,9.8,Apartment,1,1,450,318.1,4,4,34,Semi-Furnished,0,1,1,20.13
+PROP-01084,Chennai,Mid-Range,4.0,29.7,Independent House,4,4,1783,1268.3,2,12,31,Furnished,2,1,1,83.53
+PROP-01085,Jaipur,Mid-Range,3.3,15.0,Independent House,4,5,2035,1623.8,4,5,23,Unfurnished,2,0,0,64.12
+PROP-01086,Hyderabad,Affordable,17.0,10.2,Independent House,2,3,1486,1276.9,2,14,10,Semi-Furnished,1,0,1,63.83
+PROP-01087,Hyderabad,Affordable,10.0,19.4,Apartment,5,4,2983,2378.0,5,5,18,Semi-Furnished,2,1,1,121.99
+PROP-01088,Hyderabad,Premium,6.7,15.4,Villa,2,2,1212,1039.0,2,9,25,Unfurnished,1,0,0,80.27
+PROP-01089,Bengaluru,Affordable,3.7,28.8,Independent House,2,1,870,682.0,3,7,18,Semi-Furnished,1,1,1,32.59
+PROP-01090,Delhi,Affordable,17.9,3.4,Apartment,2,2,2059,1505.1,1,8,14,Semi-Furnished,1,1,1,115.84
+PROP-01091,Mumbai,Mid-Range,13.0,23.9,Apartment,4,4,3157,2642.5,1,7,14,Semi-Furnished,0,0,1,230.2
+PROP-01092,Pune,Premium,4.1,9.1,Apartment,2,2,1594,1103.2,2,2,21,Furnished,1,0,1,110.91
+PROP-01093,Mumbai,Affordable,1.8,24.4,Apartment,1,2,592,413.5,3,14,1,Semi-Furnished,2,1,0,32.53
+PROP-01094,Mumbai,Affordable,3.7,25.6,Independent House,5,5,3409,2899.6,1,9,35,Furnished,1,0,1,217.53
+PROP-01095,Bengaluru,Mid-Range,4.6,25.6,Apartment,3,3,1805,1438.6,5,10,3,Semi-Furnished,2,1,0,117.39
+PROP-01096,Delhi,Mid-Range,2.2,26.1,Apartment,1,1,977,827.7,1,9,35,Furnished,0,1,1,59.02
+PROP-01097,Ahmedabad,Mid-Range,4.3,21.8,Apartment,4,3,2328,1638.7,5,9,1,Unfurnished,0,0,1,81.39
+PROP-01098,Hyderabad,Premium,2.3,5.1,Independent House,1,2,1425,1166.1,2,10,18,Semi-Furnished,0,1,0,92.92
+PROP-01099,Chennai,Affordable,6.9,2.5,Independent House,5,5,3311,2391.4,2,7,15,Furnished,1,0,1,134.8
+PROP-01100,Ahmedabad,Affordable,8.9,10.9,Apartment,2,3,1346,998.5,1,3,20,Unfurnished,2,1,1,53.94
+PROP-01101,Ahmedabad,Mid-Range,8.3,15.4,Independent House,4,4,2128,1791.4,5,5,15,Semi-Furnished,1,1,1,98.95
+PROP-01102,Mumbai,Affordable,15.0,9.8,Apartment,3,3,2107,1588.7,4,9,32,Semi-Furnished,1,0,0,105.57
+PROP-01103,Hyderabad,Mid-Range,4.7,22.5,Independent House,2,2,1189,952.0,1,4,0,Semi-Furnished,1,1,0,54.45
+PROP-01104,Chennai,Mid-Range,16.0,22.0,Independent House,5,5,1973,1656.7,1,8,35,Furnished,1,1,1,96.81
+PROP-01105,Ahmedabad,Affordable,16.4,29.2,Apartment,1,1,782,654.3,4,10,24,Semi-Furnished,2,1,1,17.71
+PROP-01106,Hyderabad,Mid-Range,17.3,12.6,Builder Floor,3,2,2414,1645.4,5,10,28,Furnished,0,1,0,88.27
+PROP-01107,Ahmedabad,Affordable,3.4,23.8,Apartment,4,4,2763,1957.5,1,4,5,Semi-Furnished,0,0,1,76.06
+PROP-01108,Delhi,Mid-Range,4.6,22.5,Villa,5,5,3348,2830.2,2,11,2,Semi-Furnished,2,1,0,271.43
+PROP-01109,Jaipur,Mid-Range,11.3,29.7,Apartment,2,2,1443,1127.3,3,15,14,Furnished,1,1,1,52.64
+PROP-01110,Ahmedabad,Mid-Range,2.7,23.4,Independent House,2,2,1320,1011.7,1,7,11,Semi-Furnished,0,0,0,50.11
+PROP-01111,Ahmedabad,Affordable,1.7,9.2,Apartment,2,1,2124,1469.3,2,3,28,Unfurnished,2,1,1,75.55
+PROP-01112,Delhi,Premium,1.5,1.4,Apartment,3,4,2563,1754.4,1,9,32,Semi-Furnished,0,0,1,207.43
+PROP-01113,Pune,Premium,11.0,29.1,Apartment,5,5,3478,2961.9,3,10,15,Semi-Furnished,0,1,1,207.75
+PROP-01114,Jaipur,Premium,14.5,21.8,Builder Floor,1,1,526,402.5,4,7,27,Semi-Furnished,0,0,1,12.0
+PROP-01115,Jaipur,Premium,4.8,24.6,Apartment,1,1,1177,967.0,3,10,2,Semi-Furnished,0,0,0,55.88
+PROP-01116,Ahmedabad,Affordable,16.8,24.0,Villa,2,3,1250,899.5,2,12,26,Semi-Furnished,2,1,1,41.13
+PROP-01117,Ahmedabad,Mid-Range,14.3,22.3,Apartment,2,3,1229,888.2,3,10,3,Furnished,2,0,0,62.52
+PROP-01118,Hyderabad,Affordable,1.6,22.8,Independent House,3,2,1864,1455.5,3,13,24,Unfurnished,1,0,0,66.99
+PROP-01119,Mumbai,Premium,7.4,28.0,Apartment,5,6,3113,2607.7,1,4,13,Semi-Furnished,2,1,0,329.04
+PROP-01120,Chennai,Affordable,1.4,27.5,Villa,1,1,544,398.2,1,6,14,Semi-Furnished,0,0,0,14.26
+PROP-01121,Pune,Affordable,16.5,12.0,Builder Floor,4,4,2939,2172.5,1,9,9,Unfurnished,1,1,1,96.98
+PROP-01122,Ahmedabad,Mid-Range,13.4,1.9,Apartment,4,4,2334,1818.4,5,5,14,Semi-Furnished,0,0,0,87.76
+PROP-01123,Chennai,Affordable,12.4,2.1,Apartment,4,5,2326,1598.4,4,15,31,Semi-Furnished,2,0,0,68.89
+PROP-01124,Ahmedabad,Mid-Range,12.4,14.0,Independent House,4,3,2519,1884.7,1,11,29,Furnished,1,0,0,97.7
+PROP-01125,Delhi,Affordable,5.3,25.2,Apartment,2,1,802,625.7,2,7,12,Semi-Furnished,2,1,0,31.85
+PROP-01126,Bengaluru,Mid-Range,16.8,25.6,Apartment,5,5,2728,1857.4,3,12,10,Unfurnished,1,1,0,144.64
+PROP-01127,Bengaluru,Premium,16.6,12.7,Apartment,2,1,1207,959.4,1,15,18,Semi-Furnished,1,0,0,91.14
+PROP-01128,Pune,Mid-Range,13.4,9.7,Independent House,3,4,2026,1396.3,5,5,24,Furnished,2,0,1,121.45
+PROP-01129,Pune,Affordable,8.5,15.7,Builder Floor,5,6,2515,2036.1,5,9,6,Semi-Furnished,2,0,1,105.81
+PROP-01130,Jaipur,Affordable,1.0,25.1,Villa,3,3,2292,1889.3,2,7,26,Unfurnished,0,0,1,58.92
+PROP-01131,Jaipur,Affordable,0.7,19.5,Villa,2,3,1435,1192.5,1,12,34,Furnished,2,1,0,59.87
+PROP-01132,Bengaluru,Affordable,2.7,5.1,Apartment,3,2,1658,1328.4,2,6,30,Unfurnished,2,1,0,68.03
+PROP-01133,Ahmedabad,Mid-Range,10.8,11.5,Apartment,3,3,1903,1486.4,3,6,19,Unfurnished,0,1,1,71.63
+PROP-01134,Hyderabad,Affordable,14.4,17.1,Apartment,1,1,575,422.8,5,12,11,Semi-Furnished,2,1,0,16.6
+PROP-01135,Jaipur,Affordable,17.1,16.6,Apartment,4,3,2665,2015.9,2,14,11,Semi-Furnished,0,1,0,70.18
+PROP-01136,Mumbai,Affordable,3.3,25.1,Apartment,1,1,754,524.5,2,4,26,Furnished,1,1,1,40.34
+PROP-01137,Bengaluru,Premium,5.1,28.0,Villa,1,1,1849,1492.7,2,10,16,Unfurnished,0,1,0,156.79
+PROP-01138,Delhi,Affordable,1.2,3.9,Apartment,4,4,2448,1675.5,1,12,3,Semi-Furnished,0,1,1,142.5
+PROP-01139,Ahmedabad,Affordable,17.8,7.5,Apartment,1,1,695,524.3,1,4,24,Semi-Furnished,1,0,0,14.87
+PROP-01140,Pune,Mid-Range,14.1,12.4,Apartment,5,5,3487,2688.9,3,11,4,Furnished,2,0,1,183.41
+PROP-01141,Delhi,Affordable,8.8,9.6,Apartment,3,4,1600,1275.2,4,15,35,Furnished,2,0,1,83.94
+PROP-01142,Hyderabad,Premium,10.4,12.8,Apartment,1,1,498,369.4,1,13,15,Semi-Furnished,1,0,1,25.23
+PROP-01143,Chennai,Affordable,10.2,2.2,Apartment,3,4,2459,1868.1,2,4,12,Unfurnished,2,0,1,72.87
+PROP-01144,Chennai,Mid-Range,4.7,2.9,Apartment,1,1,2151,1690.1,5,15,1,Unfurnished,0,0,0,86.91
+PROP-01145,Delhi,Mid-Range,3.5,25.3,Apartment,3,3,2403,2033.4,5,6,6,Furnished,2,0,1,170.11
+PROP-01146,Mumbai,Premium,5.5,4.0,Independent House,4,5,2741,2195.4,4,8,34,Semi-Furnished,0,1,0,289.45
+PROP-01147,Hyderabad,Mid-Range,4.6,24.9,Independent House,3,3,1901,1379.7,3,6,19,Semi-Furnished,1,1,1,97.8
+PROP-01148,Hyderabad,Mid-Range,10.1,9.9,Independent House,5,6,2972,2474.2,3,11,32,Furnished,2,1,1,157.21
+PROP-01149,Bengaluru,Mid-Range,5.7,10.0,Villa,3,2,1579,1089.4,2,3,34,Furnished,0,0,1,102.84
+PROP-01150,Chennai,Mid-Range,13.2,3.9,Builder Floor,3,2,2113,1540.4,2,11,1,Semi-Furnished,1,0,1,83.57
+PROP-01151,Ahmedabad,Mid-Range,10.3,1.4,Apartment,1,1,933,652.6,2,2,13,Furnished,2,0,0,31.32
+PROP-01152,Chennai,Mid-Range,9.7,11.3,Villa,4,3,2341,1780.3,4,13,30,Unfurnished,2,1,1,116.89
+PROP-01153,Ahmedabad,Mid-Range,17.1,25.2,Apartment,2,1,1248,991.7,4,6,17,Semi-Furnished,0,1,1,43.66
+PROP-01154,Ahmedabad,Affordable,5.9,27.7,Apartment,3,3,2575,1997.1,4,9,18,Furnished,1,1,0,71.85
+PROP-01155,Bengaluru,Affordable,11.5,2.8,Apartment,3,4,2894,2390.5,4,5,20,Unfurnished,0,1,1,111.22
+PROP-01156,Ahmedabad,Mid-Range,0.2,1.9,Apartment,4,3,3070,2401.2,1,3,25,Unfurnished,1,1,1,111.04
+PROP-01157,Ahmedabad,Affordable,13.3,5.6,Independent House,6,6,3284,2370.7,4,4,33,Semi-Furnished,1,0,0,97.21
+PROP-01158,Ahmedabad,Mid-Range,9.1,23.2,Apartment,3,3,823,639.1,5,15,31,Semi-Furnished,0,0,0,38.32
+PROP-01159,Delhi,Affordable,3.9,6.9,Villa,1,1,871,707.6,4,4,22,Unfurnished,2,0,0,55.0
+PROP-01160,Hyderabad,Mid-Range,0.2,7.7,Independent House,5,4,3275,2523.5,3,3,20,Unfurnished,1,0,1,151.63
+PROP-01161,Ahmedabad,Mid-Range,12.8,26.8,Apartment,2,3,1611,1223.6,2,9,12,Unfurnished,1,0,1,62.92
+PROP-01162,Pune,Mid-Range,12.0,26.4,Apartment,1,1,529,410.1,4,15,4,Unfurnished,0,1,0,25.04
+PROP-01163,Chennai,Mid-Range,12.0,20.4,Apartment,1,1,1325,1031.7,3,3,25,Furnished,0,0,1,53.2
+PROP-01164,Ahmedabad,Affordable,8.0,5.8,Apartment,5,6,3001,2208.4,2,5,0,Semi-Furnished,1,1,1,87.03
+PROP-01165,Ahmedabad,Affordable,11.6,12.1,Builder Floor,3,3,1533,1278.2,3,9,25,Semi-Furnished,1,1,0,36.13
+PROP-01166,Chennai,Mid-Range,10.4,7.8,Villa,1,1,684,490.7,1,8,17,Unfurnished,0,1,0,24.98
+PROP-01167,Chennai,Premium,4.5,20.5,Independent House,4,3,2653,1819.7,5,5,28,Semi-Furnished,2,0,0,159.15
+PROP-01168,Bengaluru,Mid-Range,9.4,23.6,Apartment,2,3,1043,848.4,4,15,34,Unfurnished,1,1,0,51.81
+PROP-01169,Hyderabad,Mid-Range,9.4,5.1,Independent House,2,2,1526,1269.0,2,7,19,Furnished,0,0,1,77.73
+PROP-01170,Ahmedabad,Mid-Range,14.9,27.0,Independent House,1,1,461,366.8,4,11,20,Furnished,1,0,0,21.55
+PROP-01171,Delhi,Mid-Range,7.9,14.4,Apartment,5,4,2286,1747.4,1,8,17,Semi-Furnished,0,1,1,138.28
+PROP-01172,Hyderabad,Mid-Range,8.0,24.1,Apartment,3,3,1808,1546.8,2,10,13,Furnished,0,1,1,91.96
+PROP-01173,Mumbai,Mid-Range,17.7,2.5,Apartment,5,4,3095,2311.2,4,14,3,Unfurnished,0,0,0,237.54
+PROP-01174,Hyderabad,Affordable,16.1,11.5,Apartment,1,1,1470,1107.0,1,6,1,Unfurnished,0,0,1,44.3
+PROP-01175,Bengaluru,Affordable,4.5,1.4,Independent House,3,2,1074,844.6,4,13,26,Semi-Furnished,1,0,0,49.34
+PROP-01176,Hyderabad,Mid-Range,16.4,21.8,Villa,2,3,956,724.1,5,6,32,Semi-Furnished,2,0,1,43.96
+PROP-01177,Bengaluru,Mid-Range,2.7,3.3,Apartment,2,2,1060,826.8,3,6,1,Furnished,0,0,0,70.44
+PROP-01178,Delhi,Mid-Range,15.4,10.8,Builder Floor,3,4,1826,1559.4,2,2,11,Unfurnished,0,0,1,97.53
+PROP-01179,Ahmedabad,Affordable,3.5,23.7,Apartment,1,1,715,516.8,4,6,21,Semi-Furnished,0,0,0,12.0
+PROP-01180,Ahmedabad,Affordable,7.8,22.7,Apartment,2,2,1677,1185.2,2,10,25,Unfurnished,0,0,1,30.37
+PROP-01181,Hyderabad,Mid-Range,17.7,19.6,Builder Floor,5,4,3057,2311.8,4,10,26,Unfurnished,0,0,1,116.68
+PROP-01182,Ahmedabad,Affordable,1.9,21.1,Builder Floor,4,4,2792,2151.8,4,8,24,Semi-Furnished,0,0,1,85.35
+PROP-01183,Ahmedabad,Premium,15.1,19.9,Villa,3,4,2394,1935.3,1,6,3,Furnished,2,1,0,181.67
+PROP-01184,Ahmedabad,Affordable,9.0,19.6,Apartment,6,5,3174,2704.0,1,5,9,Semi-Furnished,1,1,0,102.0
+PROP-01185,Ahmedabad,Mid-Range,2.2,11.1,Builder Floor,5,6,2830,2275.2,1,14,16,Semi-Furnished,1,0,0,95.74
+PROP-01186,Chennai,Mid-Range,17.2,1.8,Independent House,3,3,2440,2092.8,1,7,2,Unfurnished,2,1,1,117.18
+PROP-01187,Delhi,Affordable,10.0,13.8,Villa,4,5,3083,2233.1,2,6,12,Unfurnished,0,1,1,164.39
+PROP-01188,Jaipur,Affordable,15.9,2.3,Apartment,1,1,829,594.9,1,15,13,Unfurnished,0,0,1,12.0
+PROP-01189,Ahmedabad,Affordable,15.7,14.6,Apartment,5,6,2946,2165.8,5,10,35,Furnished,1,0,0,85.33
+PROP-01190,Pune,Affordable,0.5,14.5,Independent House,1,1,1351,1110.1,5,13,11,Unfurnished,1,0,1,56.7
+PROP-01191,Delhi,Affordable,4.9,6.2,Independent House,4,3,2686,1916.7,1,7,34,Unfurnished,0,1,0,136.43
+PROP-01192,Delhi,Mid-Range,6.2,23.7,Villa,6,5,3236,2314.8,2,8,25,Semi-Furnished,1,0,0,223.64
+PROP-01193,Chennai,Affordable,9.7,21.4,Apartment,3,4,1963,1480.3,4,12,24,Semi-Furnished,0,0,1,52.86
+PROP-01194,Jaipur,Mid-Range,1.5,17.2,Villa,2,3,720,530.8,4,15,29,Semi-Furnished,0,0,0,29.86
+PROP-01195,Chennai,Affordable,7.1,27.9,Apartment,2,1,1579,1257.5,3,13,30,Unfurnished,1,1,0,41.79
+PROP-01196,Ahmedabad,Premium,14.7,9.3,Apartment,2,2,1691,1420.8,5,8,8,Semi-Furnished,2,0,0,82.93
+PROP-01197,Mumbai,Mid-Range,3.3,8.6,Apartment,4,5,3307,2331.3,4,10,15,Semi-Furnished,2,1,1,276.8
+PROP-01198,Pune,Premium,12.7,6.3,Apartment,6,6,3325,2588.2,4,6,19,Unfurnished,2,1,1,205.12
+PROP-01199,Mumbai,Premium,8.4,16.8,Independent House,3,2,2184,1519.9,3,8,35,Semi-Furnished,1,0,1,230.09
+PROP-01200,Hyderabad,Affordable,1.5,7.0,Apartment,5,5,3350,2411.6,3,7,1,Unfurnished,0,1,1,132.38
+PROP-01201,Bengaluru,Mid-Range,3.4,26.2,Apartment,3,3,1781,1310.2,2,3,17,Furnished,0,0,1,116.08
+PROP-01202,Bengaluru,Affordable,2.7,9.8,Builder Floor,2,1,1704,1336.3,3,14,7,Furnished,1,1,1,86.39
+PROP-01203,Chennai,Premium,11.2,15.2,Independent House,4,5,3002,2341.2,5,5,7,Unfurnished,0,1,0,195.22
+PROP-01204,Pune,Mid-Range,1.8,16.4,Apartment,5,4,2486,1978.2,2,5,27,Semi-Furnished,0,1,0,106.22
+PROP-01205,Ahmedabad,Mid-Range,14.9,9.9,Apartment,3,4,2043,1690.4,1,5,7,Semi-Furnished,0,1,1,76.04
+PROP-01206,Ahmedabad,Premium,14.6,22.4,Independent House,2,3,1843,1315.4,3,5,28,Furnished,0,1,1,108.1
+PROP-01207,Pune,Premium,1.6,21.1,Apartment,4,5,2602,2117.5,4,8,35,Semi-Furnished,1,1,0,140.63
+PROP-01208,Bengaluru,Premium,16.0,23.1,Apartment,4,5,2748,2198.6,5,15,27,Semi-Furnished,1,0,0,184.81
+PROP-01209,Mumbai,Affordable,17.3,18.6,Apartment,5,4,1946,1351.2,3,6,6,Unfurnished,0,0,1,126.19
+PROP-01210,Delhi,Affordable,1.0,14.3,Apartment,1,1,546,405.2,4,12,5,Unfurnished,1,0,0,25.93
+PROP-01211,Hyderabad,Affordable,17.1,14.0,Independent House,1,2,760,520.6,2,12,15,Semi-Furnished,2,0,1,28.51
+PROP-01212,Chennai,Mid-Range,5.2,21.8,Apartment,2,3,889,619.0,3,12,19,Semi-Furnished,1,0,1,38.99
+PROP-01213,Bengaluru,Mid-Range,12.0,11.9,Apartment,2,3,1859,1359.1,3,10,28,Furnished,0,0,1,99.56
+PROP-01214,Delhi,Affordable,3.3,13.7,Apartment,4,4,2323,1681.3,2,12,15,Furnished,0,0,0,128.6
+PROP-01215,Mumbai,Mid-Range,14.8,5.7,Apartment,6,6,2902,2443.6,4,12,6,Semi-Furnished,1,1,1,252.55
+PROP-01216,Bengaluru,Affordable,15.2,20.7,Apartment,2,1,1159,974.6,5,11,35,Semi-Furnished,0,1,0,43.04
+PROP-01217,Mumbai,Mid-Range,17.6,3.2,Independent House,3,2,2849,2233.7,2,9,32,Furnished,2,1,0,238.02
+PROP-01218,Bengaluru,Premium,17.9,29.7,Apartment,4,4,2482,2016.1,1,3,23,Furnished,2,0,0,192.1
+PROP-01219,Pune,Mid-Range,1.6,5.2,Apartment,2,1,607,522.0,5,9,25,Furnished,1,1,1,40.25
+PROP-01220,Ahmedabad,Mid-Range,11.9,12.1,Apartment,3,2,1521,1146.6,5,12,33,Furnished,2,0,0,46.79
+PROP-01221,Ahmedabad,Affordable,5.1,7.9,Independent House,2,1,1373,1062.8,5,6,17,Semi-Furnished,2,0,0,58.38
+PROP-01222,Ahmedabad,Affordable,2.4,9.4,Apartment,4,3,3155,2515.2,2,5,5,Semi-Furnished,0,0,1,98.45
+PROP-01223,Chennai,Mid-Range,2.8,10.4,Builder Floor,5,6,3260,2757.0,4,10,21,Semi-Furnished,1,1,1,115.91
+PROP-01224,Pune,Mid-Range,16.9,21.8,Villa,5,6,2949,2428.4,4,4,16,Unfurnished,1,0,1,168.4
+PROP-01225,Ahmedabad,Affordable,12.4,6.1,Apartment,4,5,2060,1424.7,4,12,28,Semi-Furnished,1,0,1,62.51
+PROP-01226,Chennai,Premium,1.1,8.7,Villa,4,3,1953,1578.7,5,15,27,Semi-Furnished,1,1,1,141.31
+PROP-01227,Bengaluru,Mid-Range,17.7,3.9,Apartment,2,2,1400,1015.5,5,8,16,Semi-Furnished,1,1,1,74.12
+PROP-01228,Bengaluru,Premium,14.6,10.6,Builder Floor,3,4,2808,2038.3,3,3,13,Unfurnished,2,0,1,207.04
+PROP-01229,Jaipur,Mid-Range,5.7,28.3,Builder Floor,1,1,713,555.1,1,5,15,Semi-Furnished,0,1,1,15.45
+PROP-01230,Ahmedabad,Premium,8.6,12.0,Apartment,2,2,1277,1028.4,1,2,22,Semi-Furnished,1,1,0,58.08
+PROP-01231,Ahmedabad,Affordable,13.1,23.5,Villa,1,2,862,610.9,5,8,22,Semi-Furnished,0,1,0,23.73
+PROP-01232,Bengaluru,Affordable,12.2,14.4,Apartment,3,4,1957,1441.5,5,6,18,Unfurnished,2,0,0,80.51
+PROP-01233,Ahmedabad,Premium,8.4,14.0,Apartment,2,3,1364,1103.3,1,12,19,Semi-Furnished,0,0,1,63.44
+PROP-01234,Pune,Premium,9.3,24.9,Independent House,1,1,1052,744.1,2,13,35,Unfurnished,0,0,1,64.96
+PROP-01235,Ahmedabad,Mid-Range,1.0,1.8,Builder Floor,2,2,1598,1331.1,2,8,9,Unfurnished,0,1,0,56.86
+PROP-01236,Ahmedabad,Affordable,9.1,26.1,Apartment,5,6,3076,2344.2,2,15,6,Semi-Furnished,1,0,0,98.14
+PROP-01237,Ahmedabad,Affordable,6.3,15.1,Villa,4,5,2152,1690.3,4,8,28,Furnished,1,0,1,86.87
+PROP-01238,Delhi,Mid-Range,5.3,11.2,Independent House,5,5,2961,2056.3,3,3,33,Semi-Furnished,2,1,1,195.4
+PROP-01239,Ahmedabad,Premium,5.0,27.3,Apartment,5,5,3238,2758.2,3,14,21,Semi-Furnished,1,1,1,154.37
+PROP-01240,Ahmedabad,Affordable,11.8,10.9,Villa,5,5,3202,2700.4,3,7,14,Furnished,0,0,0,132.08
+PROP-01241,Chennai,Affordable,7.8,29.4,Villa,2,1,1520,1085.6,4,14,12,Semi-Furnished,1,1,1,70.18
+PROP-01242,Mumbai,Mid-Range,7.8,28.2,Independent House,4,4,3127,2499.6,4,12,16,Furnished,0,1,1,287.03
+PROP-01243,Delhi,Mid-Range,3.0,8.8,Builder Floor,5,5,3224,2652.6,1,15,1,Unfurnished,1,1,0,207.85
+PROP-01244,Ahmedabad,Mid-Range,17.3,10.9,Apartment,5,6,3377,2370.5,1,11,19,Semi-Furnished,2,0,1,120.16
+PROP-01245,Delhi,Mid-Range,4.2,24.6,Apartment,3,3,1520,1191.6,2,10,9,Unfurnished,0,1,0,71.97
+PROP-01246,Mumbai,Premium,7.4,6.7,Apartment,1,1,1146,954.7,3,5,9,Semi-Furnished,2,1,1,126.93
+PROP-01247,Pune,Affordable,3.6,22.2,Apartment,3,4,2232,1721.3,5,5,20,Furnished,0,0,1,90.49
+PROP-01248,Ahmedabad,Mid-Range,12.7,4.7,Apartment,6,6,3292,2786.0,5,6,34,Semi-Furnished,2,1,1,117.7
+PROP-01249,Chennai,Mid-Range,8.0,7.0,Independent House,5,4,3197,2201.5,4,6,7,Semi-Furnished,2,0,0,157.57
+PROP-01250,Jaipur,Mid-Range,7.6,15.5,Apartment,2,3,2192,1853.2,1,10,32,Unfurnished,2,1,1,43.96
+PROP-01251,Ahmedabad,Premium,15.8,22.6,Villa,3,3,905,774.6,1,14,18,Furnished,2,0,1,65.03
+PROP-01252,Ahmedabad,Mid-Range,13.7,22.4,Apartment,3,3,1739,1231.3,3,3,35,Semi-Furnished,2,0,0,48.15
+PROP-01253,Ahmedabad,Mid-Range,9.5,18.7,Apartment,4,5,2628,1990.9,3,10,13,Unfurnished,0,0,1,85.75
+PROP-01254,Pune,Affordable,8.5,8.9,Independent House,4,5,2159,1709.4,4,12,35,Furnished,0,0,1,94.42
+PROP-01255,Ahmedabad,Mid-Range,17.3,13.0,Villa,2,2,1504,1264.5,1,8,23,Semi-Furnished,1,1,0,52.8
+PROP-01256,Chennai,Affordable,17.2,8.1,Apartment,2,2,1495,1059.5,5,5,24,Semi-Furnished,1,1,1,41.17
+PROP-01257,Hyderabad,Affordable,12.7,9.0,Builder Floor,2,3,632,467.8,3,8,20,Unfurnished,1,0,0,26.02
+PROP-01258,Hyderabad,Mid-Range,13.7,10.4,Apartment,3,2,1330,1095.4,3,13,16,Unfurnished,2,1,1,67.5
+PROP-01259,Bengaluru,Mid-Range,16.2,18.4,Apartment,4,5,2492,1878.5,1,14,18,Furnished,0,0,1,138.18
+PROP-01260,Jaipur,Premium,17.4,7.0,Apartment,2,2,1186,935.6,5,11,30,Semi-Furnished,2,0,1,63.88
+PROP-01261,Ahmedabad,Mid-Range,1.7,2.2,Villa,5,6,3480,2717.2,3,8,28,Furnished,1,1,1,155.9
+PROP-01262,Delhi,Premium,18.0,21.1,Apartment,2,2,701,599.5,2,11,0,Unfurnished,0,0,0,48.0
+PROP-01263,Mumbai,Affordable,12.7,1.6,Independent House,3,4,2246,1584.5,2,11,25,Semi-Furnished,2,1,1,139.51
+PROP-01264,Jaipur,Mid-Range,10.8,29.2,Apartment,3,2,1965,1671.7,2,12,30,Semi-Furnished,0,0,0,41.92
+PROP-01265,Bengaluru,Premium,7.6,11.2,Apartment,3,4,2992,2338.4,1,4,26,Semi-Furnished,1,0,0,215.3
+PROP-01266,Hyderabad,Mid-Range,6.2,1.2,Independent House,3,2,3158,2661.4,5,5,17,Semi-Furnished,2,0,1,148.33
+PROP-01267,Ahmedabad,Premium,14.5,26.7,Apartment,3,3,2108,1478.2,5,6,12,Semi-Furnished,2,1,0,95.2
+PROP-01268,Jaipur,Mid-Range,11.8,18.4,Apartment,3,2,2372,1886.9,5,5,24,Semi-Furnished,0,0,0,71.0
+PROP-01269,Bengaluru,Affordable,3.8,24.7,Apartment,3,4,2582,2146.2,2,10,23,Furnished,0,1,0,119.21
+PROP-01270,Bengaluru,Mid-Range,11.1,13.6,Apartment,4,5,2039,1675.3,3,9,13,Unfurnished,0,0,1,119.67
+PROP-01271,Jaipur,Affordable,2.7,11.3,Apartment,3,2,1014,691.3,3,14,14,Semi-Furnished,0,1,1,40.15
+PROP-01272,Delhi,Affordable,9.0,20.0,Apartment,4,5,1757,1337.8,3,12,13,Semi-Furnished,2,0,1,88.48
+PROP-01273,Delhi,Affordable,10.6,12.8,Villa,2,1,1186,831.1,3,4,1,Unfurnished,2,0,1,77.23
+PROP-01274,Bengaluru,Affordable,11.5,17.1,Apartment,3,3,1866,1320.2,3,13,1,Unfurnished,1,1,1,91.93
+PROP-01275,Ahmedabad,Mid-Range,2.8,9.1,Apartment,4,3,2326,1877.4,4,12,2,Furnished,1,1,1,101.08
+PROP-01276,Mumbai,Premium,1.9,10.6,Villa,2,1,1088,927.2,1,7,15,Unfurnished,0,1,0,138.35
+PROP-01277,Ahmedabad,Mid-Range,4.8,3.4,Apartment,2,1,1210,960.9,1,2,18,Unfurnished,0,0,0,30.22
+PROP-01278,Ahmedabad,Premium,11.0,23.7,Villa,5,5,2960,2067.3,5,13,14,Semi-Furnished,0,1,0,171.47
+PROP-01279,Chennai,Mid-Range,16.8,11.1,Villa,3,3,1602,1159.7,5,5,34,Unfurnished,2,0,1,76.27
+PROP-01280,Bengaluru,Affordable,14.1,29.3,Apartment,2,3,1055,789.3,5,5,8,Unfurnished,0,1,1,59.51
+PROP-01281,Delhi,Affordable,13.5,8.5,Apartment,4,3,2625,1844.2,2,8,14,Unfurnished,0,0,0,123.64
+PROP-01282,Delhi,Premium,6.1,14.8,Apartment,4,5,2636,2194.8,3,3,8,Unfurnished,2,1,1,247.32
+PROP-01283,Delhi,Mid-Range,2.2,9.9,Apartment,6,5,2970,2123.6,1,7,10,Semi-Furnished,1,0,0,194.29
+PROP-01284,Pune,Premium,16.1,21.1,Apartment,5,4,2768,1946.8,2,5,21,Furnished,1,0,1,181.29
+PROP-01285,Jaipur,Affordable,9.1,24.4,Independent House,6,5,3476,2817.7,4,4,11,Unfurnished,0,0,1,88.61
+PROP-01286,Jaipur,Mid-Range,2.0,15.1,Villa,5,4,2203,1548.3,2,14,11,Semi-Furnished,0,1,0,89.64
+PROP-01287,Delhi,Mid-Range,9.7,11.6,Apartment,2,2,1325,998.9,3,5,24,Semi-Furnished,1,1,0,70.4
+PROP-01288,Mumbai,Premium,12.2,22.6,Builder Floor,6,6,3082,2381.7,1,9,29,Unfurnished,1,0,0,268.17
+PROP-01289,Delhi,Affordable,5.9,6.6,Apartment,2,3,1257,872.9,3,13,7,Semi-Furnished,1,1,1,77.38
+PROP-01290,Bengaluru,Premium,0.4,18.4,Independent House,4,5,1337,1042.9,4,8,4,Semi-Furnished,0,0,1,140.07
+PROP-01291,Bengaluru,Mid-Range,11.3,22.3,Independent House,4,4,2977,2281.7,3,6,8,Unfurnished,0,1,1,185.89
+PROP-01292,Pune,Premium,0.9,8.8,Apartment,4,3,3139,2512.2,3,12,20,Semi-Furnished,0,1,1,202.5
+PROP-01293,Bengaluru,Mid-Range,7.9,20.0,Apartment,3,3,1485,1068.4,5,11,34,Unfurnished,1,1,0,64.29
+PROP-01294,Mumbai,Mid-Range,14.9,22.3,Apartment,4,5,2675,1990.7,2,2,5,Furnished,0,0,1,219.58
+PROP-01295,Delhi,Mid-Range,18.0,4.4,Builder Floor,6,5,3264,2607.1,2,13,1,Furnished,0,1,1,215.75
+PROP-01296,Delhi,Premium,6.8,10.4,Apartment,4,3,2886,1981.0,4,4,19,Furnished,1,1,1,276.9
+PROP-01297,Ahmedabad,Affordable,0.6,12.8,Independent House,1,2,465,325.9,3,12,35,Unfurnished,1,1,1,13.14
+PROP-01298,Ahmedabad,Mid-Range,9.0,23.5,Apartment,5,4,2477,1810.8,5,5,19,Semi-Furnished,0,1,1,90.46
+PROP-01299,Hyderabad,Mid-Range,5.1,17.5,Apartment,2,3,968,676.8,1,2,33,Semi-Furnished,2,1,1,49.67
+PROP-01300,Delhi,Mid-Range,16.1,14.0,Villa,4,5,3032,2083.3,1,3,23,Unfurnished,1,0,1,194.71
+PROP-01301,Ahmedabad,Mid-Range,12.9,10.2,Apartment,2,2,654,561.0,2,12,1,Furnished,1,1,1,39.82
+PROP-01302,Bengaluru,Mid-Range,7.4,1.1,Apartment,6,6,3479,2651.1,3,8,15,Semi-Furnished,1,0,1,195.17
+PROP-01303,Hyderabad,Mid-Range,13.8,1.6,Builder Floor,2,1,991,769.1,5,10,27,Unfurnished,0,0,0,38.43
+PROP-01304,Mumbai,Mid-Range,6.3,8.0,Apartment,3,3,1731,1256.5,3,5,18,Furnished,1,1,1,147.44
+PROP-01305,Chennai,Mid-Range,9.5,4.4,Builder Floor,2,3,1164,793.1,3,3,7,Unfurnished,1,1,0,56.49
+PROP-01306,Jaipur,Mid-Range,16.6,4.5,Builder Floor,4,5,2933,2390.8,1,13,6,Semi-Furnished,0,1,1,87.47
+PROP-01307,Bengaluru,Premium,3.8,18.5,Apartment,3,3,1650,1337.0,3,13,23,Unfurnished,1,0,1,109.06
+PROP-01308,Pune,Mid-Range,5.8,18.6,Apartment,4,5,2721,2326.6,3,13,16,Unfurnished,0,1,0,122.52
+PROP-01309,Ahmedabad,Affordable,16.0,2.3,Apartment,1,2,655,447.9,3,3,20,Furnished,1,1,0,18.29
+PROP-01310,Jaipur,Mid-Range,8.4,18.2,Villa,2,1,1831,1290.2,4,14,13,Semi-Furnished,0,0,1,69.16
+PROP-01311,Delhi,Affordable,5.9,5.2,Builder Floor,4,4,3229,2609.6,3,9,12,Unfurnished,0,1,0,136.65
+PROP-01312,Jaipur,Affordable,0.9,11.9,Independent House,5,5,3278,2423.8,1,4,23,Semi-Furnished,1,1,1,108.1
+PROP-01313,Bengaluru,Mid-Range,7.7,29.7,Builder Floor,2,2,1086,750.9,1,4,0,Furnished,1,0,1,70.68
+PROP-01314,Ahmedabad,Mid-Range,9.1,16.1,Apartment,3,4,1653,1213.6,1,9,15,Furnished,2,0,1,72.14
+PROP-01315,Ahmedabad,Mid-Range,7.4,2.0,Apartment,3,4,1698,1181.4,4,10,13,Furnished,1,0,1,63.45
+PROP-01316,Pune,Premium,5.1,11.1,Apartment,3,3,2175,1806.9,5,5,28,Furnished,0,0,0,137.53
+PROP-01317,Bengaluru,Affordable,6.8,20.5,Independent House,4,3,2089,1750.3,5,8,26,Semi-Furnished,1,0,0,88.59
+PROP-01318,Ahmedabad,Affordable,11.6,7.5,Apartment,1,2,773,614.3,2,5,15,Unfurnished,2,1,0,17.9
+PROP-01319,Hyderabad,Affordable,16.1,29.0,Apartment,4,5,2776,2080.4,1,14,9,Furnished,0,0,1,91.54
+PROP-01320,Chennai,Affordable,11.8,13.3,Apartment,2,3,1138,931.3,4,10,8,Unfurnished,2,0,1,40.88
+PROP-01321,Bengaluru,Mid-Range,11.7,1.6,Apartment,1,1,1410,1119.1,1,7,7,Unfurnished,1,0,1,84.53
+PROP-01322,Bengaluru,Mid-Range,14.7,16.7,Apartment,4,3,3014,2479.2,4,7,9,Semi-Furnished,0,0,1,165.84
+PROP-01323,Ahmedabad,Mid-Range,3.1,20.6,Apartment,5,5,2554,1971.6,2,13,27,Unfurnished,2,1,0,86.81
+PROP-01324,Hyderabad,Affordable,5.6,14.2,Independent House,1,1,1659,1414.3,5,11,1,Semi-Furnished,0,0,0,62.92
+PROP-01325,Mumbai,Mid-Range,1.1,27.9,Independent House,6,6,3233,2367.2,4,7,0,Furnished,1,1,0,326.59
+PROP-01326,Chennai,Affordable,6.4,27.2,Apartment,4,5,1652,1303.0,4,13,19,Semi-Furnished,0,1,0,60.74
+PROP-01327,Delhi,Mid-Range,18.0,5.0,Independent House,3,2,2175,1795.4,3,10,8,Semi-Furnished,1,0,1,152.18
+PROP-01328,Bengaluru,Mid-Range,6.1,3.3,Apartment,2,3,1200,1009.1,5,5,29,Semi-Furnished,0,1,1,57.33
+PROP-01329,Mumbai,Affordable,15.5,10.1,Independent House,2,1,1008,857.2,3,10,27,Semi-Furnished,0,0,1,62.0
+PROP-01330,Ahmedabad,Premium,1.7,18.6,Apartment,3,2,1949,1463.9,4,15,27,Unfurnished,1,1,1,76.5
+PROP-01331,Hyderabad,Mid-Range,8.4,18.4,Villa,4,5,2167,1746.3,2,14,16,Unfurnished,2,0,0,118.36
+PROP-01332,Bengaluru,Affordable,6.5,8.9,Apartment,4,3,2908,2129.3,3,3,15,Semi-Furnished,0,0,0,114.88
+PROP-01333,Bengaluru,Mid-Range,3.8,28.6,Apartment,2,3,1642,1308.5,5,14,15,Semi-Furnished,1,1,1,103.11
+PROP-01334,Jaipur,Mid-Range,6.8,9.9,Villa,4,5,3181,2268.6,2,15,7,Semi-Furnished,2,0,0,117.54
+PROP-01335,Jaipur,Affordable,11.8,24.3,Independent House,4,3,2303,1740.7,1,4,20,Unfurnished,0,1,1,77.06
+PROP-01336,Chennai,Affordable,8.9,25.1,Independent House,2,1,663,560.7,2,10,31,Unfurnished,1,1,0,12.0
+PROP-01337,Ahmedabad,Mid-Range,15.2,3.9,Apartment,4,3,2704,2233.4,2,12,9,Semi-Furnished,2,0,0,91.84
+PROP-01338,Bengaluru,Premium,16.3,7.7,Apartment,2,1,2203,1694.9,3,3,2,Semi-Furnished,2,0,0,181.9
+PROP-01339,Chennai,Mid-Range,8.8,7.2,Independent House,2,3,1637,1156.4,1,13,20,Semi-Furnished,0,0,0,76.45
+PROP-01340,Delhi,Mid-Range,17.7,27.7,Apartment,3,4,1875,1409.5,1,7,14,Furnished,2,0,0,117.17
+PROP-01341,Ahmedabad,Mid-Range,1.5,11.2,Apartment,3,4,1370,965.8,2,6,28,Semi-Furnished,2,0,0,60.26
+PROP-01342,Hyderabad,Mid-Range,5.1,25.3,Apartment,4,5,2324,1609.0,3,5,30,Unfurnished,1,0,1,85.99
+PROP-01343,Bengaluru,Affordable,7.6,14.9,Apartment,3,4,2179,1837.3,1,9,34,Semi-Furnished,1,1,1,87.16
+PROP-01344,Bengaluru,Mid-Range,10.6,14.3,Apartment,3,4,1814,1394.0,2,13,14,Unfurnished,2,1,1,101.84
+PROP-01345,Jaipur,Premium,9.9,27.2,Apartment,2,3,1320,918.8,2,13,32,Unfurnished,2,1,0,49.34
+PROP-01346,Pune,Premium,10.3,13.8,Villa,2,2,1666,1347.8,1,5,4,Semi-Furnished,2,1,0,127.62
+PROP-01347,Delhi,Premium,16.2,22.6,Villa,2,3,1968,1364.5,2,13,13,Unfurnished,2,0,1,196.84
+PROP-01348,Delhi,Affordable,5.1,13.3,Independent House,4,3,1889,1419.2,2,13,9,Unfurnished,1,0,0,101.75
+PROP-01349,Delhi,Mid-Range,14.7,4.0,Villa,1,1,1393,1005.0,1,2,33,Furnished,0,1,1,104.56
+PROP-01350,Ahmedabad,Mid-Range,10.1,2.5,Apartment,4,5,2225,1578.9,4,6,21,Semi-Furnished,0,0,1,72.22
+PROP-01351,Hyderabad,Affordable,8.9,7.0,Builder Floor,1,1,1141,885.5,1,2,13,Furnished,2,0,0,35.11
+PROP-01352,Chennai,Affordable,5.5,21.9,Independent House,3,2,1978,1601.3,3,15,5,Furnished,1,1,0,93.1
+PROP-01353,Mumbai,Mid-Range,5.6,11.8,Apartment,2,1,820,629.5,4,8,28,Unfurnished,0,1,1,59.33
+PROP-01354,Mumbai,Mid-Range,7.1,14.2,Apartment,2,1,1890,1564.4,5,5,23,Semi-Furnished,0,1,1,138.19
+PROP-01355,Chennai,Mid-Range,13.8,4.0,Villa,4,4,2841,2401.0,3,14,30,Semi-Furnished,0,0,1,134.8
+PROP-01356,Ahmedabad,Affordable,8.7,19.1,Villa,4,5,2945,2430.5,3,11,15,Semi-Furnished,1,0,0,106.13
+PROP-01357,Bengaluru,Mid-Range,2.9,24.3,Villa,4,3,2569,2189.2,4,15,5,Unfurnished,1,1,0,190.91
+PROP-01358,Bengaluru,Affordable,13.7,19.1,Independent House,4,5,2724,2307.8,5,13,12,Unfurnished,1,0,1,129.85
+PROP-01359,Pune,Affordable,12.0,29.6,Builder Floor,1,2,651,540.2,2,15,22,Unfurnished,2,0,1,14.46
+PROP-01360,Ahmedabad,Mid-Range,17.1,1.5,Builder Floor,2,3,1491,1092.4,4,5,8,Semi-Furnished,1,1,1,61.16
+PROP-01361,Pune,Affordable,9.6,1.5,Villa,5,6,2446,1740.0,3,4,2,Unfurnished,2,1,1,123.86
+PROP-01362,Delhi,Premium,11.8,15.5,Builder Floor,5,4,2892,2345.0,1,3,29,Semi-Furnished,2,1,0,221.01
+PROP-01363,Pune,Mid-Range,8.7,8.7,Builder Floor,4,4,2228,1854.1,4,6,19,Furnished,0,0,0,104.39
+PROP-01364,Ahmedabad,Affordable,12.3,20.9,Apartment,5,6,3054,2529.2,5,9,14,Semi-Furnished,0,1,1,86.04
+PROP-01365,Bengaluru,Affordable,8.0,24.0,Villa,2,3,1283,1021.1,1,9,19,Semi-Furnished,2,1,0,66.88
+PROP-01366,Bengaluru,Mid-Range,2.7,4.0,Apartment,3,3,918,761.4,1,11,26,Unfurnished,1,1,1,58.74
+PROP-01367,Ahmedabad,Affordable,17.8,27.6,Apartment,1,2,713,575.6,5,12,0,Furnished,2,1,1,21.11
+PROP-01368,Ahmedabad,Affordable,13.0,1.9,Apartment,3,4,2227,1781.1,3,13,15,Semi-Furnished,1,1,0,74.59
+PROP-01369,Ahmedabad,Mid-Range,11.0,21.0,Apartment,5,4,2479,1706.5,2,9,9,Semi-Furnished,0,1,0,85.23
+PROP-01370,Delhi,Affordable,8.8,12.2,Apartment,2,3,1320,1007.0,4,5,3,Furnished,2,0,1,70.85
+PROP-01371,Ahmedabad,Mid-Range,12.9,20.4,Apartment,4,3,2840,1948.5,2,8,1,Unfurnished,2,0,0,117.81
+PROP-01372,Jaipur,Mid-Range,2.5,3.8,Apartment,4,4,2705,1884.4,2,14,15,Semi-Furnished,1,0,0,80.55
+PROP-01373,Delhi,Affordable,6.0,28.2,Villa,2,1,1548,1203.4,2,13,19,Unfurnished,1,1,0,81.45
+PROP-01374,Hyderabad,Mid-Range,2.4,28.2,Independent House,2,3,1178,811.1,3,14,18,Unfurnished,0,0,0,67.49
+PROP-01375,Jaipur,Mid-Range,2.4,16.1,Builder Floor,6,5,2714,2291.6,1,9,28,Semi-Furnished,2,1,1,93.49
+PROP-01376,Ahmedabad,Mid-Range,0.6,15.8,Apartment,4,4,2498,1901.1,2,12,16,Semi-Furnished,1,1,1,108.22
+PROP-01377,Pune,Affordable,13.7,19.4,Apartment,1,2,971,782.6,2,7,21,Unfurnished,2,1,0,38.04
+PROP-01378,Chennai,Mid-Range,4.2,17.8,Independent House,2,3,1228,867.7,1,2,29,Semi-Furnished,0,0,0,52.71
+PROP-01379,Pune,Affordable,15.0,16.8,Apartment,3,2,1932,1608.5,4,12,23,Furnished,2,1,1,74.09
+PROP-01380,Delhi,Mid-Range,16.3,18.1,Builder Floor,3,4,2009,1539.0,1,3,32,Furnished,2,0,0,94.09
+PROP-01381,Delhi,Affordable,3.2,25.9,Independent House,2,2,956,746.2,5,10,7,Unfurnished,2,1,1,53.99
+PROP-01382,Ahmedabad,Premium,12.8,18.7,Apartment,5,6,3344,2664.3,1,15,28,Semi-Furnished,1,0,0,152.89
+PROP-01383,Bengaluru,Affordable,8.4,6.7,Apartment,2,2,1635,1270.7,2,2,25,Unfurnished,2,0,0,67.22
+PROP-01384,Jaipur,Premium,16.6,27.5,Apartment,3,2,1613,1260.4,1,12,20,Semi-Furnished,1,1,1,91.87
+PROP-01385,Jaipur,Premium,8.8,7.3,Apartment,1,1,634,516.1,2,14,0,Semi-Furnished,2,0,0,35.09
+PROP-01386,Ahmedabad,Mid-Range,6.9,5.8,Apartment,4,3,3121,2575.3,4,10,19,Semi-Furnished,2,1,0,118.87
+PROP-01387,Pune,Affordable,5.4,29.9,Independent House,4,5,1167,857.9,1,11,30,Unfurnished,2,0,1,61.51
+PROP-01388,Mumbai,Mid-Range,16.3,7.2,Villa,5,6,3461,2927.9,3,14,23,Semi-Furnished,2,0,0,310.42
+PROP-01389,Chennai,Premium,4.2,3.9,Apartment,3,3,1963,1459.9,4,12,0,Unfurnished,0,0,0,117.43
+PROP-01390,Ahmedabad,Mid-Range,14.9,17.3,Apartment,4,5,3119,2273.8,3,3,10,Unfurnished,2,0,1,111.0
+PROP-01391,Jaipur,Mid-Range,3.7,25.0,Apartment,2,1,996,733.1,1,12,20,Semi-Furnished,2,1,1,32.41
+PROP-01392,Chennai,Affordable,11.7,2.8,Apartment,1,2,956,711.8,4,12,29,Unfurnished,1,1,1,33.2
+PROP-01393,Ahmedabad,Premium,8.2,15.2,Villa,4,3,2894,2133.0,1,5,16,Semi-Furnished,1,0,1,176.87
+PROP-01394,Ahmedabad,Affordable,2.1,3.0,Villa,5,4,2950,2454.0,1,11,30,Semi-Furnished,2,0,1,111.17
+PROP-01395,Chennai,Affordable,2.4,13.4,Independent House,4,5,2106,1644.8,3,13,28,Semi-Furnished,1,1,1,74.47
+PROP-01396,Ahmedabad,Affordable,5.2,11.0,Apartment,1,1,548,468.1,2,13,9,Semi-Furnished,1,1,1,19.54
+PROP-01397,Bengaluru,Mid-Range,13.8,5.0,Apartment,4,3,3329,2314.0,1,14,7,Semi-Furnished,2,0,1,210.65
+PROP-01398,Chennai,Premium,13.2,28.0,Independent House,4,5,1649,1303.6,4,12,32,Furnished,2,0,0,105.87
+PROP-01399,Bengaluru,Mid-Range,3.9,19.4,Villa,4,3,3305,2304.5,3,3,21,Unfurnished,0,0,0,207.42
+PROP-01400,Delhi,Affordable,8.7,25.4,Independent House,6,6,3106,2368.6,5,8,30,Semi-Furnished,2,1,1,165.8
+PROP-01401,Delhi,Mid-Range,1.9,27.3,Apartment,5,4,3047,2281.9,3,5,33,Semi-Furnished,0,1,1,167.01
+PROP-01402,Ahmedabad,Mid-Range,12.9,28.0,Independent House,4,3,2551,2047.3,3,3,15,Unfurnished,0,0,1,92.9
+PROP-01403,Jaipur,Mid-Range,14.3,22.7,Apartment,3,2,2504,2038.7,5,5,1,Unfurnished,2,0,0,77.61
+PROP-01404,Mumbai,Affordable,16.1,9.9,Apartment,3,3,2075,1499.9,1,14,32,Unfurnished,0,1,0,85.27
+PROP-01405,Ahmedabad,Mid-Range,16.0,25.0,Independent House,1,1,525,375.3,2,10,21,Semi-Furnished,0,0,1,27.11
+PROP-01406,Mumbai,Mid-Range,6.2,16.1,Apartment,3,2,1633,1233.8,4,12,4,Semi-Furnished,0,0,1,149.31
+PROP-01407,Jaipur,Premium,4.7,8.9,Independent House,4,5,2678,1937.7,2,9,19,Semi-Furnished,1,0,0,139.61
+PROP-01408,Ahmedabad,Mid-Range,16.2,12.2,Apartment,3,3,2928,2347.6,5,6,1,Semi-Furnished,0,0,1,110.54
+PROP-01409,Chennai,Affordable,2.8,9.7,Apartment,4,4,2157,1667.8,2,8,10,Semi-Furnished,0,0,0,76.21
+PROP-01410,Pune,Mid-Range,1.3,14.5,Apartment,4,3,2614,2166.6,3,15,12,Unfurnished,1,1,0,128.16
+PROP-01411,Chennai,Affordable,5.8,23.7,Independent House,1,1,516,442.0,5,6,16,Semi-Furnished,0,0,0,18.93
+PROP-01412,Jaipur,Premium,13.7,15.1,Independent House,2,1,1879,1405.6,2,6,20,Semi-Furnished,0,1,0,86.96
+PROP-01413,Chennai,Mid-Range,12.6,8.8,Apartment,3,4,1999,1687.5,5,13,30,Unfurnished,2,1,1,66.67
+PROP-01414,Jaipur,Affordable,17.8,3.5,Apartment,4,3,3172,2600.7,1,7,12,Unfurnished,1,1,0,75.11
+PROP-01415,Ahmedabad,Mid-Range,6.6,25.8,Apartment,1,1,1399,988.9,2,14,26,Unfurnished,0,1,0,42.82
+PROP-01416,Hyderabad,Affordable,5.1,13.1,Apartment,2,3,1151,955.9,3,15,33,Furnished,0,1,1,49.54
+PROP-01417,Bengaluru,Affordable,6.9,13.8,Independent House,3,3,1525,1169.2,3,3,26,Unfurnished,2,1,0,79.6
+PROP-01418,Bengaluru,Mid-Range,14.1,23.1,Apartment,1,2,969,782.6,5,11,9,Unfurnished,0,1,0,36.59
+PROP-01419,Chennai,Mid-Range,4.0,25.6,Apartment,3,3,2153,1736.3,5,5,24,Unfurnished,0,0,1,68.24
+PROP-01420,Jaipur,Premium,17.1,15.8,Apartment,4,5,2411,2024.0,4,14,10,Unfurnished,1,1,1,116.19
+PROP-01421,Pune,Mid-Range,9.3,19.3,Villa,3,4,2894,2364.4,4,4,17,Semi-Furnished,2,1,1,160.25
+PROP-01422,Bengaluru,Affordable,14.1,7.9,Villa,5,5,3415,2829.1,2,14,22,Semi-Furnished,1,0,0,180.56
+PROP-01423,Delhi,Mid-Range,14.9,28.1,Villa,1,2,674,497.3,5,12,10,Semi-Furnished,2,0,0,38.11
+PROP-01424,Delhi,Mid-Range,8.7,17.5,Villa,2,2,1204,1029.6,4,9,0,Furnished,1,1,1,109.03
+PROP-01425,Delhi,Affordable,13.4,21.9,Builder Floor,2,3,1367,1092.4,1,4,30,Unfurnished,0,0,1,53.52
+PROP-01426,Delhi,Premium,6.7,4.3,Apartment,2,2,1211,992.1,5,5,26,Semi-Furnished,2,0,1,108.86
+PROP-01427,Ahmedabad,Premium,14.6,19.5,Independent House,6,6,2974,2482.1,2,8,4,Semi-Furnished,2,1,0,174.81
+PROP-01428,Ahmedabad,Affordable,14.9,11.7,Villa,2,2,875,614.5,3,13,13,Semi-Furnished,2,0,0,18.29
+PROP-01429,Hyderabad,Mid-Range,10.3,14.1,Apartment,1,1,540,399.9,3,14,9,Furnished,0,0,0,26.99
+PROP-01430,Delhi,Mid-Range,4.1,20.8,Independent House,4,4,3075,2553.7,5,9,35,Unfurnished,1,1,0,176.18
+PROP-01431,Jaipur,Affordable,17.5,24.1,Villa,5,6,3383,2861.9,2,5,33,Semi-Furnished,1,0,1,106.2
+PROP-01432,Pune,Mid-Range,17.1,11.1,Villa,1,2,1140,930.4,2,9,24,Semi-Furnished,0,0,1,54.15
+PROP-01433,Ahmedabad,Affordable,11.2,26.3,Apartment,3,4,1465,1123.4,1,13,15,Unfurnished,2,0,0,51.1
+PROP-01434,Ahmedabad,Affordable,17.7,7.4,Apartment,3,4,1985,1439.5,2,9,1,Furnished,0,0,0,68.59
+PROP-01435,Ahmedabad,Premium,9.1,17.3,Independent House,3,2,2054,1590.8,1,14,8,Unfurnished,0,0,0,116.11
+PROP-01436,Jaipur,Mid-Range,6.9,5.4,Apartment,5,6,3473,2610.0,3,3,3,Unfurnished,2,0,0,122.07
+PROP-01437,Ahmedabad,Affordable,8.4,9.4,Apartment,3,4,1683,1412.7,5,9,28,Semi-Furnished,1,1,1,37.7
+PROP-01438,Bengaluru,Mid-Range,1.0,27.0,Apartment,1,1,487,380.9,3,3,3,Semi-Furnished,2,1,1,31.68
+PROP-01439,Jaipur,Premium,10.0,1.3,Apartment,2,3,1739,1305.2,5,10,24,Furnished,1,0,1,84.07
+PROP-01440,Jaipur,Mid-Range,12.1,27.6,Independent House,3,3,2147,1652.6,5,10,34,Furnished,2,1,1,80.98
+PROP-01441,Mumbai,Premium,2.1,10.5,Villa,4,3,2027,1719.0,1,6,11,Unfurnished,0,0,1,255.02
+PROP-01442,Ahmedabad,Premium,4.7,21.2,Builder Floor,4,3,2012,1590.3,3,13,24,Semi-Furnished,2,0,1,96.32
+PROP-01443,Ahmedabad,Affordable,13.0,3.7,Apartment,3,3,3264,2354.0,3,15,31,Furnished,0,0,0,90.58
+PROP-01444,Ahmedabad,Mid-Range,14.3,19.6,Apartment,3,2,2913,2243.1,2,8,15,Unfurnished,0,0,1,89.91
+PROP-01445,Ahmedabad,Mid-Range,17.7,27.4,Apartment,2,3,1217,929.6,5,8,16,Semi-Furnished,1,1,1,42.76
+PROP-01446,Bengaluru,Mid-Range,4.7,17.1,Apartment,2,3,1533,1128.1,2,4,7,Furnished,1,0,1,113.95
+PROP-01447,Chennai,Mid-Range,15.2,11.5,Independent House,3,4,2486,2020.0,1,2,15,Unfurnished,0,0,1,96.93
+PROP-01448,Bengaluru,Affordable,3.3,24.0,Apartment,4,4,1701,1238.8,3,7,31,Furnished,2,0,1,92.49
+PROP-01449,Pune,Affordable,2.5,21.7,Apartment,3,3,1757,1350.5,2,8,23,Semi-Furnished,0,0,1,71.74
+PROP-01450,Ahmedabad,Mid-Range,13.2,4.4,Independent House,2,3,962,730.5,2,12,7,Furnished,2,0,0,45.37
+PROP-01451,Hyderabad,Mid-Range,8.1,20.3,Villa,1,2,1226,936.7,3,14,18,Semi-Furnished,0,1,1,62.26
+PROP-01452,Pune,Mid-Range,14.3,20.3,Apartment,5,4,2710,2119.3,4,4,25,Semi-Furnished,0,0,1,114.74
+PROP-01453,Chennai,Mid-Range,5.2,22.8,Independent House,4,4,3021,2425.8,2,4,2,Semi-Furnished,0,0,0,144.34
+PROP-01454,Jaipur,Affordable,4.0,10.2,Apartment,4,5,2844,2007.1,2,9,27,Unfurnished,1,1,1,68.98
+PROP-01455,Delhi,Affordable,10.0,12.6,Independent House,3,4,1389,1016.6,1,7,7,Semi-Furnished,1,0,0,78.12
+PROP-01456,Ahmedabad,Mid-Range,2.3,28.8,Villa,1,2,866,709.3,2,11,10,Furnished,0,1,1,39.7
+PROP-01457,Mumbai,Mid-Range,5.2,17.6,Apartment,3,2,937,790.3,3,6,14,Furnished,1,0,0,77.92
+PROP-01458,Delhi,Mid-Range,3.2,15.7,Apartment,3,3,1650,1135.3,4,7,18,Furnished,2,0,1,112.37
+PROP-01459,Jaipur,Affordable,5.9,29.6,Apartment,4,3,2029,1406.5,2,8,32,Semi-Furnished,0,1,1,34.66
+PROP-01460,Delhi,Mid-Range,13.8,7.7,Independent House,4,5,3174,2691.8,1,10,8,Semi-Furnished,0,0,0,210.4
+PROP-01461,Hyderabad,Premium,2.3,12.5,Apartment,4,4,3192,2255.6,3,3,9,Semi-Furnished,1,0,1,204.46
+PROP-01462,Bengaluru,Affordable,11.1,23.0,Independent House,1,1,458,392.2,4,14,13,Semi-Furnished,2,0,1,12.0
+PROP-01463,Ahmedabad,Affordable,10.6,21.7,Apartment,4,3,2608,2162.2,1,6,30,Semi-Furnished,0,1,0,64.74
+PROP-01464,Mumbai,Mid-Range,9.8,29.0,Apartment,2,3,1361,955.1,3,4,34,Unfurnished,0,0,1,80.22
+PROP-01465,Pune,Mid-Range,8.8,20.0,Apartment,1,2,1053,735.5,1,10,16,Unfurnished,0,1,1,54.91
+PROP-01466,Pune,Premium,12.0,10.1,Apartment,3,4,2143,1834.2,3,3,24,Semi-Furnished,1,0,0,123.8
+PROP-01467,Delhi,Premium,15.4,12.5,Apartment,1,2,553,401.4,4,10,33,Unfurnished,0,1,0,45.11
+PROP-01468,Mumbai,Mid-Range,3.1,3.6,Villa,2,3,1469,1141.4,4,4,30,Unfurnished,1,1,0,134.26
+PROP-01469,Hyderabad,Affordable,14.7,27.8,Builder Floor,3,4,2134,1541.9,4,5,24,Unfurnished,1,1,0,58.39
+PROP-01470,Ahmedabad,Mid-Range,1.3,4.7,Apartment,1,2,1280,1008.8,4,12,19,Furnished,0,1,1,48.79
+PROP-01471,Jaipur,Premium,8.8,16.8,Villa,5,6,2260,1878.5,2,7,35,Furnished,2,1,1,148.78
+PROP-01472,Ahmedabad,Mid-Range,9.3,12.6,Apartment,3,3,1853,1479.1,5,14,8,Semi-Furnished,2,0,0,73.94
+PROP-01473,Ahmedabad,Premium,3.7,4.9,Independent House,5,6,2888,1988.1,2,6,13,Furnished,2,0,0,190.58
+PROP-01474,Bengaluru,Mid-Range,1.8,9.5,Apartment,1,2,1003,789.5,2,11,25,Furnished,2,0,1,57.15
+PROP-01475,Bengaluru,Affordable,1.5,19.4,Villa,1,1,624,498.6,4,4,0,Unfurnished,0,0,0,39.66
+PROP-01476,Bengaluru,Mid-Range,0.9,1.9,Apartment,3,4,2065,1478.9,2,15,18,Unfurnished,2,1,1,120.75
+PROP-01477,Delhi,Mid-Range,10.4,29.0,Apartment,1,1,1233,1007.6,1,10,30,Unfurnished,0,0,0,41.81
+PROP-01478,Jaipur,Affordable,3.0,27.4,Villa,5,4,2606,2066.1,4,11,6,Unfurnished,0,1,1,85.81
+PROP-01479,Bengaluru,Affordable,14.6,3.5,Apartment,1,1,734,500.4,4,6,28,Semi-Furnished,1,1,1,21.55
+PROP-01480,Bengaluru,Mid-Range,16.2,26.2,Apartment,4,3,2205,1876.7,3,6,14,Unfurnished,2,0,1,118.64
+PROP-01481,Delhi,Affordable,5.4,10.5,Apartment,5,6,3469,2637.1,1,8,30,Furnished,1,0,0,158.47
+PROP-01482,Ahmedabad,Affordable,3.1,3.0,Builder Floor,1,2,734,529.8,4,5,22,Semi-Furnished,1,1,0,25.64
+PROP-01483,Bengaluru,Mid-Range,7.5,9.9,Apartment,2,1,1370,952.9,1,2,5,Semi-Furnished,1,0,0,79.48
+PROP-01484,Mumbai,Mid-Range,15.9,24.5,Apartment,6,6,3026,2261.6,3,11,26,Furnished,1,0,0,210.26
+PROP-01485,Pune,Mid-Range,7.3,20.3,Independent House,3,3,2077,1527.4,3,12,2,Furnished,1,0,1,119.25
+PROP-01486,Ahmedabad,Premium,2.1,7.9,Villa,2,2,983,721.2,4,11,8,Semi-Furnished,1,1,1,75.08
+PROP-01487,Jaipur,Premium,17.7,21.9,Apartment,3,3,1100,905.1,5,9,31,Semi-Furnished,1,0,0,57.49
+PROP-01488,Bengaluru,Mid-Range,9.1,21.5,Villa,5,6,2783,2216.0,1,9,31,Furnished,1,0,0,175.24
+PROP-01489,Chennai,Affordable,6.3,22.5,Apartment,5,5,3076,2165.3,1,15,1,Semi-Furnished,0,0,0,100.75
+PROP-01490,Bengaluru,Mid-Range,16.1,16.7,Apartment,1,1,1550,1251.6,3,9,13,Furnished,0,1,1,102.2
+PROP-01491,Ahmedabad,Affordable,16.7,24.7,Apartment,2,2,1895,1535.4,5,11,3,Unfurnished,0,1,0,50.05
+PROP-01492,Chennai,Premium,9.0,19.6,Independent House,4,4,2838,2192.5,1,7,9,Semi-Furnished,1,0,0,186.9
+PROP-01493,Pune,Mid-Range,5.7,4.6,Independent House,2,3,989,849.8,3,3,34,Semi-Furnished,0,0,0,41.19
+PROP-01494,Hyderabad,Mid-Range,8.8,24.5,Apartment,2,2,1079,788.8,3,6,7,Unfurnished,0,1,0,48.09
+PROP-01495,Delhi,Mid-Range,4.1,10.4,Apartment,3,4,2812,1941.7,2,12,23,Unfurnished,2,0,1,175.83
+PROP-01496,Pune,Mid-Range,8.7,21.4,Apartment,1,1,1019,698.2,4,10,28,Unfurnished,0,1,1,41.1
+PROP-01497,Chennai,Premium,4.3,20.6,Apartment,3,4,2801,2066.3,2,11,31,Unfurnished,2,0,1,154.09
+PROP-01498,Pune,Affordable,11.3,10.7,Apartment,3,4,1966,1513.1,3,12,12,Unfurnished,0,1,1,72.57
+PROP-01499,Delhi,Premium,13.7,5.7,Villa,4,5,3470,2408.5,5,5,25,Semi-Furnished,2,1,1,356.49
+PROP-01500,Pune,Affordable,17.5,21.2,Apartment,1,1,550,430.0,2,13,17,Furnished,0,1,1,16.03
+PROP-01501,Pune,Mid-Range,15.2,25.6,Builder Floor,5,5,3336,2809.4,1,12,3,Semi-Furnished,1,1,0,142.14
+PROP-01502,Jaipur,Premium,1.7,25.3,Apartment,3,3,1137,936.2,5,6,8,Semi-Furnished,2,0,0,62.19
+PROP-01503,Delhi,Mid-Range,4.0,19.2,Apartment,1,1,557,446.2,2,9,26,Unfurnished,0,1,1,40.88
+PROP-01504,Delhi,Affordable,9.7,7.6,Apartment,4,5,2658,2124.0,4,14,24,Furnished,1,1,1,140.03
+PROP-01505,Hyderabad,Premium,4.8,10.2,Villa,4,5,2074,1683.0,4,4,18,Unfurnished,2,1,1,160.1
+PROP-01506,Bengaluru,Premium,0.5,22.9,Apartment,4,5,3004,2309.9,3,6,28,Unfurnished,0,0,1,197.81
+PROP-01507,Hyderabad,Affordable,13.6,12.9,Apartment,1,2,780,586.8,1,4,24,Semi-Furnished,0,1,0,28.71
+PROP-01508,Delhi,Mid-Range,6.6,22.2,Apartment,1,2,696,511.7,5,6,12,Furnished,2,1,1,40.3
+PROP-01509,Ahmedabad,Premium,1.4,10.0,Independent House,2,2,2180,1521.5,4,4,10,Furnished,0,1,0,121.97
+PROP-01510,Hyderabad,Affordable,9.3,1.2,Builder Floor,5,4,3141,2453.7,3,13,34,Semi-Furnished,2,0,0,105.69
+PROP-01511,Ahmedabad,Mid-Range,17.6,18.5,Apartment,2,2,1687,1290.6,5,15,34,Semi-Furnished,2,0,1,51.13
+PROP-01512,Ahmedabad,Mid-Range,12.3,18.4,Apartment,5,6,2883,2022.1,4,15,1,Semi-Furnished,2,0,0,114.03
+PROP-01513,Pune,Affordable,3.0,19.2,Apartment,4,5,3214,2340.7,4,7,28,Semi-Furnished,2,1,0,112.51
+PROP-01514,Hyderabad,Premium,9.4,8.8,Apartment,5,5,3103,2549.7,1,15,4,Unfurnished,2,0,1,209.03
+PROP-01515,Chennai,Affordable,16.3,24.5,Builder Floor,3,4,2001,1452.7,4,4,31,Unfurnished,1,1,1,59.11
+PROP-01516,Mumbai,Premium,1.2,15.1,Apartment,5,4,2580,1952.1,2,3,21,Furnished,2,1,1,312.69
+PROP-01517,Ahmedabad,Mid-Range,11.6,23.1,Villa,3,3,2053,1455.6,1,6,24,Furnished,1,1,0,84.22
+PROP-01518,Jaipur,Mid-Range,13.0,18.7,Builder Floor,3,4,2506,1780.7,2,6,25,Unfurnished,1,1,0,68.07
+PROP-01519,Ahmedabad,Mid-Range,12.7,13.1,Villa,3,3,2180,1779.2,1,14,21,Unfurnished,0,1,1,89.42
+PROP-01520,Ahmedabad,Mid-Range,2.9,20.7,Apartment,2,3,2052,1420.0,1,12,9,Unfurnished,2,0,0,72.03
+PROP-01521,Mumbai,Premium,16.3,17.7,Villa,3,3,1782,1303.2,4,12,29,Semi-Furnished,1,0,0,204.06
+PROP-01522,Bengaluru,Mid-Range,5.9,15.8,Apartment,4,4,2441,2090.8,3,13,19,Unfurnished,2,1,1,136.83
+PROP-01523,Chennai,Mid-Range,1.1,19.8,Apartment,6,6,2741,2098.7,2,12,19,Semi-Furnished,1,1,1,126.64
+PROP-01524,Hyderabad,Mid-Range,1.7,3.5,Builder Floor,5,6,3254,2567.8,1,9,11,Unfurnished,0,0,1,132.16
+PROP-01525,Pune,Affordable,8.3,27.4,Apartment,3,2,2320,1845.2,4,4,0,Unfurnished,1,1,0,93.07
+PROP-01526,Ahmedabad,Affordable,0.9,10.7,Apartment,1,1,756,540.8,4,4,19,Unfurnished,2,0,1,18.15
+PROP-01527,Delhi,Mid-Range,14.1,7.5,Apartment,4,4,2242,1673.6,3,15,12,Semi-Furnished,1,0,1,143.68
+PROP-01528,Bengaluru,Mid-Range,15.6,23.4,Apartment,2,1,1413,1062.8,1,9,23,Unfurnished,2,0,1,53.05
+PROP-01529,Ahmedabad,Mid-Range,0.4,7.7,Villa,1,1,531,383.1,1,15,13,Semi-Furnished,0,0,0,22.7
+PROP-01530,Mumbai,Mid-Range,14.6,29.9,Independent House,2,2,671,484.5,1,2,35,Semi-Furnished,2,1,1,45.07
+PROP-01531,Mumbai,Mid-Range,17.7,13.2,Villa,3,2,2254,1779.3,1,10,24,Semi-Furnished,2,1,1,194.98
+PROP-01532,Ahmedabad,Mid-Range,0.7,9.6,Apartment,6,6,3332,2330.8,5,5,16,Unfurnished,2,1,1,149.83
+PROP-01533,Bengaluru,Mid-Range,13.1,2.8,Apartment,3,3,1992,1400.9,2,7,25,Semi-Furnished,0,0,0,102.06
+PROP-01534,Pune,Premium,18.0,2.2,Apartment,3,4,1808,1416.0,4,11,23,Unfurnished,1,1,1,119.47
+PROP-01535,Ahmedabad,Affordable,14.4,3.8,Apartment,1,1,720,547.8,5,8,22,Semi-Furnished,0,1,1,27.26
+PROP-01536,Bengaluru,Mid-Range,9.2,1.1,Independent House,6,6,2510,1983.3,5,5,20,Semi-Furnished,1,0,0,167.28
+PROP-01537,Hyderabad,Affordable,15.9,10.5,Villa,1,1,619,423.9,2,15,33,Furnished,2,1,0,24.48
+PROP-01538,Hyderabad,Premium,12.8,10.0,Independent House,5,6,3016,2433.6,3,11,11,Furnished,1,0,1,243.13
+PROP-01539,Hyderabad,Mid-Range,5.4,13.5,Independent House,4,3,2940,2449.0,3,7,15,Semi-Furnished,2,0,0,150.52
+PROP-01540,Delhi,Mid-Range,4.2,7.8,Apartment,6,5,3473,2689.3,1,10,9,Furnished,2,1,1,261.05
+PROP-01541,Chennai,Premium,9.3,2.8,Villa,3,3,1317,1094.9,4,4,20,Unfurnished,2,1,0,98.08
+PROP-01542,Mumbai,Mid-Range,6.8,3.1,Independent House,1,1,943,709.1,3,8,35,Semi-Furnished,2,0,0,69.84
+PROP-01543,Delhi,Affordable,6.1,6.3,Builder Floor,2,2,1363,946.2,2,7,21,Unfurnished,1,0,1,60.66
+PROP-01544,Ahmedabad,Mid-Range,3.4,10.2,Apartment,5,4,2889,2160.9,3,7,7,Unfurnished,2,1,0,111.75
+PROP-01545,Bengaluru,Affordable,15.2,5.3,Villa,1,1,1117,849.3,4,8,33,Semi-Furnished,0,0,1,53.82
+PROP-01546,Delhi,Premium,12.7,11.6,Apartment,5,6,3157,2638.6,1,14,28,Semi-Furnished,2,1,1,280.11
+PROP-01547,Mumbai,Mid-Range,6.1,27.7,Independent House,2,3,920,681.0,4,4,15,Semi-Furnished,1,0,1,71.32
+PROP-01548,Hyderabad,Mid-Range,4.4,8.6,Builder Floor,1,1,599,441.3,5,9,5,Furnished,2,0,1,40.08
+PROP-01549,Mumbai,Premium,2.5,5.9,Builder Floor,2,2,1119,939.8,4,15,14,Semi-Furnished,1,0,1,120.13
+PROP-01550,Mumbai,Mid-Range,2.2,20.3,Apartment,5,5,2750,1994.2,4,14,28,Furnished,0,0,0,211.71
+PROP-01551,Ahmedabad,Mid-Range,11.3,15.2,Apartment,4,4,2287,1819.6,1,14,20,Furnished,2,1,1,90.79
+PROP-01552,Delhi,Affordable,2.1,2.4,Independent House,2,3,1532,1131.8,4,7,6,Furnished,2,1,1,107.88
+PROP-01553,Mumbai,Mid-Range,17.3,23.8,Villa,3,3,2451,2086.4,4,9,5,Unfurnished,0,1,0,207.57
+PROP-01554,Delhi,Premium,5.2,21.7,Builder Floor,5,6,2428,1733.9,3,10,34,Semi-Furnished,0,1,0,163.06
+PROP-01555,Mumbai,Premium,0.7,29.3,Apartment,3,4,2142,1735.7,3,13,16,Semi-Furnished,1,0,0,238.73
+PROP-01556,Hyderabad,Mid-Range,15.4,28.2,Independent House,3,2,2018,1572.0,4,15,24,Furnished,1,1,0,85.98
+PROP-01557,Jaipur,Affordable,6.7,17.9,Villa,1,2,759,649.8,1,5,12,Unfurnished,1,1,0,25.58
+PROP-01558,Bengaluru,Affordable,6.3,20.9,Apartment,3,2,1242,1066.8,2,3,3,Unfurnished,0,1,0,49.22
+PROP-01559,Pune,Premium,2.3,12.9,Apartment,3,3,2060,1695.1,4,5,14,Unfurnished,1,1,1,123.56
+PROP-01560,Chennai,Affordable,12.0,26.8,Independent House,1,1,862,602.2,5,5,24,Unfurnished,1,0,0,25.23
+PROP-01561,Jaipur,Mid-Range,6.6,17.0,Apartment,2,2,1901,1453.2,2,6,12,Furnished,2,0,1,64.63
+PROP-01562,Pune,Mid-Range,14.8,10.4,Independent House,1,1,806,672.1,3,14,21,Unfurnished,1,1,0,27.01
+PROP-01563,Chennai,Affordable,11.4,1.3,Villa,3,2,2851,2266.3,5,5,15,Semi-Furnished,1,0,1,115.75
+PROP-01564,Chennai,Mid-Range,15.9,18.0,Apartment,1,1,765,641.2,1,7,12,Semi-Furnished,0,1,1,19.83
+PROP-01565,Hyderabad,Premium,11.3,16.2,Apartment,1,2,732,603.1,2,7,9,Semi-Furnished,1,1,1,49.41
+PROP-01566,Bengaluru,Mid-Range,14.1,24.5,Builder Floor,4,5,2395,1763.5,1,5,9,Unfurnished,1,1,1,126.34
+PROP-01567,Ahmedabad,Mid-Range,12.6,6.4,Independent House,1,2,1122,802.4,2,4,9,Semi-Furnished,0,0,0,23.44
+PROP-01568,Ahmedabad,Mid-Range,8.4,24.6,Independent House,1,1,1522,1123.3,4,15,25,Semi-Furnished,2,0,1,50.41
+PROP-01569,Bengaluru,Premium,12.5,1.4,Independent House,3,4,1408,1133.8,2,10,12,Furnished,2,0,0,145.58
+PROP-01570,Bengaluru,Mid-Range,12.0,18.0,Villa,1,1,1110,850.9,5,5,26,Semi-Furnished,0,1,1,59.01
+PROP-01571,Delhi,Mid-Range,0.3,12.5,Builder Floor,5,4,2774,1908.2,5,11,11,Furnished,1,1,1,196.52
+PROP-01572,Bengaluru,Mid-Range,12.6,10.6,Villa,3,2,2560,2082.9,5,10,11,Unfurnished,2,0,1,174.99
+PROP-01573,Bengaluru,Affordable,4.9,13.6,Apartment,3,2,1178,810.5,4,7,33,Semi-Furnished,0,0,0,40.95
+PROP-01574,Chennai,Affordable,9.8,7.5,Apartment,4,4,2545,1918.1,4,13,31,Semi-Furnished,0,0,0,77.4
+PROP-01575,Ahmedabad,Premium,2.2,6.3,Apartment,3,4,2626,2004.2,3,13,14,Semi-Furnished,1,1,1,148.22
+PROP-01576,Mumbai,Mid-Range,0.6,24.3,Independent House,3,2,2095,1614.3,5,13,9,Semi-Furnished,0,1,0,171.11
+PROP-01577,Hyderabad,Affordable,0.5,7.6,Apartment,4,4,2214,1561.0,1,10,25,Unfurnished,1,0,1,75.32
+PROP-01578,Chennai,Affordable,3.0,22.4,Independent House,5,4,3302,2689.8,4,8,2,Unfurnished,0,1,0,132.75
+PROP-01579,Jaipur,Premium,0.6,21.6,Builder Floor,3,3,1834,1527.5,1,4,16,Furnished,2,0,0,82.73
+PROP-01580,Chennai,Mid-Range,2.6,2.0,Apartment,3,3,1625,1309.1,2,2,21,Furnished,1,1,1,82.96
+PROP-01581,Chennai,Mid-Range,10.2,26.6,Apartment,3,2,2094,1782.4,2,14,24,Unfurnished,0,0,0,64.0
+PROP-01582,Mumbai,Affordable,7.3,23.9,Villa,5,5,3000,2179.1,4,13,3,Semi-Furnished,2,1,0,243.7
+PROP-01583,Delhi,Premium,17.7,24.1,Apartment,5,4,2614,1853.1,4,4,0,Semi-Furnished,0,1,0,232.19
+PROP-01584,Mumbai,Premium,14.6,24.5,Independent House,2,3,679,469.9,1,13,9,Semi-Furnished,1,0,1,67.59
+PROP-01585,Pune,Mid-Range,2.8,17.9,Apartment,3,4,1851,1499.1,4,4,4,Unfurnished,2,1,1,90.9
+PROP-01586,Jaipur,Affordable,7.6,29.8,Apartment,4,5,2707,1919.7,2,5,18,Furnished,2,1,1,85.03
+PROP-01587,Delhi,Mid-Range,7.9,6.2,Villa,1,2,1133,961.8,1,4,33,Semi-Furnished,0,0,1,76.19
+PROP-01588,Bengaluru,Premium,6.6,3.1,Apartment,5,4,3465,2729.4,3,6,10,Semi-Furnished,1,1,1,293.4
+PROP-01589,Mumbai,Mid-Range,9.0,21.4,Apartment,5,6,2915,2404.1,3,6,16,Semi-Furnished,2,0,0,213.54
+PROP-01590,Ahmedabad,Premium,12.1,9.5,Apartment,5,4,3032,2299.0,2,9,7,Semi-Furnished,2,1,0,170.6
+PROP-01591,Ahmedabad,Mid-Range,11.6,18.6,Apartment,1,2,699,567.8,2,8,1,Unfurnished,0,1,1,24.31
+PROP-01592,Ahmedabad,Affordable,6.6,12.4,Independent House,4,5,2218,1685.4,5,5,25,Furnished,2,1,0,84.05
+PROP-01593,Jaipur,Mid-Range,12.7,10.7,Apartment,2,3,2060,1600.6,2,4,9,Unfurnished,0,1,0,65.99
+PROP-01594,Delhi,Premium,5.4,26.9,Apartment,3,4,2362,1935.1,5,13,19,Furnished,1,1,0,206.5
+PROP-01595,Chennai,Affordable,15.1,5.1,Apartment,5,6,3044,2200.4,5,9,24,Furnished,0,0,1,115.33
+PROP-01596,Pune,Affordable,17.4,6.5,Apartment,2,3,1527,1281.5,2,14,30,Semi-Furnished,0,1,1,46.92
+PROP-01597,Ahmedabad,Mid-Range,5.4,20.4,Apartment,4,3,2079,1681.8,3,3,6,Semi-Furnished,0,0,0,87.9
+PROP-01598,Ahmedabad,Mid-Range,14.2,23.7,Independent House,5,4,2523,2054.7,4,6,20,Unfurnished,0,0,1,103.09
+PROP-01599,Hyderabad,Premium,14.7,25.1,Apartment,4,5,2747,1985.7,3,4,32,Semi-Furnished,2,1,1,163.64
+PROP-01600,Mumbai,Affordable,8.9,7.7,Villa,6,5,2800,1949.4,3,14,17,Semi-Furnished,1,1,1,219.03
+PROP-01601,Chennai,Affordable,1.8,26.6,Apartment,1,1,1477,1023.7,2,4,1,Unfurnished,1,1,1,69.71
+PROP-01602,Ahmedabad,Affordable,14.2,18.7,Apartment,5,4,3495,2783.6,1,13,9,Unfurnished,1,0,1,100.0
+PROP-01603,Pune,Mid-Range,7.5,24.9,Apartment,1,1,479,338.7,1,4,28,Furnished,1,0,0,24.15
+PROP-01604,Hyderabad,Mid-Range,3.9,3.0,Independent House,2,3,1952,1678.4,2,12,28,Unfurnished,0,0,1,82.62
+PROP-01605,Mumbai,Mid-Range,11.4,11.3,Builder Floor,4,5,2307,1967.8,4,8,11,Unfurnished,0,1,1,155.88
+PROP-01606,Mumbai,Mid-Range,8.0,16.2,Apartment,1,1,637,436.5,2,15,7,Unfurnished,2,1,0,59.89
+PROP-01607,Jaipur,Affordable,1.8,17.7,Builder Floor,3,3,1826,1480.0,1,2,10,Semi-Furnished,0,1,0,45.42
+PROP-01608,Mumbai,Mid-Range,17.7,3.9,Apartment,4,4,2267,1648.0,2,6,8,Semi-Furnished,2,1,0,191.88
+PROP-01609,Delhi,Premium,4.6,16.6,Villa,4,4,2303,1707.4,3,12,26,Semi-Furnished,2,1,1,257.45
+PROP-01610,Delhi,Mid-Range,9.3,20.3,Independent House,1,1,813,588.0,2,14,30,Semi-Furnished,0,1,0,52.0
+PROP-01611,Mumbai,Affordable,12.1,11.5,Apartment,1,2,1296,1075.0,2,9,1,Unfurnished,0,1,1,72.22
+PROP-01612,Hyderabad,Mid-Range,2.2,15.5,Apartment,2,1,1196,1005.7,1,3,26,Semi-Furnished,0,0,0,44.81
+PROP-01613,Hyderabad,Affordable,13.4,9.5,Apartment,4,4,2402,1650.8,2,10,27,Unfurnished,1,0,1,56.19
+PROP-01614,Delhi,Affordable,11.7,26.2,Villa,1,1,1453,1058.7,2,8,22,Furnished,0,0,0,76.54
+PROP-01615,Chennai,Affordable,9.0,18.4,Apartment,4,4,2193,1668.4,5,12,31,Unfurnished,2,0,0,74.54
+PROP-01616,Ahmedabad,Affordable,9.6,17.0,Independent House,4,3,2680,2074.1,5,9,1,Unfurnished,1,1,1,88.68
+PROP-01617,Ahmedabad,Affordable,17.2,28.4,Apartment,4,3,2882,2005.2,2,14,25,Semi-Furnished,2,1,0,72.17
+PROP-01618,Bengaluru,Mid-Range,16.4,20.3,Builder Floor,2,2,1010,837.7,1,3,4,Unfurnished,2,1,0,53.2
+PROP-01619,Jaipur,Affordable,2.2,9.1,Apartment,4,5,3206,2719.1,1,10,32,Semi-Furnished,1,1,1,93.12
+PROP-01620,Ahmedabad,Mid-Range,6.8,19.6,Villa,1,2,955,718.7,2,12,17,Semi-Furnished,1,1,0,41.04
+PROP-01621,Ahmedabad,Premium,9.4,28.9,Apartment,1,2,516,430.5,3,7,3,Furnished,0,1,0,45.16
+PROP-01622,Bengaluru,Mid-Range,16.6,1.7,Apartment,2,3,587,470.6,3,8,26,Unfurnished,0,1,0,28.8
+PROP-01623,Hyderabad,Mid-Range,14.7,19.2,Apartment,3,3,1063,836.1,2,11,26,Semi-Furnished,1,1,1,50.92
+PROP-01624,Ahmedabad,Mid-Range,7.1,5.5,Villa,5,4,3114,2576.6,2,8,16,Semi-Furnished,1,0,0,134.36
+PROP-01625,Delhi,Affordable,16.0,24.7,Apartment,2,2,1084,829.4,2,7,11,Unfurnished,1,1,1,68.68
+PROP-01626,Hyderabad,Mid-Range,6.9,19.6,Villa,5,6,2565,1997.1,3,10,0,Semi-Furnished,0,1,0,152.06
+PROP-01627,Delhi,Mid-Range,5.0,28.2,Builder Floor,2,2,1726,1259.0,4,13,32,Furnished,2,0,1,114.75
+PROP-01628,Ahmedabad,Premium,11.1,20.4,Apartment,1,2,571,461.5,1,3,6,Semi-Furnished,1,0,0,27.62
+PROP-01629,Ahmedabad,Premium,6.5,1.5,Apartment,2,1,1805,1279.1,3,14,30,Furnished,1,0,0,98.65
+PROP-01630,Delhi,Premium,11.3,15.8,Apartment,1,1,536,387.9,4,4,21,Semi-Furnished,1,1,0,45.59
+PROP-01631,Bengaluru,Mid-Range,7.5,27.2,Apartment,3,2,1902,1457.7,4,4,24,Semi-Furnished,1,0,1,106.11
+PROP-01632,Chennai,Mid-Range,14.4,7.7,Apartment,4,3,2154,1614.1,3,4,24,Furnished,1,1,1,87.17
+PROP-01633,Pune,Premium,17.2,3.4,Independent House,3,3,2040,1475.2,3,3,30,Unfurnished,2,0,1,132.12
+PROP-01634,Pune,Premium,5.0,21.9,Apartment,1,1,1312,937.5,4,15,1,Semi-Furnished,1,0,0,77.86
+PROP-01635,Jaipur,Mid-Range,9.3,15.6,Apartment,4,4,2788,2327.9,2,6,35,Semi-Furnished,0,0,0,80.87
+PROP-01636,Delhi,Premium,13.1,2.4,Villa,4,3,2270,1785.0,3,12,1,Furnished,2,1,0,281.96
+PROP-01637,Delhi,Premium,3.0,9.1,Apartment,2,2,1227,917.7,2,4,35,Furnished,0,0,0,97.2
+PROP-01638,Jaipur,Mid-Range,14.4,10.5,Villa,3,2,1775,1477.2,3,9,9,Unfurnished,0,1,0,76.8
+PROP-01639,Mumbai,Affordable,10.6,20.4,Builder Floor,2,2,781,647.1,1,7,30,Semi-Furnished,0,0,1,47.09
+PROP-01640,Hyderabad,Affordable,2.9,14.7,Apartment,5,4,3267,2286.8,2,11,3,Unfurnished,2,0,0,110.39
+PROP-01641,Hyderabad,Mid-Range,15.7,15.1,Apartment,5,4,2747,2148.5,1,15,16,Semi-Furnished,1,0,0,101.72
+PROP-01642,Ahmedabad,Affordable,7.8,24.4,Independent House,3,2,1328,976.1,2,11,19,Semi-Furnished,0,0,1,47.8
+PROP-01643,Bengaluru,Mid-Range,3.3,9.1,Villa,4,3,2509,1950.4,3,11,34,Unfurnished,2,0,0,161.9
+PROP-01644,Ahmedabad,Mid-Range,3.7,20.5,Independent House,3,3,2522,2040.9,3,5,4,Furnished,0,1,0,102.69
+PROP-01645,Ahmedabad,Premium,14.2,11.7,Independent House,2,2,2310,1574.3,5,5,1,Semi-Furnished,2,1,1,158.44
+PROP-01646,Bengaluru,Premium,16.9,13.1,Apartment,1,1,614,474.3,1,3,23,Semi-Furnished,2,1,1,47.75
+PROP-01647,Mumbai,Mid-Range,6.9,17.1,Apartment,5,5,3130,2292.8,5,6,1,Furnished,0,0,1,258.49
+PROP-01648,Hyderabad,Mid-Range,1.6,21.2,Independent House,5,4,3366,2612.4,2,9,27,Semi-Furnished,2,1,1,150.29
+PROP-01649,Chennai,Affordable,2.0,28.4,Villa,6,5,3422,2394.6,4,4,1,Semi-Furnished,1,0,0,158.84
+PROP-01650,Hyderabad,Mid-Range,11.8,8.8,Villa,5,6,3442,2847.1,4,5,34,Unfurnished,0,0,1,154.37
+PROP-01651,Mumbai,Affordable,6.8,4.0,Apartment,6,6,3283,2553.7,5,10,19,Unfurnished,1,1,1,210.41
+PROP-01652,Mumbai,Mid-Range,7.8,13.4,Independent House,4,3,2704,1941.4,1,14,34,Unfurnished,1,1,0,180.43
+PROP-01653,Mumbai,Premium,6.2,16.9,Apartment,1,1,623,510.0,5,15,4,Unfurnished,0,1,1,69.43
+PROP-01654,Ahmedabad,Mid-Range,8.5,7.6,Apartment,3,2,1869,1283.6,1,5,9,Unfurnished,2,0,0,68.22
+PROP-01655,Jaipur,Mid-Range,11.7,26.8,Apartment,3,2,1197,941.7,5,5,16,Semi-Furnished,0,1,1,41.15
+PROP-01656,Delhi,Mid-Range,9.8,24.2,Apartment,1,1,1121,863.5,4,10,1,Semi-Furnished,2,0,0,67.68
+PROP-01657,Mumbai,Premium,3.1,15.3,Villa,4,4,2984,2050.4,3,15,3,Unfurnished,2,0,1,425.19
+PROP-01658,Chennai,Mid-Range,8.9,14.1,Apartment,5,6,2928,2122.6,2,7,11,Semi-Furnished,1,0,1,134.06
+PROP-01659,Delhi,Mid-Range,8.4,2.2,Villa,4,5,2042,1416.9,1,14,26,Furnished,0,0,1,161.6
+PROP-01660,Ahmedabad,Affordable,9.9,16.6,Apartment,4,5,2696,2188.7,5,12,25,Unfurnished,0,0,0,71.75
+PROP-01661,Ahmedabad,Mid-Range,2.2,18.3,Apartment,1,1,844,681.1,4,14,3,Semi-Furnished,0,0,0,40.61
+PROP-01662,Pune,Affordable,2.9,26.9,Apartment,2,2,1127,784.5,5,15,2,Unfurnished,1,0,1,34.81
+PROP-01663,Hyderabad,Mid-Range,9.6,15.5,Apartment,5,5,3075,2151.4,4,4,23,Semi-Furnished,2,1,0,119.33
+PROP-01664,Ahmedabad,Mid-Range,5.1,5.6,Independent House,3,2,1826,1531.0,5,7,12,Semi-Furnished,0,0,0,81.35
+PROP-01665,Chennai,Affordable,11.4,6.2,Apartment,3,3,2117,1516.1,5,5,28,Unfurnished,2,1,1,60.2
+PROP-01666,Chennai,Mid-Range,6.8,5.6,Apartment,4,3,1861,1367.2,3,3,10,Unfurnished,0,0,0,75.42
+PROP-01667,Chennai,Affordable,4.1,28.2,Apartment,3,3,1066,856.2,4,8,13,Furnished,0,1,0,38.5
+PROP-01668,Mumbai,Affordable,11.9,24.0,Apartment,5,4,2971,2052.8,2,11,7,Unfurnished,1,1,0,168.47
+PROP-01669,Ahmedabad,Affordable,7.2,24.9,Apartment,4,5,2763,2350.1,4,14,9,Semi-Furnished,2,1,1,77.88
+PROP-01670,Chennai,Affordable,3.0,25.4,Builder Floor,4,5,2536,1735.0,4,4,25,Semi-Furnished,2,0,0,77.16
+PROP-01671,Mumbai,Premium,14.6,3.8,Apartment,3,4,1527,1271.8,3,3,16,Unfurnished,1,0,0,159.25
+PROP-01672,Pune,Premium,7.9,21.4,Apartment,4,3,2412,1796.9,4,4,23,Semi-Furnished,0,0,1,144.64
+PROP-01673,Hyderabad,Mid-Range,16.5,21.4,Independent House,5,4,3358,2374.1,2,14,2,Semi-Furnished,0,0,0,162.99
+PROP-01674,Ahmedabad,Mid-Range,3.6,7.5,Villa,3,4,2432,1819.0,4,11,19,Unfurnished,2,1,1,104.41
+PROP-01675,Hyderabad,Mid-Range,15.8,15.2,Apartment,4,5,1958,1674.3,3,8,16,Furnished,0,1,1,102.07
+PROP-01676,Jaipur,Premium,14.7,20.2,Villa,1,1,1275,988.4,2,3,32,Semi-Furnished,2,1,0,57.17
+PROP-01677,Hyderabad,Mid-Range,2.0,27.0,Builder Floor,3,2,2045,1412.4,5,7,15,Semi-Furnished,2,1,1,73.32
+PROP-01678,Delhi,Affordable,9.7,4.2,Apartment,3,3,1584,1345.6,1,3,3,Unfurnished,2,1,0,86.84
+PROP-01679,Chennai,Mid-Range,11.8,26.9,Apartment,5,5,2314,1633.3,4,4,25,Unfurnished,0,0,1,95.71
+PROP-01680,Bengaluru,Premium,9.0,27.8,Independent House,1,2,589,406.3,2,8,5,Semi-Furnished,0,0,1,49.41
+PROP-01681,Hyderabad,Affordable,7.1,27.8,Independent House,1,1,1030,708.8,2,9,32,Semi-Furnished,0,1,0,42.45
+PROP-01682,Chennai,Mid-Range,17.0,1.1,Builder Floor,4,3,2850,2361.9,1,8,13,Unfurnished,1,1,0,101.63
+PROP-01683,Hyderabad,Mid-Range,12.7,7.4,Apartment,4,5,1611,1139.9,1,14,28,Semi-Furnished,1,0,0,76.68
+PROP-01684,Mumbai,Mid-Range,17.4,21.0,Builder Floor,1,2,1771,1261.3,1,14,23,Semi-Furnished,0,1,1,126.1
+PROP-01685,Ahmedabad,Mid-Range,15.3,10.3,Apartment,3,2,2109,1792.5,5,5,16,Unfurnished,1,0,0,68.93
+PROP-01686,Mumbai,Mid-Range,14.7,2.8,Independent House,5,4,1787,1411.9,5,5,21,Semi-Furnished,0,1,0,146.21
+PROP-01687,Bengaluru,Premium,13.1,23.1,Independent House,5,4,2764,2021.5,3,9,6,Semi-Furnished,1,1,1,256.34
+PROP-01688,Bengaluru,Mid-Range,11.7,1.8,Apartment,1,2,1198,941.1,1,7,2,Semi-Furnished,0,1,1,84.68
+PROP-01689,Bengaluru,Affordable,16.0,13.9,Apartment,4,4,2763,1999.7,5,8,27,Semi-Furnished,2,1,1,122.03
+PROP-01690,Delhi,Premium,11.1,28.5,Villa,2,2,1088,836.6,4,11,34,Semi-Furnished,0,0,1,115.03
+PROP-01691,Hyderabad,Mid-Range,1.5,13.8,Independent House,3,4,1580,1169.6,3,4,31,Furnished,2,1,0,84.74
+PROP-01692,Chennai,Mid-Range,10.6,27.4,Apartment,5,4,2243,1776.6,5,13,10,Furnished,0,0,0,96.57
+PROP-01693,Mumbai,Mid-Range,2.0,12.9,Independent House,5,4,3153,2574.7,3,5,12,Semi-Furnished,0,1,0,265.51
+PROP-01694,Hyderabad,Premium,17.1,11.1,Apartment,1,2,1159,860.8,2,6,12,Semi-Furnished,0,0,1,68.39
+PROP-01695,Pune,Mid-Range,11.7,4.1,Apartment,4,4,2242,1582.6,4,5,25,Furnished,1,0,1,92.8
+PROP-01696,Bengaluru,Affordable,10.1,11.4,Apartment,1,1,645,479.9,3,10,22,Furnished,2,0,1,27.27
+PROP-01697,Ahmedabad,Affordable,3.7,10.8,Builder Floor,1,2,680,555.2,4,11,28,Unfurnished,0,1,1,15.21
+PROP-01698,Hyderabad,Affordable,9.4,25.5,Apartment,3,2,2791,2293.3,4,10,34,Unfurnished,2,1,0,81.28
+PROP-01699,Jaipur,Mid-Range,6.3,27.7,Villa,3,4,2643,2171.0,5,8,14,Semi-Furnished,2,0,1,124.21
+PROP-01700,Hyderabad,Affordable,12.2,1.6,Apartment,2,3,1598,1367.0,2,6,23,Furnished,1,0,1,59.47
+PROP-01701,Chennai,Mid-Range,11.0,3.8,Builder Floor,3,4,2350,1946.9,1,11,18,Furnished,1,1,1,88.94
+PROP-01702,Jaipur,Mid-Range,9.1,19.7,Independent House,3,3,1610,1375.5,3,3,34,Furnished,2,1,0,52.75
+PROP-01703,Delhi,Premium,4.7,15.1,Apartment,1,1,1295,1026.7,4,6,12,Unfurnished,2,0,0,108.37
+PROP-01704,Pune,Mid-Range,9.6,9.6,Apartment,1,2,1765,1273.1,5,11,6,Furnished,0,1,0,85.76
+PROP-01705,Bengaluru,Premium,8.4,8.5,Apartment,1,1,1401,1106.1,2,11,13,Unfurnished,2,0,0,116.48
+PROP-01706,Jaipur,Premium,15.4,7.5,Apartment,4,4,2936,2101.0,4,5,22,Semi-Furnished,1,1,1,139.55
+PROP-01707,Ahmedabad,Affordable,16.1,16.2,Independent House,2,1,1706,1186.3,5,6,34,Semi-Furnished,0,1,1,53.03
+PROP-01708,Delhi,Mid-Range,13.7,1.5,Villa,3,3,1428,1048.5,5,6,29,Semi-Furnished,2,0,1,104.21
+PROP-01709,Chennai,Affordable,5.9,22.4,Apartment,3,3,2085,1553.9,5,14,0,Semi-Furnished,2,1,1,90.48
+PROP-01710,Mumbai,Premium,0.9,9.7,Independent House,5,4,2762,2230.6,5,10,18,Unfurnished,1,1,0,313.57
+PROP-01711,Hyderabad,Mid-Range,16.7,13.4,Apartment,2,3,1284,957.0,4,4,5,Unfurnished,2,0,1,66.67
+PROP-01712,Delhi,Affordable,17.9,16.3,Apartment,5,4,3316,2256.8,2,4,13,Furnished,0,0,1,162.99
+PROP-01713,Jaipur,Affordable,2.5,7.1,Apartment,2,3,1864,1575.2,3,3,33,Unfurnished,2,0,0,32.68
+PROP-01714,Chennai,Mid-Range,12.4,26.6,Apartment,4,5,2466,1938.5,4,5,35,Semi-Furnished,1,0,0,95.13
+PROP-01715,Mumbai,Premium,7.8,20.8,Villa,5,5,3370,2419.4,2,5,5,Unfurnished,0,1,1,458.7
+PROP-01716,Hyderabad,Mid-Range,2.8,26.2,Apartment,3,2,1767,1281.8,4,8,5,Unfurnished,1,0,1,75.85
+PROP-01717,Mumbai,Affordable,18.0,14.8,Villa,1,1,1059,743.8,3,12,25,Unfurnished,0,1,0,75.52
+PROP-01718,Pune,Affordable,16.8,13.5,Apartment,4,4,2731,2302.7,4,14,14,Semi-Furnished,1,0,0,84.22
+PROP-01719,Pune,Mid-Range,17.7,7.9,Villa,1,1,470,339.1,3,9,15,Semi-Furnished,2,0,1,18.6
+PROP-01720,Chennai,Mid-Range,2.8,16.8,Apartment,3,2,1847,1568.7,4,12,31,Unfurnished,1,1,1,69.63
+PROP-01721,Ahmedabad,Affordable,9.0,18.2,Apartment,5,5,3439,2502.1,1,11,33,Furnished,2,1,1,99.9
+PROP-01722,Mumbai,Affordable,16.1,13.2,Apartment,3,2,1714,1412.1,4,6,32,Unfurnished,1,0,0,79.14
+PROP-01723,Pune,Premium,12.2,5.2,Apartment,4,4,2537,1729.9,5,10,28,Semi-Furnished,2,0,0,154.9
+PROP-01724,Bengaluru,Mid-Range,7.9,8.9,Apartment,3,3,2052,1573.9,5,6,35,Unfurnished,0,1,0,89.71
+PROP-01725,Bengaluru,Mid-Range,9.4,1.4,Apartment,2,2,1104,824.1,5,6,25,Furnished,2,0,1,64.73
+PROP-01726,Ahmedabad,Mid-Range,0.9,10.3,Independent House,2,3,1419,1050.4,2,15,31,Unfurnished,1,0,1,54.76
+PROP-01727,Delhi,Mid-Range,11.1,17.8,Apartment,2,3,2047,1757.5,1,14,19,Semi-Furnished,2,0,1,117.36
+PROP-01728,Chennai,Mid-Range,15.5,28.7,Independent House,1,2,768,621.9,4,11,1,Semi-Furnished,0,1,0,35.82
+PROP-01729,Ahmedabad,Affordable,0.2,6.2,Villa,2,3,1715,1245.2,1,10,29,Semi-Furnished,0,1,1,53.43
+PROP-01730,Delhi,Affordable,3.0,2.6,Apartment,3,4,1715,1398.5,2,11,33,Furnished,2,0,0,77.59
+PROP-01731,Jaipur,Premium,9.4,9.6,Villa,4,3,2997,2107.9,4,12,11,Unfurnished,2,1,1,178.92
+PROP-01732,Ahmedabad,Premium,10.2,5.5,Apartment,3,2,827,700.2,3,3,15,Semi-Furnished,2,1,0,62.6
+PROP-01733,Hyderabad,Mid-Range,6.3,21.2,Independent House,5,5,3021,2286.1,4,7,20,Furnished,1,1,1,167.81
+PROP-01734,Mumbai,Affordable,0.7,1.2,Independent House,4,4,1702,1215.8,4,4,23,Furnished,1,0,1,132.77
+PROP-01735,Chennai,Affordable,13.4,29.4,Independent House,4,5,2437,1776.8,1,9,24,Semi-Furnished,1,0,1,82.41
+PROP-01736,Hyderabad,Affordable,4.5,25.8,Apartment,5,4,2149,1521.3,4,6,14,Semi-Furnished,2,1,0,81.77
+PROP-01737,Chennai,Premium,11.7,15.2,Villa,2,1,1364,1156.0,3,6,30,Semi-Furnished,0,1,1,96.47
+PROP-01738,Ahmedabad,Premium,10.2,27.7,Apartment,3,4,3289,2417.6,3,13,29,Semi-Furnished,0,1,1,124.96
+PROP-01739,Bengaluru,Mid-Range,7.9,19.2,Apartment,1,2,1134,800.3,3,4,33,Furnished,0,0,1,55.04
+PROP-01740,Hyderabad,Premium,10.7,29.8,Apartment,1,1,560,462.7,3,14,20,Furnished,1,1,0,40.97
+PROP-01741,Mumbai,Affordable,12.6,9.1,Apartment,4,3,2738,1966.9,3,7,2,Semi-Furnished,2,0,0,168.47
+PROP-01742,Mumbai,Mid-Range,10.4,29.9,Villa,4,4,2346,1635.0,2,4,30,Semi-Furnished,1,0,1,199.64
+PROP-01743,Ahmedabad,Affordable,10.1,6.2,Independent House,6,6,3167,2534.6,2,4,2,Semi-Furnished,1,0,0,117.56
+PROP-01744,Jaipur,Affordable,8.0,11.2,Apartment,3,2,1846,1257.7,1,11,6,Unfurnished,1,1,1,40.59
+PROP-01745,Pune,Premium,7.9,28.1,Villa,1,1,501,415.7,2,14,10,Furnished,0,0,1,43.92
+PROP-01746,Pune,Premium,8.9,11.7,Villa,1,2,511,399.2,2,14,6,Semi-Furnished,2,1,0,41.49
+PROP-01747,Hyderabad,Affordable,8.2,7.1,Builder Floor,2,3,1771,1283.0,3,4,26,Unfurnished,2,0,0,57.22
+PROP-01748,Bengaluru,Affordable,8.0,2.7,Villa,3,4,1211,926.7,5,14,15,Semi-Furnished,2,1,1,83.13
+PROP-01749,Bengaluru,Mid-Range,3.9,5.3,Apartment,5,5,3263,2373.0,1,5,7,Unfurnished,2,1,1,202.81
+PROP-01750,Delhi,Affordable,13.1,11.3,Apartment,1,2,811,629.3,2,8,0,Unfurnished,1,1,0,41.38
+PROP-01751,Pune,Mid-Range,2.6,13.2,Villa,4,3,3137,2455.9,1,2,7,Semi-Furnished,2,1,1,201.18
+PROP-01752,Ahmedabad,Mid-Range,16.4,16.7,Apartment,1,1,1111,909.8,5,5,24,Semi-Furnished,1,1,0,25.65
+PROP-01753,Chennai,Affordable,11.3,24.6,Builder Floor,1,1,814,621.8,4,6,28,Semi-Furnished,2,1,0,23.91
+PROP-01754,Hyderabad,Affordable,1.1,1.4,Builder Floor,1,2,1287,1057.4,2,15,10,Unfurnished,1,1,1,37.77
+PROP-01755,Delhi,Affordable,11.9,25.4,Builder Floor,1,1,889,615.6,3,5,2,Semi-Furnished,2,0,0,50.67
+PROP-01756,Bengaluru,Premium,6.6,17.7,Apartment,2,1,1674,1415.9,4,5,20,Unfurnished,0,1,1,123.64
+PROP-01757,Ahmedabad,Mid-Range,16.7,22.9,Independent House,2,3,1458,1040.1,5,5,28,Furnished,0,0,0,59.04
+PROP-01758,Jaipur,Mid-Range,16.9,23.0,Villa,4,3,2064,1714.3,3,5,2,Unfurnished,0,0,1,96.38
+PROP-01759,Chennai,Affordable,15.3,27.2,Apartment,3,3,2088,1605.7,2,9,28,Furnished,1,0,1,65.72
+PROP-01760,Jaipur,Mid-Range,10.3,3.7,Apartment,1,1,453,316.6,4,4,6,Unfurnished,2,0,1,12.82
+PROP-01761,Mumbai,Affordable,16.6,17.6,Apartment,1,1,830,618.2,4,6,9,Unfurnished,1,0,1,44.3
+PROP-01762,Ahmedabad,Affordable,11.8,27.4,Apartment,1,1,943,797.1,4,9,22,Semi-Furnished,2,1,0,12.57
+PROP-01763,Ahmedabad,Mid-Range,15.8,21.9,Builder Floor,2,1,1044,866.8,1,12,1,Semi-Furnished,1,1,0,26.25
+PROP-01764,Ahmedabad,Mid-Range,3.0,3.8,Independent House,2,2,735,595.4,4,4,11,Furnished,2,1,1,44.19
+PROP-01765,Ahmedabad,Affordable,16.3,18.8,Apartment,2,1,1409,1054.5,1,6,4,Semi-Furnished,2,0,1,31.93
+PROP-01766,Ahmedabad,Mid-Range,12.0,24.2,Apartment,4,3,2127,1671.8,5,9,7,Semi-Furnished,0,0,0,68.58
+PROP-01767,Jaipur,Premium,5.6,9.0,Apartment,2,2,1392,1004.7,5,14,27,Unfurnished,2,0,1,59.38
+PROP-01768,Ahmedabad,Affordable,18.0,19.3,Apartment,3,3,1454,1158.3,3,15,8,Semi-Furnished,0,0,1,42.3
+PROP-01769,Ahmedabad,Affordable,12.4,25.4,Apartment,3,3,1882,1368.2,4,14,1,Semi-Furnished,1,0,1,66.92
+PROP-01770,Chennai,Mid-Range,16.4,16.2,Villa,2,2,2123,1760.4,1,9,7,Furnished,1,0,1,117.3
+PROP-01771,Bengaluru,Affordable,0.3,6.6,Villa,2,3,1459,1177.1,5,5,3,Semi-Furnished,0,1,1,83.97
+PROP-01772,Hyderabad,Mid-Range,10.0,16.9,Independent House,2,3,1126,843.9,2,15,22,Semi-Furnished,2,0,0,62.7
+PROP-01773,Pune,Mid-Range,12.9,18.1,Independent House,3,2,1699,1357.0,2,10,35,Furnished,1,0,1,87.68
+PROP-01774,Chennai,Mid-Range,0.4,12.7,Apartment,1,2,523,386.2,4,14,6,Unfurnished,0,1,1,13.75
+PROP-01775,Pune,Mid-Range,13.8,20.7,Independent House,3,3,1952,1382.1,5,14,26,Semi-Furnished,0,0,1,91.5
+PROP-01776,Bengaluru,Mid-Range,11.8,13.6,Apartment,5,5,3322,2399.6,3,13,13,Furnished,0,1,1,194.86
+PROP-01777,Pune,Mid-Range,5.1,26.4,Apartment,3,4,1664,1212.9,3,7,2,Semi-Furnished,0,1,0,76.89
+PROP-01778,Delhi,Affordable,12.5,24.0,Apartment,1,1,780,562.2,3,10,24,Semi-Furnished,0,0,1,48.78
+PROP-01779,Delhi,Affordable,2.5,24.3,Apartment,4,4,2607,2091.1,2,11,7,Furnished,0,1,1,145.59
+PROP-01780,Bengaluru,Mid-Range,14.9,16.3,Apartment,2,3,837,680.6,3,14,18,Unfurnished,2,0,1,46.38
+PROP-01781,Ahmedabad,Affordable,15.6,6.7,Apartment,1,2,1040,792.8,5,5,18,Furnished,2,0,1,33.21
+PROP-01782,Hyderabad,Affordable,8.8,22.0,Apartment,1,1,897,769.4,2,9,21,Semi-Furnished,2,0,1,37.39
+PROP-01783,Mumbai,Affordable,9.2,3.0,Builder Floor,6,6,3146,2643.8,4,10,4,Semi-Furnished,1,1,0,196.46
+PROP-01784,Ahmedabad,Mid-Range,7.4,16.0,Apartment,6,5,3443,2395.2,4,4,9,Unfurnished,2,1,1,129.17
+PROP-01785,Mumbai,Affordable,6.3,2.5,Apartment,3,2,2187,1668.4,5,7,26,Semi-Furnished,2,1,1,138.62
+PROP-01786,Chennai,Mid-Range,15.7,16.3,Builder Floor,4,3,2334,1968.8,4,14,33,Unfurnished,0,1,1,67.64
+PROP-01787,Mumbai,Mid-Range,5.6,20.9,Villa,4,4,2419,1740.8,5,5,0,Unfurnished,2,1,0,249.84
+PROP-01788,Pune,Mid-Range,7.4,13.2,Apartment,2,3,2311,1728.9,4,9,14,Semi-Furnished,2,0,1,95.88
+PROP-01789,Chennai,Affordable,5.5,13.1,Builder Floor,3,3,2110,1794.5,5,10,31,Unfurnished,1,0,0,57.48
+PROP-01790,Ahmedabad,Premium,11.9,4.6,Apartment,5,5,3460,2836.1,4,14,10,Semi-Furnished,1,0,0,164.34
+PROP-01791,Hyderabad,Affordable,14.7,9.8,Apartment,4,5,2686,2228.9,5,5,16,Unfurnished,1,1,0,81.8
+PROP-01792,Mumbai,Premium,3.1,13.9,Apartment,1,1,719,602.7,5,7,32,Unfurnished,0,1,0,74.79
+PROP-01793,Ahmedabad,Mid-Range,4.7,26.0,Apartment,3,4,1645,1169.3,5,5,34,Unfurnished,0,1,1,62.65
+PROP-01794,Pune,Affordable,2.1,27.0,Independent House,5,5,3423,2758.5,3,6,23,Semi-Furnished,0,1,1,143.85
+PROP-01795,Chennai,Mid-Range,3.1,28.7,Apartment,2,1,1681,1386.0,4,15,24,Unfurnished,0,0,0,46.23
+PROP-01796,Mumbai,Mid-Range,7.4,3.9,Villa,2,2,1072,772.7,5,12,22,Unfurnished,1,1,1,89.2
+PROP-01797,Bengaluru,Mid-Range,14.0,9.6,Independent House,5,5,3099,2131.5,2,7,10,Semi-Furnished,1,0,1,202.29
+PROP-01798,Mumbai,Mid-Range,9.8,14.4,Builder Floor,4,4,2350,1673.4,1,10,31,Semi-Furnished,0,0,1,157.9
+PROP-01799,Bengaluru,Mid-Range,1.1,19.6,Apartment,3,4,2166,1761.9,5,15,1,Semi-Furnished,0,0,0,120.74
+PROP-01800,Pune,Mid-Range,11.3,21.4,Apartment,4,3,1731,1393.4,4,8,2,Unfurnished,2,1,0,81.53
+PROP-01801,Pune,Premium,14.4,23.8,Builder Floor,1,1,829,696.8,3,6,21,Furnished,2,0,1,43.08
+PROP-01802,Pune,Affordable,7.2,15.4,Villa,2,2,1621,1194.8,4,14,30,Semi-Furnished,1,1,0,78.98
+PROP-01803,Ahmedabad,Mid-Range,4.6,17.1,Apartment,3,2,1784,1412.8,1,13,29,Semi-Furnished,2,0,1,59.51
+PROP-01804,Pune,Mid-Range,13.8,28.9,Apartment,5,5,3291,2253.8,3,9,24,Unfurnished,1,1,1,135.7
+PROP-01805,Pune,Mid-Range,0.6,8.0,Independent House,3,4,1387,1176.6,2,2,13,Unfurnished,0,1,0,74.06
+PROP-01806,Pune,Mid-Range,14.7,24.3,Villa,2,2,905,705.7,2,2,12,Semi-Furnished,2,0,0,61.61
+PROP-01807,Ahmedabad,Mid-Range,14.5,21.6,Villa,3,2,1754,1429.0,5,5,15,Unfurnished,2,0,1,66.9
+PROP-01808,Delhi,Mid-Range,16.0,5.1,Independent House,5,4,3492,2553.0,3,11,9,Semi-Furnished,1,0,0,244.83
+PROP-01809,Delhi,Affordable,1.8,27.9,Apartment,3,3,1921,1334.6,1,4,15,Unfurnished,1,0,0,77.35
+PROP-01810,Ahmedabad,Affordable,2.1,25.8,Apartment,2,3,1606,1110.2,2,2,3,Unfurnished,0,0,0,55.38
+PROP-01811,Mumbai,Mid-Range,15.7,23.6,Villa,4,3,2484,2053.4,2,11,11,Unfurnished,1,1,1,208.47
+PROP-01812,Delhi,Affordable,8.7,4.7,Independent House,4,3,2429,1718.2,5,8,33,Unfurnished,1,1,1,116.24
+PROP-01813,Hyderabad,Affordable,7.2,5.1,Apartment,2,3,1363,1129.0,2,9,25,Semi-Furnished,1,1,0,60.87
+PROP-01814,Mumbai,Affordable,10.4,20.8,Villa,6,5,3403,2476.5,2,4,5,Unfurnished,0,1,1,257.12
+PROP-01815,Chennai,Mid-Range,1.2,4.1,Apartment,3,2,2259,1756.2,2,5,10,Semi-Furnished,2,0,0,105.22
+PROP-01816,Bengaluru,Premium,11.7,4.3,Apartment,1,1,625,454.5,1,5,9,Unfurnished,1,0,0,39.26
+PROP-01817,Hyderabad,Mid-Range,17.0,12.6,Builder Floor,1,2,1693,1166.5,4,11,10,Semi-Furnished,0,0,0,57.59
+PROP-01818,Bengaluru,Affordable,12.2,1.2,Apartment,6,6,3265,2538.9,3,15,24,Furnished,2,1,1,174.35
+PROP-01819,Bengaluru,Premium,8.5,21.9,Apartment,3,2,1650,1231.0,3,14,32,Furnished,1,1,1,131.96
+PROP-01820,Pune,Affordable,17.3,16.7,Independent House,4,3,2182,1654.7,2,3,25,Semi-Furnished,1,1,0,90.41
+PROP-01821,Jaipur,Premium,12.5,3.3,Apartment,3,4,2319,1828.0,4,11,17,Semi-Furnished,1,1,0,107.01
+PROP-01822,Bengaluru,Mid-Range,1.2,16.8,Apartment,5,6,2599,1914.1,1,12,5,Semi-Furnished,1,0,1,162.78
+PROP-01823,Bengaluru,Affordable,12.1,2.6,Independent House,4,3,3111,2431.2,5,5,5,Furnished,0,1,0,173.78
+PROP-01824,Pune,Mid-Range,1.3,3.1,Apartment,2,1,905,722.6,3,10,29,Semi-Furnished,0,1,1,43.77
+PROP-01825,Hyderabad,Affordable,5.7,15.1,Villa,4,3,2026,1410.3,2,8,24,Unfurnished,2,1,0,82.57
+PROP-01826,Ahmedabad,Mid-Range,11.2,15.5,Apartment,3,4,2077,1543.2,3,4,18,Semi-Furnished,1,1,1,65.95
+PROP-01827,Bengaluru,Affordable,4.0,10.8,Apartment,1,1,914,636.3,5,13,20,Unfurnished,1,0,1,45.36
+PROP-01828,Bengaluru,Premium,0.9,19.0,Villa,4,3,2504,1705.8,1,15,30,Semi-Furnished,0,0,0,216.03
+PROP-01829,Jaipur,Mid-Range,11.2,12.2,Apartment,3,3,810,558.3,3,10,29,Unfurnished,2,1,1,26.98
+PROP-01830,Bengaluru,Premium,5.3,18.0,Independent House,3,3,1842,1448.9,3,4,3,Unfurnished,2,1,0,179.62
+PROP-01831,Bengaluru,Premium,9.7,11.1,Builder Floor,3,3,1457,1012.9,5,8,14,Semi-Furnished,2,1,0,118.55
+PROP-01832,Jaipur,Affordable,4.8,21.7,Independent House,2,3,922,771.1,3,9,1,Semi-Furnished,1,0,0,34.93
+PROP-01833,Delhi,Mid-Range,12.4,17.8,Apartment,5,4,2958,2415.8,4,14,13,Semi-Furnished,1,0,0,183.49
+PROP-01834,Ahmedabad,Premium,16.1,5.6,Apartment,1,1,1194,813.8,4,13,22,Furnished,2,1,1,67.74
+PROP-01835,Ahmedabad,Mid-Range,1.7,20.9,Independent House,3,3,1228,961.8,5,11,7,Furnished,2,1,0,64.52
+PROP-01836,Ahmedabad,Affordable,14.2,23.7,Apartment,4,3,3056,2083.7,2,12,5,Semi-Furnished,1,1,0,87.93
+PROP-01837,Ahmedabad,Affordable,3.0,2.9,Independent House,6,6,3126,2187.1,4,11,17,Furnished,2,0,1,137.52
+PROP-01838,Delhi,Affordable,6.1,18.7,Independent House,1,1,555,476.1,2,6,18,Semi-Furnished,2,1,0,25.18
+PROP-01839,Hyderabad,Premium,6.6,23.9,Apartment,1,1,1297,988.7,5,5,25,Unfurnished,2,0,1,75.6
+PROP-01840,Hyderabad,Mid-Range,3.9,4.3,Apartment,4,5,2612,1789.0,5,13,0,Furnished,0,1,0,135.65
+PROP-01841,Ahmedabad,Mid-Range,1.5,27.1,Villa,5,4,2824,2352.6,2,9,8,Semi-Furnished,0,0,1,134.1
+PROP-01842,Bengaluru,Premium,13.9,13.0,Villa,5,6,3499,2957.1,3,15,28,Furnished,0,0,1,333.54
+PROP-01843,Ahmedabad,Affordable,14.3,22.4,Apartment,4,5,2142,1668.0,5,11,24,Unfurnished,2,1,1,60.83
+PROP-01844,Jaipur,Mid-Range,17.9,27.1,Villa,1,1,472,380.9,1,8,32,Unfurnished,0,0,1,21.27
+PROP-01845,Ahmedabad,Affordable,16.8,29.7,Independent House,4,5,3115,2555.6,4,11,29,Unfurnished,0,0,1,84.52
+PROP-01846,Pune,Affordable,7.9,17.9,Apartment,1,2,941,764.3,5,11,30,Semi-Furnished,0,1,0,25.75
+PROP-01847,Mumbai,Affordable,2.6,21.4,Apartment,1,1,818,629.1,5,15,18,Furnished,0,1,0,60.25
+PROP-01848,Pune,Affordable,0.4,8.3,Independent House,4,4,2506,2079.7,1,7,34,Semi-Furnished,2,0,1,106.14
+PROP-01849,Delhi,Mid-Range,9.7,9.4,Independent House,4,5,2292,1776.1,4,7,14,Unfurnished,2,1,0,152.91
+PROP-01850,Hyderabad,Mid-Range,15.5,25.7,Builder Floor,1,1,633,460.0,4,6,32,Semi-Furnished,2,1,0,32.72
+PROP-01851,Mumbai,Affordable,5.0,12.5,Apartment,2,1,966,657.6,1,3,14,Unfurnished,0,0,0,47.84
+PROP-01852,Chennai,Affordable,3.7,24.9,Independent House,4,4,2249,1674.5,4,8,15,Semi-Furnished,1,0,1,88.34
+PROP-01853,Bengaluru,Mid-Range,8.0,2.5,Independent House,1,2,1229,854.0,4,8,24,Semi-Furnished,2,1,1,73.29
+PROP-01854,Hyderabad,Affordable,16.1,7.3,Independent House,3,3,2536,1753.4,5,5,14,Unfurnished,1,0,1,97.73
+PROP-01855,Chennai,Premium,8.2,5.9,Apartment,3,2,1706,1304.2,1,13,5,Semi-Furnished,2,1,0,109.02
+PROP-01856,Jaipur,Premium,13.1,16.3,Apartment,5,5,2244,1907.1,5,11,32,Semi-Furnished,1,1,1,107.18
+PROP-01857,Mumbai,Mid-Range,8.4,3.3,Apartment,3,2,1899,1327.4,3,5,16,Unfurnished,0,1,1,143.18
+PROP-01858,Mumbai,Mid-Range,6.8,11.0,Apartment,1,2,1564,1140.6,2,4,33,Semi-Furnished,1,1,1,104.16
+PROP-01859,Mumbai,Mid-Range,8.0,29.6,Apartment,1,1,1494,1239.1,2,10,14,Semi-Furnished,2,1,0,124.65
+PROP-01860,Mumbai,Mid-Range,13.9,24.0,Builder Floor,4,4,2577,1938.8,4,4,35,Semi-Furnished,2,1,1,162.58
+PROP-01861,Bengaluru,Premium,13.6,23.1,Apartment,3,3,2019,1648.7,5,5,21,Unfurnished,1,1,0,128.04
+PROP-01862,Jaipur,Premium,7.9,4.9,Builder Floor,4,5,2263,1759.8,2,8,27,Unfurnished,1,1,0,100.62
+PROP-01863,Jaipur,Mid-Range,5.0,11.6,Apartment,3,4,2211,1743.8,5,15,27,Semi-Furnished,2,1,0,55.62
+PROP-01864,Bengaluru,Mid-Range,2.7,20.7,Independent House,2,2,1083,767.9,4,4,7,Unfurnished,2,0,1,83.44
+PROP-01865,Pune,Premium,0.2,1.6,Apartment,6,6,3236,2405.7,1,9,29,Furnished,1,0,0,217.62
+PROP-01866,Chennai,Affordable,2.2,13.6,Villa,3,2,2168,1716.9,3,9,34,Semi-Furnished,0,1,1,69.33
+PROP-01867,Jaipur,Mid-Range,3.1,27.9,Villa,4,4,2640,1807.9,5,5,23,Semi-Furnished,2,1,1,101.02
+PROP-01868,Ahmedabad,Mid-Range,12.5,3.4,Builder Floor,5,5,3140,2241.6,1,9,34,Semi-Furnished,2,1,0,89.92
+PROP-01869,Bengaluru,Mid-Range,14.8,27.3,Apartment,5,5,3271,2451.8,1,10,30,Semi-Furnished,0,0,0,154.59
+PROP-01870,Chennai,Mid-Range,13.3,6.6,Apartment,4,5,2484,1990.7,1,3,23,Unfurnished,0,1,1,87.5
+PROP-01871,Mumbai,Affordable,13.1,6.5,Builder Floor,5,6,2851,2200.2,3,15,17,Unfurnished,0,1,1,162.09
+PROP-01872,Delhi,Affordable,17.9,6.7,Apartment,3,3,1889,1528.9,1,5,30,Semi-Furnished,1,0,0,79.1
+PROP-01873,Jaipur,Mid-Range,17.3,28.0,Villa,3,3,2701,2190.1,5,7,6,Semi-Furnished,0,0,0,96.41
+PROP-01874,Jaipur,Premium,5.0,18.5,Apartment,4,3,1431,981.1,1,2,20,Furnished,2,1,0,81.18
+PROP-01875,Chennai,Premium,2.8,22.8,Apartment,4,4,2621,2207.7,1,10,29,Semi-Furnished,2,0,1,154.61
+PROP-01876,Hyderabad,Mid-Range,2.9,11.6,Villa,1,2,712,589.8,2,10,33,Semi-Furnished,0,0,1,44.63
+PROP-01877,Mumbai,Affordable,16.1,26.3,Villa,5,6,3239,2360.6,4,4,9,Unfurnished,2,1,0,226.96
+PROP-01878,Mumbai,Mid-Range,2.0,17.9,Villa,2,3,1196,917.6,5,6,3,Unfurnished,0,1,0,113.76
+PROP-01879,Bengaluru,Mid-Range,6.3,18.4,Apartment,4,4,2453,1804.1,2,12,12,Furnished,2,0,0,147.44
+PROP-01880,Bengaluru,Mid-Range,9.6,22.8,Independent House,1,2,484,408.1,3,11,31,Unfurnished,1,0,1,29.02
+PROP-01881,Bengaluru,Mid-Range,11.1,23.4,Builder Floor,1,2,925,692.7,4,6,18,Furnished,0,1,1,44.47
+PROP-01882,Pune,Affordable,10.8,20.8,Apartment,5,5,3460,2599.5,4,10,1,Unfurnished,1,1,0,125.65
+PROP-01883,Delhi,Mid-Range,14.2,4.4,Apartment,3,2,2992,2525.7,1,12,4,Semi-Furnished,2,0,0,186.2
+PROP-01884,Hyderabad,Mid-Range,10.4,26.1,Apartment,3,3,1128,889.0,5,7,12,Unfurnished,2,1,1,56.7
+PROP-01885,Mumbai,Mid-Range,15.3,8.6,Independent House,1,2,849,598.4,5,5,12,Semi-Furnished,0,0,1,70.88
+PROP-01886,Mumbai,Premium,1.7,29.9,Apartment,5,5,2936,2327.3,4,4,4,Unfurnished,2,1,1,345.02
+PROP-01887,Ahmedabad,Mid-Range,15.5,12.2,Villa,4,5,3471,2856.6,3,15,17,Semi-Furnished,0,1,0,141.01
+PROP-01888,Ahmedabad,Premium,10.7,4.5,Apartment,1,2,964,714.1,2,6,17,Furnished,1,1,1,48.98
+PROP-01889,Chennai,Mid-Range,4.2,10.2,Villa,3,2,2475,1917.8,5,13,7,Semi-Furnished,0,0,1,133.15
+PROP-01890,Delhi,Mid-Range,17.6,17.6,Independent House,3,4,1315,1042.6,5,6,8,Unfurnished,2,1,1,87.47
+PROP-01891,Mumbai,Premium,16.9,12.4,Apartment,4,4,2721,2100.3,3,11,23,Semi-Furnished,2,0,0,277.12
+PROP-01892,Hyderabad,Premium,15.3,25.0,Apartment,3,4,1726,1484.1,4,6,34,Semi-Furnished,1,0,0,88.43
+PROP-01893,Bengaluru,Premium,16.4,20.8,Apartment,1,1,832,641.7,2,10,35,Unfurnished,2,1,0,54.32
+PROP-01894,Ahmedabad,Premium,7.0,7.2,Apartment,2,2,1439,1145.2,4,15,20,Semi-Furnished,2,1,0,75.5
+PROP-01895,Mumbai,Mid-Range,4.3,16.6,Apartment,3,2,2093,1722.2,1,12,1,Furnished,0,0,1,195.67
+PROP-01896,Ahmedabad,Affordable,3.5,23.8,Independent House,5,4,2885,2032.7,5,5,32,Semi-Furnished,0,1,1,90.49
+PROP-01897,Pune,Mid-Range,15.8,26.8,Apartment,1,1,514,353.6,3,9,34,Semi-Furnished,0,1,1,21.71
+PROP-01898,Mumbai,Premium,14.9,12.5,Apartment,4,4,3371,2882.7,3,5,10,Semi-Furnished,1,0,1,362.05
+PROP-01899,Ahmedabad,Mid-Range,17.7,27.8,Apartment,2,2,2431,1973.5,1,5,14,Semi-Furnished,1,0,0,83.47
+PROP-01900,Ahmedabad,Mid-Range,15.3,2.0,Apartment,4,3,3120,2342.5,3,13,0,Unfurnished,0,0,1,109.66
+PROP-01901,Bengaluru,Premium,11.5,20.6,Builder Floor,4,4,3287,2245.6,1,15,28,Semi-Furnished,1,1,1,213.95
+PROP-01902,Ahmedabad,Premium,2.7,23.7,Apartment,1,1,918,651.7,5,14,27,Semi-Furnished,0,1,1,40.69
+PROP-01903,Chennai,Premium,3.1,13.3,Apartment,1,1,735,501.1,4,13,0,Unfurnished,2,1,0,48.47
+PROP-01904,Ahmedabad,Mid-Range,8.6,1.3,Apartment,3,3,2819,2118.1,3,8,25,Unfurnished,2,0,0,84.49
+PROP-01905,Pune,Mid-Range,13.9,20.9,Builder Floor,1,1,1023,797.8,5,9,14,Furnished,2,0,0,44.74
+PROP-01906,Delhi,Premium,3.3,10.9,Independent House,2,2,901,638.7,5,9,19,Unfurnished,0,1,0,80.98
+PROP-01907,Delhi,Affordable,16.5,5.4,Apartment,3,4,1879,1494.1,1,12,7,Unfurnished,2,0,1,95.09
+PROP-01908,Ahmedabad,Affordable,12.4,5.6,Villa,5,6,3236,2756.3,1,2,29,Unfurnished,1,1,1,116.79
+PROP-01909,Hyderabad,Premium,5.8,23.3,Independent House,4,4,2877,2469.3,2,13,14,Unfurnished,2,0,0,175.24
+PROP-01910,Chennai,Mid-Range,16.0,6.4,Independent House,2,3,2030,1684.8,1,13,30,Furnished,2,1,1,111.45
+PROP-01911,Ahmedabad,Mid-Range,10.9,15.0,Apartment,1,1,1049,797.1,3,15,5,Semi-Furnished,1,0,1,38.39
+PROP-01912,Ahmedabad,Affordable,13.3,29.1,Independent House,2,3,1476,1149.1,3,10,21,Semi-Furnished,0,0,1,49.24
+PROP-01913,Chennai,Mid-Range,7.1,23.0,Villa,5,5,2550,1965.0,3,8,11,Semi-Furnished,2,0,1,145.11
+PROP-01914,Bengaluru,Premium,7.2,16.9,Apartment,2,3,929,657.8,1,8,34,Semi-Furnished,1,0,1,55.1
+PROP-01915,Ahmedabad,Mid-Range,0.4,16.3,Apartment,4,5,2049,1708.4,5,10,20,Semi-Furnished,2,1,0,73.22
+PROP-01916,Ahmedabad,Mid-Range,9.8,5.9,Apartment,1,2,486,389.6,5,6,25,Furnished,2,1,1,17.26
+PROP-01917,Pune,Mid-Range,13.7,13.9,Apartment,2,3,1441,1145.3,3,12,3,Semi-Furnished,0,1,0,76.66
+PROP-01918,Hyderabad,Premium,17.4,5.2,Apartment,2,1,1206,867.9,1,8,24,Semi-Furnished,2,0,1,60.36
+PROP-01919,Bengaluru,Premium,16.1,3.4,Independent House,4,3,2527,1788.0,2,5,3,Semi-Furnished,0,1,1,229.14
+PROP-01920,Jaipur,Mid-Range,1.7,4.2,Independent House,6,6,3238,2710.7,4,12,13,Furnished,0,1,0,137.11
+PROP-01921,Bengaluru,Mid-Range,17.7,18.6,Apartment,1,1,896,638.2,4,6,8,Unfurnished,0,0,1,49.08
+PROP-01922,Mumbai,Affordable,2.9,6.6,Apartment,4,3,2882,1998.0,2,3,0,Semi-Furnished,2,0,1,206.73
+PROP-01923,Bengaluru,Mid-Range,0.9,5.3,Villa,5,6,2451,1942.7,5,9,21,Semi-Furnished,0,0,0,159.02
+PROP-01924,Delhi,Affordable,13.5,26.1,Apartment,4,3,3408,2749.5,5,9,8,Semi-Furnished,2,0,0,150.13
+PROP-01925,Mumbai,Mid-Range,16.3,4.5,Apartment,5,6,3231,2266.7,3,6,18,Furnished,0,1,0,254.25
+PROP-01926,Ahmedabad,Mid-Range,17.1,21.5,Independent House,1,1,757,542.9,2,2,27,Semi-Furnished,1,0,0,37.74
+PROP-01927,Delhi,Affordable,14.9,13.1,Apartment,4,4,2717,2233.3,3,8,6,Unfurnished,0,0,0,120.19
+PROP-01928,Pune,Affordable,3.8,17.8,Apartment,2,3,2256,1911.6,1,12,25,Semi-Furnished,1,0,1,68.31
+PROP-01929,Ahmedabad,Affordable,2.9,1.7,Independent House,2,2,795,608.8,3,13,10,Furnished,1,0,1,29.67
+PROP-01930,Delhi,Affordable,1.2,1.0,Villa,2,3,1234,1015.0,1,4,11,Semi-Furnished,2,1,0,86.91
+PROP-01931,Pune,Mid-Range,10.6,24.7,Apartment,5,6,3278,2417.5,1,8,20,Furnished,2,0,0,154.69
+PROP-01932,Pune,Affordable,8.9,14.8,Villa,3,4,2106,1698.7,3,14,22,Furnished,2,1,0,112.52
+PROP-01933,Hyderabad,Affordable,2.1,3.1,Builder Floor,2,2,1482,1156.4,3,6,23,Furnished,1,1,0,60.34
+PROP-01934,Hyderabad,Premium,8.5,11.0,Apartment,2,3,1427,1186.9,5,8,7,Unfurnished,0,1,1,90.02
+PROP-01935,Pune,Affordable,10.3,15.7,Villa,4,4,3006,2463.9,3,11,20,Semi-Furnished,0,0,0,107.19
+PROP-01936,Ahmedabad,Premium,13.1,4.9,Apartment,4,5,1314,960.7,5,8,9,Furnished,2,1,1,81.86
+PROP-01937,Bengaluru,Mid-Range,7.6,16.8,Apartment,2,3,934,660.2,5,13,9,Furnished,1,0,1,57.81
+PROP-01938,Pune,Mid-Range,5.9,16.3,Apartment,3,2,2200,1815.8,2,7,34,Unfurnished,2,0,0,78.96
+PROP-01939,Mumbai,Mid-Range,12.0,18.5,Apartment,5,5,3478,2385.6,5,8,3,Unfurnished,1,0,0,257.33
+PROP-01940,Ahmedabad,Affordable,12.4,24.5,Apartment,1,2,1009,809.4,3,9,14,Unfurnished,1,0,1,29.27
+PROP-01941,Mumbai,Premium,5.0,13.0,Independent House,1,1,1228,940.2,3,12,15,Semi-Furnished,2,0,1,140.09
+PROP-01942,Delhi,Premium,0.6,26.8,Apartment,2,3,1881,1304.6,1,6,8,Furnished,2,1,1,199.84
+PROP-01943,Delhi,Affordable,17.0,14.8,Independent House,1,1,1059,851.4,2,5,28,Semi-Furnished,0,1,0,47.71
+PROP-01944,Ahmedabad,Mid-Range,13.6,14.3,Apartment,4,5,2435,1867.4,3,7,17,Unfurnished,1,0,0,86.16
+PROP-01945,Chennai,Mid-Range,3.8,20.0,Independent House,2,3,1223,1021.0,2,5,25,Unfurnished,0,0,1,58.68
+PROP-01946,Jaipur,Premium,10.3,18.9,Apartment,2,1,841,603.5,3,4,13,Furnished,2,0,1,38.81
+PROP-01947,Ahmedabad,Premium,10.8,1.3,Apartment,1,2,1247,848.5,1,13,32,Unfurnished,0,0,0,60.11
+PROP-01948,Jaipur,Affordable,2.4,29.5,Independent House,5,4,3289,2313.8,2,6,26,Unfurnished,2,0,1,89.65
+PROP-01949,Ahmedabad,Premium,3.6,28.3,Independent House,5,5,3302,2405.6,4,5,11,Unfurnished,2,1,0,195.69
+PROP-01950,Jaipur,Premium,17.2,9.2,Apartment,3,4,1992,1588.4,4,13,34,Furnished,0,1,1,80.47
+PROP-01951,Jaipur,Mid-Range,9.2,17.2,Apartment,2,1,1671,1245.4,5,13,31,Semi-Furnished,1,1,1,61.07
+PROP-01952,Ahmedabad,Affordable,3.6,23.3,Villa,5,4,2950,2068.8,5,5,21,Unfurnished,0,0,1,89.6
+PROP-01953,Hyderabad,Premium,14.4,27.7,Villa,1,1,1042,892.7,5,6,0,Unfurnished,1,1,1,98.22
+PROP-01954,Jaipur,Mid-Range,8.6,18.0,Apartment,4,4,2445,1710.2,1,13,21,Furnished,1,0,1,79.15
+PROP-01955,Chennai,Affordable,11.6,1.5,Independent House,5,4,2524,1877.7,4,5,24,Semi-Furnished,1,1,1,106.68
+PROP-01956,Jaipur,Premium,5.5,20.7,Apartment,4,4,2616,2191.7,2,14,13,Semi-Furnished,2,1,1,127.86
+PROP-01957,Bengaluru,Mid-Range,1.2,3.7,Apartment,3,2,1114,888.4,2,10,5,Unfurnished,1,0,0,73.53
+PROP-01958,Ahmedabad,Premium,3.1,20.5,Villa,4,3,2634,1942.7,2,11,20,Unfurnished,1,1,0,149.82
+PROP-01959,Chennai,Mid-Range,17.5,18.0,Builder Floor,3,2,2317,1980.3,3,9,28,Furnished,0,0,0,73.87
+PROP-01960,Pune,Affordable,11.3,19.6,Apartment,4,3,3119,2402.2,1,2,11,Semi-Furnished,2,0,1,95.58
+PROP-01961,Pune,Premium,15.0,6.5,Apartment,1,2,982,669.2,3,13,16,Semi-Furnished,0,1,1,82.32
+PROP-01962,Delhi,Mid-Range,0.6,15.3,Apartment,3,4,2322,1581.5,1,9,0,Furnished,1,1,1,176.95
+PROP-01963,Bengaluru,Mid-Range,13.8,18.9,Villa,5,5,2981,2532.0,3,4,25,Semi-Furnished,0,1,1,165.94
+PROP-01964,Ahmedabad,Mid-Range,8.8,9.7,Apartment,2,3,1298,948.3,4,13,31,Furnished,0,0,0,48.2
+PROP-01965,Hyderabad,Affordable,12.0,6.3,Apartment,5,5,2719,2246.4,1,6,27,Unfurnished,1,0,1,96.0
+PROP-01966,Ahmedabad,Mid-Range,6.6,7.5,Apartment,1,2,753,517.9,1,7,15,Unfurnished,2,0,1,22.79
+PROP-01967,Hyderabad,Mid-Range,11.3,25.9,Independent House,4,3,2640,1865.0,5,10,1,Furnished,0,1,0,133.53
+PROP-01968,Chennai,Premium,0.8,14.5,Apartment,2,1,2299,1917.9,4,5,17,Furnished,1,0,1,143.96
+PROP-01969,Bengaluru,Premium,1.0,20.2,Villa,2,3,1037,890.7,2,2,33,Semi-Furnished,2,1,0,106.19
+PROP-01970,Bengaluru,Mid-Range,14.4,15.9,Apartment,1,1,652,449.5,5,6,3,Semi-Furnished,1,0,0,38.21
+PROP-01971,Mumbai,Affordable,2.4,25.2,Apartment,4,5,2724,1934.5,2,11,7,Furnished,0,0,1,195.21
+PROP-01972,Jaipur,Mid-Range,0.4,15.7,Apartment,3,3,1186,960.8,5,7,30,Semi-Furnished,0,0,0,49.45
+PROP-01973,Hyderabad,Affordable,16.4,3.7,Apartment,4,4,1967,1525.0,1,11,20,Unfurnished,2,0,1,68.68
+PROP-01974,Delhi,Premium,4.9,6.7,Apartment,2,2,635,478.2,4,4,6,Semi-Furnished,0,1,1,51.07
+PROP-01975,Ahmedabad,Mid-Range,10.6,1.4,Apartment,5,6,3389,2423.1,1,5,0,Semi-Furnished,0,0,1,133.8
+PROP-01976,Ahmedabad,Premium,15.1,25.1,Apartment,3,2,2124,1805.8,1,5,14,Semi-Furnished,0,0,0,100.82
+PROP-01977,Bengaluru,Mid-Range,13.5,20.2,Apartment,5,6,3292,2340.6,3,3,21,Furnished,2,1,1,198.7
+PROP-01978,Jaipur,Affordable,1.0,23.0,Apartment,1,2,939,683.4,1,11,30,Semi-Furnished,1,1,1,29.54
+PROP-01979,Hyderabad,Premium,10.2,21.7,Apartment,2,3,1077,795.2,3,4,31,Unfurnished,2,1,0,66.7
+PROP-01980,Ahmedabad,Mid-Range,9.8,24.9,Apartment,4,5,2312,1629.8,2,8,16,Unfurnished,1,0,0,84.18
+PROP-01981,Chennai,Premium,6.4,29.6,Apartment,3,4,2294,1781.3,1,15,15,Furnished,0,1,0,136.04
+PROP-01982,Delhi,Premium,13.6,20.0,Villa,5,5,2862,2122.0,5,5,33,Unfurnished,0,0,1,249.72
+PROP-01983,Chennai,Mid-Range,17.4,8.3,Builder Floor,5,5,3281,2590.1,5,5,27,Furnished,0,1,0,144.85
+PROP-01984,Mumbai,Mid-Range,2.8,3.9,Villa,3,3,2957,2206.6,5,15,7,Unfurnished,0,1,1,270.11
+PROP-01985,Pune,Mid-Range,2.8,18.1,Apartment,1,2,877,614.7,1,7,24,Semi-Furnished,1,1,1,44.29
+PROP-01986,Jaipur,Premium,13.3,23.4,Builder Floor,2,2,1394,1166.9,2,6,25,Furnished,0,1,0,72.87
+PROP-01987,Mumbai,Premium,8.3,17.3,Builder Floor,6,6,3238,2498.9,2,12,8,Semi-Furnished,0,1,0,329.26
+PROP-01988,Pune,Affordable,14.4,9.8,Apartment,3,2,2124,1567.4,2,3,35,Furnished,1,0,1,81.23
+PROP-01989,Jaipur,Mid-Range,2.7,21.9,Apartment,5,4,3095,2113.7,3,7,10,Unfurnished,1,1,1,115.04
+PROP-01990,Ahmedabad,Affordable,0.9,14.0,Independent House,3,2,2167,1706.8,3,4,19,Semi-Furnished,2,0,0,57.95
+PROP-01991,Ahmedabad,Mid-Range,12.6,9.3,Builder Floor,1,1,601,493.3,3,14,17,Semi-Furnished,1,1,1,27.5
+PROP-01992,Pune,Premium,17.9,25.4,Independent House,2,2,1892,1507.9,2,6,24,Furnished,1,1,0,124.9
+PROP-01993,Mumbai,Premium,1.9,17.7,Villa,5,6,2966,2437.4,5,9,32,Unfurnished,1,0,0,334.35
+PROP-01994,Ahmedabad,Mid-Range,15.6,9.2,Villa,5,5,2448,1732.9,5,9,14,Unfurnished,0,0,1,102.76
+PROP-01995,Bengaluru,Mid-Range,7.1,10.5,Builder Floor,2,1,855,730.9,2,8,13,Semi-Furnished,1,1,1,60.39
+PROP-01996,Hyderabad,Affordable,0.5,17.6,Apartment,3,3,1090,782.7,2,2,27,Furnished,1,1,0,43.69
+PROP-01997,Mumbai,Affordable,9.3,13.3,Apartment,5,4,3056,2224.8,3,5,34,Furnished,0,0,0,163.2
+PROP-01998,Mumbai,Mid-Range,5.2,5.7,Independent House,6,6,3437,2654.1,2,13,32,Furnished,2,1,1,306.14
+PROP-01999,Chennai,Premium,12.5,18.7,Apartment,4,5,2747,1870.5,5,9,27,Semi-Furnished,1,1,0,145.93
+PROP-02000,Bengaluru,Mid-Range,5.3,21.0,Apartment,2,1,749,569.0,3,14,25,Semi-Furnished,2,0,1,34.51
